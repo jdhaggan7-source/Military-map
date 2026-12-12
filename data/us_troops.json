@@ -1,0 +1,1362 @@
+{
+"source": "Defense Manpower Data Center, Military and Civilian Personnel by Service/Agency by State/Country",
+"url": "https://dwp.dmdc.osd.mil/dwp/app/dod-data-reports/workforce-reports",
+"as_of": "2026-09-30",
+"prepared": "2026-11-17",
+"note": "Official counts cover only personnel permanently assigned to a location. Troops on rotation or deployed for a crisis are left out, so the map shows a best estimate of who is actually there, sourced item by item, and keeps the official count beside it for context.",
+"overseas_total_active": 178453,
+"us_total_active": 1172769,
+"grand_total_active": 1351222,
+"overseas": [
+{
+"name": "Japan",
+"active": 56601,
+"total": 63877,
+"lon": 138.5,
+"lat": 36.0
+},
+{
+"name": "Germany",
+"active": 37479,
+"total": 49807,
+"lon": 9.5,
+"lat": 49.6
+},
+{
+"name": "South Korea",
+"active": 22332,
+"total": 25358,
+"lon": 127.0,
+"lat": 36.9
+},
+{
+"name": "Undisclosed locations",
+"active": 13453,
+"total": 35897
+},
+{
+"name": "Italy",
+"active": 12919,
+"total": 15392,
+"lon": 12.5,
+"lat": 43.5
+},
+{
+"name": "United Kingdom",
+"active": 10372,
+"total": 11729,
+"lon": -1.0,
+"lat": 52.5
+},
+{
+"name": "Guam",
+"active": 7086,
+"total": 11104,
+"lon": 144.8,
+"lat": 13.45
+},
+{
+"name": "Spain",
+"active": 3972,
+"total": 4524,
+"lon": -5.9,
+"lat": 37.0
+},
+{
+"name": "Bahrain",
+"active": 2862,
+"total": 3150,
+"lon": 50.6,
+"lat": 26.1
+},
+{
+"name": "Türkiye",
+"active": 1623,
+"total": 1691,
+"lon": 35.4,
+"lat": 37.0
+},
+{
+"name": "Belgium",
+"active": 1108,
+"total": 1776,
+"lon": 4.4,
+"lat": 50.6
+},
+{
+"name": "Puerto Rico",
+"active": 691,
+"total": 4880,
+"lon": -66.3,
+"lat": 18.2
+},
+{
+"name": "Cuba",
+"active": 595,
+"total": 798,
+"lon": -75.13,
+"lat": 19.9
+},
+{
+"name": "Greece",
+"active": 491,
+"total": 573,
+"lon": 24.1,
+"lat": 35.5
+},
+{
+"name": "Kuwait",
+"active": 441,
+"total": 554,
+"lon": 47.9,
+"lat": 29.3
+},
+{
+"name": "Netherlands",
+"active": 419,
+"total": 610,
+"lon": 5.3,
+"lat": 52.1
+},
+{
+"name": "Poland",
+"active": 393,
+"total": 527,
+"lon": 19.1,
+"lat": 52.1
+},
+{
+"name": "Honduras",
+"active": 356,
+"total": 373,
+"lon": -87.6,
+"lat": 14.4
+},
+{
+"name": "Australia",
+"active": 337,
+"total": 390,
+"lon": 133.7,
+"lat": -23.8
+},
+{
+"name": "British Indian Ocean Territory (Diego Garcia)",
+"active": 270,
+"total": 271,
+"lon": 72.4,
+"lat": -7.3
+},
+{
+"name": "Saudi Arabia",
+"active": 267,
+"total": 331,
+"lon": 47.6,
+"lat": 24.1
+},
+{
+"name": "Singapore",
+"active": 267,
+"total": 449,
+"lon": 103.9,
+"lat": 1.35
+},
+{
+"name": "Portugal",
+"active": 245,
+"total": 254,
+"lon": -27.1,
+"lat": 38.76
+},
+{
+"name": "Canada",
+"active": 161,
+"total": 194,
+"lon": -75.7,
+"lat": 45.4
+},
+{
+"name": "Egypt",
+"active": 158,
+"total": 166,
+"lon": 31.2,
+"lat": 30.0
+},
+{
+"name": "Greenland",
+"active": 144,
+"total": 146,
+"lon": -68.7,
+"lat": 76.5
+},
+{
+"name": "Romania",
+"active": 131,
+"total": 171,
+"lon": 28.5,
+"lat": 44.4
+},
+{
+"name": "United Arab Emirates",
+"active": 123,
+"total": 132,
+"lon": 54.5,
+"lat": 24.3
+},
+{
+"name": "Qatar",
+"active": 110,
+"total": 129,
+"lon": 51.3,
+"lat": 25.1
+},
+{
+"name": "Thailand",
+"active": 109,
+"total": 125,
+"lon": 100.5,
+"lat": 13.75
+},
+{
+"name": "Mexico",
+"active": 101,
+"total": 115,
+"lon": -99.1,
+"lat": 19.4
+},
+{
+"name": "Israel",
+"active": 98,
+"total": 111,
+"lon": 34.8,
+"lat": 31.5
+},
+{
+"name": "Jordan",
+"active": 83,
+"total": 93,
+"lon": 35.9,
+"lat": 31.95
+},
+{
+"name": "Norway",
+"active": 82,
+"total": 92,
+"lon": 10.7,
+"lat": 59.9
+},
+{
+"name": "Hungary",
+"active": 79,
+"total": 84,
+"lon": 19.0,
+"lat": 47.5
+},
+{
+"name": "The Bahamas",
+"active": 75,
+"total": 75,
+"lon": -77.35,
+"lat": 25.05
+},
+{
+"name": "France",
+"active": 75,
+"total": 86,
+"lon": 2.35,
+"lat": 48.85
+},
+{
+"name": "Pakistan",
+"active": 69,
+"total": 70,
+"lon": 73.05,
+"lat": 33.7
+},
+{
+"name": "Colombia",
+"active": 63,
+"total": 83,
+"lon": -74.1,
+"lat": 4.7
+},
+{
+"name": "China",
+"active": 61,
+"total": 63,
+"lon": 116.4,
+"lat": 39.9
+},
+{
+"name": "El Salvador",
+"active": 61,
+"total": 65,
+"lon": -89.2,
+"lat": 13.7
+},
+{
+"name": "India",
+"active": 59,
+"total": 60,
+"lon": 77.2,
+"lat": 28.6
+},
+{
+"name": "Brazil",
+"active": 58,
+"total": 68,
+"lon": -47.9,
+"lat": -15.8
+},
+{
+"name": "Philippines",
+"active": 49,
+"total": 65,
+"lon": 120.98,
+"lat": 14.6
+},
+{
+"name": "South Africa",
+"active": 44,
+"total": 45,
+"lon": 28.2,
+"lat": -25.75
+},
+{
+"name": "Taiwan",
+"active": 42,
+"total": 47,
+"lon": 121.5,
+"lat": 25.05
+},
+{
+"name": "Peru",
+"active": 41,
+"total": 51,
+"lon": -77.0,
+"lat": -12.05
+},
+{
+"name": "Kenya",
+"active": 40,
+"total": 45,
+"lon": 36.8,
+"lat": -1.3
+},
+{
+"name": "US Virgin Islands",
+"active": 38,
+"total": 253
+},
+{
+"name": "Chile",
+"active": 37,
+"total": 42
+},
+{
+"name": "Nigeria",
+"active": 35,
+"total": 37
+},
+{
+"name": "Vietnam",
+"active": 33,
+"total": 35
+},
+{
+"name": "Russia",
+"active": 32,
+"total": 33
+},
+{
+"name": "Morocco",
+"active": 31,
+"total": 36
+},
+{
+"name": "Kazakhstan",
+"active": 29,
+"total": 29
+},
+{
+"name": "Argentina",
+"active": 27,
+"total": 29
+},
+{
+"name": "Indonesia",
+"active": 27,
+"total": 30
+},
+{
+"name": "Ecuador",
+"active": 26,
+"total": 30
+},
+{
+"name": "Bulgaria",
+"active": 25,
+"total": 37
+},
+{
+"name": "Finland",
+"active": 25,
+"total": 26
+},
+{
+"name": "Georgia",
+"active": 25,
+"total": 30
+},
+{
+"name": "Panama",
+"active": 25,
+"total": 34
+},
+{
+"name": "Tunisia",
+"active": 25,
+"total": 28
+},
+{
+"name": "Austria",
+"active": 23,
+"total": 23
+},
+{
+"name": "Ukraine",
+"active": 22,
+"total": 25
+},
+{
+"name": "Oman",
+"active": 21,
+"total": 25
+},
+{
+"name": "Denmark",
+"active": 20,
+"total": 23
+},
+{
+"name": "Djibouti",
+"active": 20,
+"total": 21,
+"lon": 43.15,
+"lat": 11.55
+},
+{
+"name": "Estonia",
+"active": 20,
+"total": 21
+},
+{
+"name": "Ghana",
+"active": 20,
+"total": 22
+},
+{
+"name": "Lebanon",
+"active": 20,
+"total": 20
+},
+{
+"name": "Malaysia",
+"active": 20,
+"total": 21
+},
+{
+"name": "Senegal",
+"active": 20,
+"total": 22
+},
+{
+"name": "Cote Divoire",
+"active": 19,
+"total": 19
+},
+{
+"name": "New Zealand",
+"active": 19,
+"total": 21
+},
+{
+"name": "Switzerland",
+"active": 19,
+"total": 19
+},
+{
+"name": "Botswana",
+"active": 18,
+"total": 18
+},
+{
+"name": "Dominican Republic",
+"active": 18,
+"total": 22
+},
+{
+"name": "Guatemala",
+"active": 18,
+"total": 23
+},
+{
+"name": "Latvia",
+"active": 18,
+"total": 23
+},
+{
+"name": "Marshall Islands",
+"active": 18,
+"total": 74
+},
+{
+"name": "Chad",
+"active": 17,
+"total": 17
+},
+{
+"name": "Haiti",
+"active": 17,
+"total": 17
+},
+{
+"name": "Hong Kong",
+"active": 17,
+"total": 19
+},
+{
+"name": "Lithuania",
+"active": 17,
+"total": 21
+},
+{
+"name": "Slovakia",
+"active": 17,
+"total": 17
+},
+{
+"name": "Sweden",
+"active": 17,
+"total": 18
+},
+{
+"name": "Bosnia and Herzegovina",
+"active": 16,
+"total": 17
+},
+{
+"name": "Burkina Faso",
+"active": 16,
+"total": 17
+},
+{
+"name": "Cameroon",
+"active": 16,
+"total": 16
+},
+{
+"name": "Serbia",
+"active": 16,
+"total": 20
+},
+{
+"name": "Tanzania",
+"active": 16,
+"total": 17
+},
+{
+"name": "Czechia",
+"active": 15,
+"total": 17
+},
+{
+"name": "Ethiopia",
+"active": 15,
+"total": 16
+},
+{
+"name": "Mali",
+"active": 15,
+"total": 15
+},
+{
+"name": "Mozambique",
+"active": 15,
+"total": 15
+},
+{
+"name": "Sri Lanka",
+"active": 15,
+"total": 17
+},
+{
+"name": "Turkmenistan",
+"active": 15,
+"total": 15
+},
+{
+"name": "Uganda",
+"active": 15,
+"total": 15
+},
+{
+"name": "Uzbekistan",
+"active": 15,
+"total": 16
+},
+{
+"name": "Armenia",
+"active": 14,
+"total": 15
+},
+{
+"name": "Congo (Kinshasa)",
+"active": 14,
+"total": 15
+},
+{
+"name": "Croatia",
+"active": 14,
+"total": 15
+},
+{
+"name": "Laos",
+"active": 14,
+"total": 14
+},
+{
+"name": "Papua New Guinea",
+"active": 14,
+"total": 14
+},
+{
+"name": "Algeria",
+"active": 13,
+"total": 13
+},
+{
+"name": "Burma",
+"active": 13,
+"total": 13
+},
+{
+"name": "Central African Republic",
+"active": 13,
+"total": 13
+},
+{
+"name": "Costa Rica",
+"active": 13,
+"total": 16
+},
+{
+"name": "Jamaica",
+"active": 13,
+"total": 15
+},
+{
+"name": "Macedonia",
+"active": 13,
+"total": 13
+},
+{
+"name": "Madagascar",
+"active": 13,
+"total": 14
+},
+{
+"name": "Malta",
+"active": 13,
+"total": 13
+},
+{
+"name": "Nepal",
+"active": 13,
+"total": 13
+},
+{
+"name": "Niger",
+"active": 13,
+"total": 13
+},
+{
+"name": "Paraguay",
+"active": 13,
+"total": 15
+},
+{
+"name": "Rwanda",
+"active": 13,
+"total": 14
+},
+{
+"name": "Tajikistan",
+"active": 13,
+"total": 14
+},
+{
+"name": "Uruguay",
+"active": 13,
+"total": 13
+},
+{
+"name": "Bolivia",
+"active": 12,
+"total": 13
+},
+{
+"name": "Kyrgyzstan",
+"active": 12,
+"total": 12
+},
+{
+"name": "Malawi",
+"active": 12,
+"total": 12
+},
+{
+"name": "Mauritania",
+"active": 12,
+"total": 12
+},
+{
+"name": "Mongolia",
+"active": 12,
+"total": 12
+},
+{
+"name": "South Sudan",
+"active": 12,
+"total": 12
+},
+{
+"name": "Zambia",
+"active": 12,
+"total": 12
+},
+{
+"name": "Zimbabwe",
+"active": 12,
+"total": 12
+},
+{
+"name": "Azerbaijan",
+"active": 11,
+"total": 11
+},
+{
+"name": "Bangladesh",
+"active": 11,
+"total": 13
+},
+{
+"name": "Barbados",
+"active": 11,
+"total": 11
+},
+{
+"name": "Cambodia",
+"active": 11,
+"total": 11
+},
+{
+"name": "Cyprus",
+"active": 11,
+"total": 13
+},
+{
+"name": "Gabon",
+"active": 11,
+"total": 11
+},
+{
+"name": "Guinea",
+"active": 11,
+"total": 11
+},
+{
+"name": "Guyana",
+"active": 11,
+"total": 12
+},
+{
+"name": "Kosovo",
+"active": 11,
+"total": 15
+},
+{
+"name": "Liberia",
+"active": 11,
+"total": 12
+},
+{
+"name": "Moldova",
+"active": 11,
+"total": 11
+},
+{
+"name": "Nicaragua",
+"active": 11,
+"total": 11
+},
+{
+"name": "Angola",
+"active": 10,
+"total": 11
+},
+{
+"name": "Burundi",
+"active": 10,
+"total": 11
+},
+{
+"name": "Ireland",
+"active": 10,
+"total": 12
+},
+{
+"name": "Slovenia",
+"active": 10,
+"total": 11
+},
+{
+"name": "Albania",
+"active": 9,
+"total": 11
+},
+{
+"name": "Benin",
+"active": 9,
+"total": 11
+},
+{
+"name": "Congo (Brazzaville)",
+"active": 9,
+"total": 9
+},
+{
+"name": "Namibia",
+"active": 9,
+"total": 9
+},
+{
+"name": "Sierra Leone",
+"active": 9,
+"total": 9
+},
+{
+"name": "Togo",
+"active": 9,
+"total": 10
+},
+{
+"name": "Trinidad and Tobago",
+"active": 9,
+"total": 9
+},
+{
+"name": "Belize",
+"active": 8,
+"total": 8
+},
+{
+"name": "Gambia, the",
+"active": 8,
+"total": 8
+},
+{
+"name": "Luxembourg",
+"active": 8,
+"total": 16
+},
+{
+"name": "Montenegro",
+"active": 7,
+"total": 8
+},
+{
+"name": "Swaziland",
+"active": 7,
+"total": 7
+},
+{
+"name": "Fiji",
+"active": 5,
+"total": 6
+},
+{
+"name": "Gibraltar",
+"active": 5,
+"total": 5
+},
+{
+"name": "Yemen",
+"active": 5,
+"total": 5
+},
+{
+"name": "American Samoa",
+"active": 4,
+"total": 21
+},
+{
+"name": "British Atlantic Ocean Territory",
+"active": 3,
+"total": 3
+},
+{
+"name": "Micronesia, Federated States of",
+"active": 3,
+"total": 3
+},
+{
+"name": "Wake Island",
+"active": 3,
+"total": 3
+},
+{
+"name": "Cabo Verde",
+"active": 2,
+"total": 3
+},
+{
+"name": "Mauritius",
+"active": 2,
+"total": 2
+},
+{
+"name": "Samoa",
+"active": 2,
+"total": 4
+},
+{
+"name": "Somalia",
+"active": 2,
+"total": 2
+},
+{
+"name": "Brunei",
+"active": 1,
+"total": 1
+},
+{
+"name": "Iceland",
+"active": 1,
+"total": 2
+},
+{
+"name": "Libya",
+"active": 1,
+"total": 1
+},
+{
+"name": "Palau",
+"active": 1,
+"total": 1
+},
+{
+"name": "Suriname",
+"active": 1,
+"total": 1
+},
+{
+"name": "Venezuela",
+"active": 1,
+"total": 1
+},
+{
+"name": "Netherlands Antilles",
+"active": 0,
+"total": 1
+},
+{
+"name": "Northern Mariana Islands",
+"active": 0,
+"total": 5
+},
+{
+"name": "Timor-Leste",
+"active": 0,
+"total": 1
+}
+],
+"states": [
+{
+"name": "California",
+"active": 165996,
+"total": 277123
+},
+{
+"name": "Virginia",
+"active": 129170,
+"total": 244654
+},
+{
+"name": "Texas",
+"active": 118132,
+"total": 215318
+},
+{
+"name": "North Carolina",
+"active": 96121,
+"total": 136783
+},
+{
+"name": "Florida",
+"active": 68115,
+"total": 137375
+},
+{
+"name": "Georgia",
+"active": 64022,
+"total": 122386
+},
+{
+"name": "Washington",
+"active": 55975,
+"total": 102497
+},
+{
+"name": "Hawaii",
+"active": 48825,
+"total": 77492
+},
+{
+"name": "South Carolina",
+"active": 37132,
+"total": 64494
+},
+{
+"name": "Colorado",
+"active": 36168,
+"total": 59183
+},
+{
+"name": "Maryland",
+"active": 30722,
+"total": 90694
+},
+{
+"name": "Kentucky",
+"active": 28473,
+"total": 47886
+},
+{
+"name": "Illinois",
+"active": 24361,
+"total": 58109
+},
+{
+"name": "Alaska",
+"active": 21191,
+"total": 29903
+},
+{
+"name": "Oklahoma",
+"active": 21173,
+"total": 58116
+},
+{
+"name": "Kansas",
+"active": 20703,
+"total": 36174
+},
+{
+"name": "New York",
+"active": 18815,
+"total": 57724
+},
+{
+"name": "Arizona",
+"active": 16566,
+"total": 38409
+},
+{
+"name": "Missouri",
+"active": 14282,
+"total": 37448
+},
+{
+"name": "Louisiana",
+"active": 14019,
+"total": 36002
+},
+{
+"name": "New Mexico",
+"active": 13828,
+"total": 23619
+},
+{
+"name": "Mississippi",
+"active": 12157,
+"total": 34997
+},
+{
+"name": "District of Columbia",
+"active": 11790,
+"total": 27031
+},
+{
+"name": "Nevada",
+"active": 11752,
+"total": 22149
+},
+{
+"name": "Alabama",
+"active": 9174,
+"total": 48559
+},
+{
+"name": "New Jersey",
+"active": 8086,
+"total": 34344
+},
+{
+"name": "North Dakota",
+"active": 7453,
+"total": 13418
+},
+{
+"name": "Ohio",
+"active": 7059,
+"total": 57032
+},
+{
+"name": "Connecticut",
+"active": 6525,
+"total": 15504
+},
+{
+"name": "Nebraska",
+"active": 6456,
+"total": 15971
+},
+{
+"name": "Utah",
+"active": 4512,
+"total": 31708
+},
+{
+"name": "Rhode Island",
+"active": 4176,
+"total": 13287
+},
+{
+"name": "Arkansas",
+"active": 3848,
+"total": 17881
+},
+{
+"name": "Massachusetts",
+"active": 3757,
+"total": 23973
+},
+{
+"name": "South Dakota",
+"active": 3680,
+"total": 9359
+},
+{
+"name": "Idaho",
+"active": 3547,
+"total": 10148
+},
+{
+"name": "Montana",
+"active": 3511,
+"total": 8552
+},
+{
+"name": "Delaware",
+"active": 3490,
+"total": 9639
+},
+{
+"name": "Wyoming",
+"active": 3299,
+"total": 7183
+},
+{
+"name": "Tennessee",
+"active": 2616,
+"total": 26843
+},
+{
+"name": "Pennsylvania",
+"active": 2520,
+"total": 50818
+},
+{
+"name": "Michigan",
+"active": 2109,
+"total": 24342
+},
+{
+"name": "Oregon",
+"active": 1659,
+"total": 12352
+},
+{
+"name": "New Hampshire",
+"active": 1207,
+"total": 5986
+},
+{
+"name": "Indiana",
+"active": 1062,
+"total": 27464
+},
+{
+"name": "Wisconsin",
+"active": 995,
+"total": 16238
+},
+{
+"name": "Maine",
+"active": 740,
+"total": 12837
+},
+{
+"name": "Minnesota",
+"active": 663,
+"total": 20540
+},
+{
+"name": "Guam",
+"active": 451,
+"total": 451
+},
+{
+"name": "West Virginia",
+"active": 214,
+"total": 9012
+},
+{
+"name": "Iowa",
+"active": 201,
+"total": 12485
+},
+{
+"name": "Vermont",
+"active": 146,
+"total": 3461
+},
+{
+"name": "Puerto Rico",
+"active": 110,
+"total": 110
+},
+{
+"name": "Virgin Islands",
+"active": 10,
+"total": 10
+},
+{
+"name": "Northern Mariana",
+"active": 4,
+"total": 4
+}
+],
+"estimates": {
+"South Korea": {
+"est": 28500,
+"confidence": "medium",
+"source": "Orbis (assigned plus rotational units)",
+"url": "https://learnorbis.com/world/rankings/us-troops-by-country",
+"as_of": "2026-11",
+"note": "About 28,500 counting rotational units, the level Congress set as a floor; the official count is a record low because rotational units fill the gap",
+"src_type": "independent"
+},
+"Poland": {
+"est": 10000,
+"confidence": "medium",
+"source": "Polish Radio, citing Poland's deputy defence minister",
+"url": "https://www.polskieradio.pl/395/7784/Artykul/3706713,us-troop-levels-in-poland-to-return-to-10000-within-weeks-official",
+"as_of": "2026-07",
+"note": "Almost all rotational. A planned 4,000-troop rotation was cancelled in May, then rotations resumed and levels were expected back to about 10,000",
+"src_type": "third_gov"
+},
+"Romania": {
+"est": 1000,
+"confidence": "medium",
+"source": "RFE/RL, citing Romania's defence minister",
+"url": "https://www.rferl.org/a/33575594.html",
+"as_of": "2025-10-29",
+"note": "About 1,000 remained after a rotating brigade left in late 2025",
+"src_type": "third_gov"
+},
+"Djibouti": {
+"est": 4000,
+"confidence": "medium",
+"source": "Stars and Stripes; Rio Times",
+"url": "https://www.stripes.com/theaters/africa/2026-09-16/africom-djibouti-houthi-threat-22870192.html",
+"as_of": "2026-09-16",
+"note": "Camp Lemonnier hosts several thousand US military and civilian personnel, roughly 4,000; nearly all rotate in",
+"src_type": "independent"
+},
+"Kuwait": {
+"est": 13500,
+"confidence": "medium",
+"source": "The Economy, citing the New York Times",
+"url": "https://economy.ac/news/2026/03/202603288767",
+"as_of": "2026-03-29",
+"note": "Army staging and logistics hub; most troops rotate in",
+"src_type": "independent"
+},
+"Qatar": {
+"est": 10000,
+"confidence": "medium",
+"source": "The Economy, citing the New York Times",
+"url": "https://economy.ac/news/2026/03/202603288767",
+"as_of": "2026-03-29",
+"note": "Al Udeid, Central Command's forward air headquarters; most troops rotate in",
+"src_type": "independent"
+},
+"Bahrain": {
+"est": 9000,
+"confidence": "medium",
+"source": "The Economy, citing the New York Times",
+"url": "https://economy.ac/news/2026/03/202603288767",
+"as_of": "2026-03-29",
+"note": "5th Fleet headquarters; includes sailors on ships based there. The base was damaged by Iranian strikes in 2026",
+"src_type": "independent"
+},
+"Jordan": {
+"est": 3800,
+"confidence": "medium",
+"source": "The Economy, citing the New York Times",
+"url": "https://economy.ac/news/2026/03/202603288767",
+"as_of": "2026-03-29",
+"note": "Air units at Muwaffaq Salti and other sites",
+"src_type": "independent"
+},
+"Saudi Arabia": {
+"est": 2700,
+"confidence": "medium",
+"source": "The Economy, citing the New York Times",
+"url": "https://economy.ac/news/2026/03/202603288767",
+"as_of": "2026-03-29",
+"note": "Air units at Prince Sultan Air Base",
+"src_type": "independent"
+},
+"United Arab Emirates": {
+"est": 3500,
+"confidence": "low",
+"source": "Iran War Updates",
+"url": "https://iranwarupdates.com/articles/us-military-buildup-iran-forces-map",
+"as_of": "2026-03",
+"note": "Al Dhafra air base; estimates range from 3,500 to 5,000",
+"src_type": "independent"
+}
+},
+"context": {
+"middle_east_total": 50000,
+"middle_east_source": "Military Times, citing US Central Command",
+"middle_east_url": "https://www.militarytimes.com/news/pentagon-congress/2026/06/15/us-wont-soften-military-posture-in-middle-east-despite-iran-agreement/",
+"middle_east_as_of": "2026-06-15",
+"europe_total": 78000,
+"europe_source": "Stars and Stripes",
+"europe_url": "https://www.stripes.com/theaters/europe/2026-11-15/us-troop-levels-europe-eucom-nato-23470991.html",
+"europe_as_of": "2026-09-30"
+}
+}

@@ -1,0 +1,46 @@
+{
+ "label": "PLA aircraft sorties detected around Taiwan, by month (2026)",
+ "source": "Taiwan Security Monitor (George Mason University), from Taiwan defence ministry daily reports",
+ "url": "https://tsm.schar.gmu.edu/category/strait-snapshot/",
+ "months": [
+  [
+   "2026-02",
+   190
+  ],
+  [
+   "2026-05",
+   274
+  ],
+  [
+   "2026-06",
+   208
+  ],
+  [
+   "2026-09",
+   255
+  ],
+  [
+   "2026-10",
+   232
+  ]
+ ],
+ "bands": [
+  [
+   300,
+   5
+  ],
+  [
+   200,
+   4
+  ],
+  [
+   100,
+   3
+  ],
+  [
+   0,
+   2
+  ]
+ ],
+ "note": "Months not listed were not published in a form we could verify."
+}

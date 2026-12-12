@@ -1,0 +1,12 @@
+[
+{"code": "US", "name": "United States", "color": "#1d4ed8"},
+{"code": "RU", "name": "Russia", "color": "#9d174d"},
+{"code": "CN", "name": "China", "color": "#15803d"},
+{"code": "UK", "name": "United Kingdom", "color": "#475569"},
+{"code": "FR", "name": "France", "color": "#6d28d9"},
+{"code": "TR", "name": "Türkiye", "color": "#c2410c"},
+{"code": "IN", "name": "India", "color": "#a16207"},
+{"code": "NATO", "name": "NATO multinational", "color": "#0e7490"},
+{"code": "UN", "name": "UN peacekeeping", "color": "#0284c7"},
+{"code": "OT", "name": "Other", "color": "#78716c"}
+]

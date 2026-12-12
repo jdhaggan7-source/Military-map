@@ -1,0 +1,8 @@
+{
+ "note": "One entry per weekly update. Each date has a matching file in this folder holding that week's zones, bases, carriers, alert_levels and frontline. The newest snapshot must match the live data files.",
+ "weeks": [
+  {
+   "date": "2026-12-11"
+  }
+ ]
+}
