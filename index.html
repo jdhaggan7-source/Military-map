@@ -206,7 +206,7 @@ const today=new Date();
 const stale=s=>{const d=parseD(s);return d?(today-d)/864e5>183:false;};
 const LAYERS={combat:{name:"Active combat",stops:["#c92a2a","#fa5252","#ff8787"],cls:"hk-combat"},garrison:{name:"Standing forces",stops:["#e8590c","#fd7e14","#fcc419"],cls:"hk-garrison"},surge:{name:"Temporary surges",stops:["#a61e4d","#e64980","#f783ac"],cls:"hk-surge"},ukraine:{name:"Ukrainian forces",stops:["#1864ab","#4dabf7","#ffd43b"],cls:"hk-ukraine"}};
 const CONF={high:"High confidence",medium:"Medium confidence",low:"Low confidence"};
-const glowF=z=>z.layer==="combat"||z.layer==="garrison"?.9:1;
+const glowF=z=>.9;
 function sizeOf(z){const t=+z.troops;if(t>0)return Math.max(1,Math.min(5,1+(Math.log10(t)-3.18)*2.2));return Math.max(1,Math.min(5,+z.intensity||1));}
 const STYPE={official:"Government reporting its own forces",party:"Government on the opposing side",third_gov:"Another government",independent:"Independent media or research",editor:"Editor's estimate",reference:"Well-documented installation",state_media:"State media"};
 function srcHtml(d){
