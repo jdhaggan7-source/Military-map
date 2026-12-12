@@ -334,7 +334,7 @@ function restyle(){
  gCar.attr("display",on.car?null:"none");
  gAlr.attr("display",on.alr?null:"none");
  gAlr.selectAll("g.alr").attr("transform",function(){return `translate(${this.dataset.x},${this.dataset.y}) scale(${.6/Math.pow(k,.65)})`;});
- gCar.selectAll("g.car").attr("transform",function(){return `translate(${this.dataset.x},${this.dataset.y}) scale(${1/Math.sqrt(k)})`;});
+ gCar.selectAll("g.car").attr("transform",function(){return `translate(${this.dataset.x},${this.dataset.y}) scale(${.6/Math.pow(k,.65)})`;});
  const nz=ZONES.filter(z=>on["L_"+z.layer]!==false).length;
  $("count").textContent=`${BASES.filter(b=>on[b.operator]!==false).length} bases and ${nz} concentration zones shown`;
 }
