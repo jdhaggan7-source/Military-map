@@ -85,6 +85,8 @@ nav a:hover{background:var(--line)}
 </section>
 
 <style>
+.clist{margin:6px 0;padding-left:18px}.clist li{margin:3px 0}
+button.lnk{background:none;border:0;padding:0;color:inherit;font:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
 .weekbar{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:14px}
 .wkhead{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:15px}
 .wkhead span{color:var(--mute)}
@@ -234,7 +236,7 @@ const ctrl=$("ctrl");
 ctrl.innerHTML=`<span class="rowlbl">Troop concentrations</span>`+Object.entries(LAYERS).map(([k,v])=>`<button class="chip" data-k="L_${k}" aria-pressed="true"><span class="heatkey ${v.cls}"></span>${v.name} <span class="count">${ZONES.filter(z=>z.layer===k).length}</span></button>`).join("")+`<button class="chip" data-k="front" aria-pressed="true"><span class="linekey"></span>Ukraine front line</button><span class="rowlbl">At sea</span><button class="chip" data-k="car" aria-pressed="true"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-6L5.5,5H-5.5Z" fill="var(--ink)"/></svg>Carriers and warship groups <span class="count">${CAR.length}</span></button><span class="rowlbl">Capitals</span><button class="chip" data-k="alr" aria-pressed="true"><span class="dot" style="background:#e8590c;border-radius:3px"></span>National alert levels <span class="count">${ALR.length}</span></button><span class="rowlbl">US troops present</span><button class="chip" data-k="ust" aria-pressed="false"><span class="dot" style="background:transparent;border-color:#1d4ed8;box-shadow:none"></span>US troops by country (estimate; dashed ring = official count)</button>`
 +`<span class="rowlbl">Bases, by operator</span>`+opsArr.map(o=>`<button class="chip" data-k="${esc(o.code)}" aria-pressed="true"><span class="dot" style="background:${esc(o.color)}"></span>${esc(o.name)} <span class="count">${BASES.filter(b=>b.operator===o.code).length}</span></button>`).join("");
 const svg=d3.select("#svg"),box=$("mapbox"),panel=$("panel");
-const g=svg.append("g"),gSea=g.append("g"),gLand=g.append("g"),gHeat=g.append("g"),gFront=g.append("g"),gUst=g.append("g"),gBase=g.append("g"),gCar=g.append("g"),gAlr=g.append("g");
+const g=svg.append("g"),gSea=g.append("g"),gLand=g.append("g"),gHeat=g.append("g"),gFront=g.append("g"),gUst=g.append("g"),gBase=g.append("g"),gClus=g.append("g"),gCar=g.append("g"),gAlr=g.append("g");
 const defs=svg.append("defs");
 Object.entries(LAYERS).forEach(([k,v])=>{const rg=defs.append("radialGradient").attr("id","hg-"+k);[[0,v.stops[0],.9],[.35,v.stops[1],.6],[.7,v.stops[2],.22],[1,v.stops[2],0]].forEach(s=>rg.append("stop").attr("offset",s[0]).attr("stop-color",s[1]).attr("stop-opacity",s[2]));});
 let proj,k=1;
@@ -327,8 +329,29 @@ function draw(){
 }
 function alrHtml(d){const lv=d.rank&&d.of?` (${d.rank} of ${d.of})`:"";return `<b>${esc(d.country)}: ${esc(d.level)}${esc(lv)}</b><span>${esc(d.system)}${d.since&&d.since!=="—"?" · since "+esc(d.since):""}</span><br><span>${esc(d.meaning)}${d.note?" "+esc(d.note):""}</span>${srcHtml(d)}`;}
 function carHtml(d){const o=opOf(d.operator);return `<b>${esc(d.name)}</b><span style="color:${esc(o.color)}">${esc(o.name)}</span> <span class="conf">${esc(d.status)}</span><br><span>${esc(d.where)}. ${esc(d.note)}</span>${srcHtml(d)}`;}
+/* Bases closer than about 7 screen pixels are merged into one numbered marker; zooming in splits them. */
+let CLUS=[];
+function clusterBases(){
+ const thr=7/k,hid=new Set();CLUS=[];
+ if(!proj){gClus.selectAll("*").remove();return hid;}
+ BASES.forEach((b,i)=>{if(on[b.operator]===false)return;const p=proj([+b.lon,+b.lat]);if(!p)return;
+  const c=CLUS.find(c=>Math.hypot(c.p[0]-p[0],c.p[1]-p[1])<thr);
+  if(c){c.m.push(i);c.sx+=p[0];c.sy+=p[1];}else CLUS.push({p,m:[i],sx:p[0],sy:p[1]});});
+ CLUS=CLUS.filter(c=>c.m.length>1);
+ CLUS.forEach(c=>{c.x=c.sx/c.m.length;c.y=c.sy/c.m.length;c.m.forEach(i=>hid.add(i));const ops=new Set(c.m.map(i=>BASES[i].operator));c.col=ops.size===1?opOf([...ops][0]).color:"#495057";});
+ const sc=.6/Math.pow(k,.65);
+ gClus.selectAll("g.clus").data(CLUS).join(en=>{const g2=en.append("g").attr("class","clus").style("cursor","pointer");g2.append("circle").attr("r",7.5).attr("stroke","#fff").attr("stroke-width",1.4).attr("vector-effect","non-scaling-stroke");g2.append("text").attr("text-anchor","middle").attr("dy","0.35em").attr("font-size",9.5).attr("font-weight",700).attr("fill","#fff").style("pointer-events","none");return g2;})
+  .attr("transform",d=>`translate(${d.x},${d.y}) scale(${sc})`)
+  .on("click",(e,d)=>{e.stopPropagation();show(clusHtml(d));})
+  .call(sel=>{sel.select("circle").attr("fill",d=>d.col);sel.select("text").text(d=>d.m.length);});
+ return hid;
+}
+function clusHtml(c){return `<b>${c.m.length} bases here</b><span>They are too close together to show separately at this zoom. Tap one, or zoom in to split them.</span><ul class="clist">${c.m.map(i=>{const b=BASES[i],o=opOf(b.operator);return `<li><button class="lnk" data-bi="${i}">${esc(b.name)}</button> <span style="color:${esc(o.color)}">${esc(o.name)}</span></li>`;}).join("")}</ul><button class="lnk" data-zx="${c.x}" data-zy="${c.y}">Zoom in here</button>`;}
+panel.addEventListener("click",e=>{const b=e.target.closest("[data-bi]");if(b){show(baseHtml(BASES[+b.dataset.bi]));return;}
+ const z=e.target.closest("[data-zx]");if(z){const W=box.clientWidth,H=box.clientHeight,nk=Math.min(14,Math.max(k*2.5,4));svg.transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(nk).translate(-+z.dataset.zx,-+z.dataset.zy));}});
 function restyle(){
- gBase.selectAll("circle").attr("r",2.2/Math.pow(k,.65)).attr("stroke-width",.8).attr("display",d=>on[d.operator]!==false?null:"none");
+ const hid=clusterBases();
+ gBase.selectAll("circle").attr("r",2.2/Math.pow(k,.65)).attr("stroke-width",.8).attr("display",(d,i)=>on[d.operator]!==false&&!hid.has(i)?null:"none");
  gHeat.selectAll("circle").attr("r",function(){return (+this.dataset.r)/Math.pow(k,.8);}).attr("display",d=>on["L_"+d.layer]!==false?null:"none");
  gFront.attr("display",on.front?null:"none");
  gUst.attr("display",on.ust?null:"none");
