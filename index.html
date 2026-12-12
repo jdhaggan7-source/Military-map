@@ -320,7 +320,7 @@ function draw(){
    el.append("path").attr("d",tri(d)).attr("fill",solid?col:"var(--card)").attr("stroke",solid?"var(--edge)":col).attr("stroke-width",1.6).attr("stroke-dasharray",d.confidence==="low"?"2 1.5":null).attr("vector-effect","non-scaling-stroke");});
  gAlr.selectAll("*").remove();
  gAlr.selectAll("g").data(ALR).join("g").attr("class","alr").attr("data-x",d=>P(d)[0]).attr("data-y",d=>P(d)[1]).style("cursor","pointer").on("click",(e,d)=>{e.stopPropagation();show(alrHtml(d));})
-  .each(function(d){d3.select(this).append("rect").attr("x",-5).attr("y",-5).attr("width",10).attr("height",10).attr("rx",2.5).attr("fill",alrCol(d)).attr("stroke","var(--edge)").attr("stroke-width",1.6).attr("vector-effect","non-scaling-stroke");});
+  .each(function(d){d3.select(this).append("rect").attr("x",-5).attr("y",-5).attr("width",10).attr("height",10).attr("rx",2.5).attr("fill",alrCol(d)).attr("stroke","var(--edge)").attr("stroke-width",1).attr("vector-effect","non-scaling-stroke");});
  restyle();
 }
 function alrHtml(d){const lv=d.rank&&d.of?` (${d.rank} of ${d.of})`:"";return `<b>${esc(d.country)}: ${esc(d.level)}${esc(lv)}</b><span>${esc(d.system)}${d.since&&d.since!=="—"?" · since "+esc(d.since):""}</span><br><span>${esc(d.meaning)}${d.note?" "+esc(d.note):""}</span>${srcHtml(d)}`;}
@@ -332,7 +332,7 @@ function restyle(){
  gUst.attr("display",on.ust?null:"none");
  gCar.attr("display",on.car?null:"none");
  gAlr.attr("display",on.alr?null:"none");
- gAlr.selectAll("g.alr").attr("transform",function(){return `translate(${this.dataset.x},${this.dataset.y}) scale(${1/Math.sqrt(k)})`;});
+ gAlr.selectAll("g.alr").attr("transform",function(){return `translate(${this.dataset.x},${this.dataset.y}) scale(${.6/Math.pow(k,.65)})`;});
  gCar.selectAll("g.car").attr("transform",function(){return `translate(${this.dataset.x},${this.dataset.y}) scale(${1/Math.sqrt(k)})`;});
  const nz=ZONES.filter(z=>on["L_"+z.layer]!==false).length;
  $("count").textContent=`${BASES.filter(b=>on[b.operator]!==false).length} bases and ${nz} concentration zones shown`;
