@@ -1,0 +1,1056 @@
+{
+ "chokepoints": [
+  {
+   "name": "Strait of Hormuz",
+   "lon": 56.45,
+   "lat": 26.55,
+   "status": "disrupted",
+   "note": "Carried about a fifth of the world's oil and LNG before the Iran war. Traffic is still far below normal: 17 tankers were struck in the strait between 1 and 27 November 2026, and Iran's Revolutionary Guard is trying to lay mines.",
+   "checked": "2026-12-12",
+   "source": "Khaleej Times, citing the Joint Maritime Information Center",
+   "url": "https://www.khaleejtimes.com/mena/is-strait-of-hormuz-open-today-ships-still-crossing-as-tanker-attacks-disrupt-traffic",
+   "as_of": "2026-11-27",
+   "src_type": "independent",
+   "confidence": "high",
+   "source2": "IndustryWeek Strait of Hormuz Watch",
+   "url2": "https://www.industryweek.com/supply-chain/news/55388479/strait-of-hormuz-watch-weekly-snapshot-of-energy-disruptions-and-market-conditions"
+  },
+  {
+   "name": "Bab el-Mandeb",
+   "lon": 43.4,
+   "lat": 12.6,
+   "status": "recovering",
+   "note": "Southern gate to the Red Sea. November 2026 saw 1,380 transits, the most since the Houthi campaign began in December 2023, even though the Houthis seized Mocha and Perim Island beside the strait in September.",
+   "checked": "2026-12-12",
+   "source": "FDD",
+   "url": "https://www.fdd.org/analysis/policy-briefs/red-sea-traffic-is-recovering-but-the-houthis-arent-committed-to-freedom-of-navigation/",
+   "as_of": "2026-12-09",
+   "src_type": "independent",
+   "confidence": "high",
+   "source2": "Lloyd's List Intelligence Red Sea Brief",
+   "url2": "https://www.lloydslistintelligence.com/resources/blog/red-sea-brief---26-november-2026"
+  },
+  {
+   "name": "Suez Canal",
+   "lon": 32.35,
+   "lat": 30.6,
+   "status": "recovering",
+   "note": "1,388 transits in November 2026, the most since late 2023, but tonnage is still about 28% below pre-crisis levels.",
+   "checked": "2026-12-12",
+   "source": "Lloyd's List Intelligence Red Sea Brief",
+   "url": "https://www.lloydslistintelligence.com/resources/blog/red-sea-brief---26-november-2026",
+   "as_of": "2026-11-26",
+   "src_type": "independent",
+   "confidence": "high",
+   "source2": "FDD",
+   "url2": "https://www.fdd.org/analysis/policy-briefs/red-sea-traffic-is-recovering-but-the-houthis-arent-committed-to-freedom-of-navigation/"
+  },
+  {
+   "name": "Strait of Malacca",
+   "lon": 100.8,
+   "lat": 2.6,
+   "status": "open",
+   "note": "Main sea route between the Indian Ocean and East Asia, carrying most of China's, Japan's and South Korea's imported oil.",
+   "checked": "2026-12-12",
+   "source": "Long-standing, widely documented",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference",
+   "confidence": "high"
+  },
+  {
+   "name": "Taiwan Strait",
+   "lon": 119.8,
+   "lat": 24.3,
+   "status": "open",
+   "note": "Busy commercial route that PLA exercises can close at short notice; ships often divert east of Taiwan during drills.",
+   "checked": "2026-12-12",
+   "source": "Long-standing, widely documented",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference",
+   "confidence": "high"
+  },
+  {
+   "name": "Luzon Strait",
+   "lon": 121.0,
+   "lat": 20.6,
+   "status": "open",
+   "note": "Main route between the South China Sea and the Pacific, and a key passage for submarines and data cables.",
+   "checked": "2026-12-12",
+   "source": "Long-standing, widely documented",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference",
+   "confidence": "high"
+  },
+  {
+   "name": "Turkish Straits (Bosporus)",
+   "lon": 29.05,
+   "lat": 41.12,
+   "status": "restricted",
+   "note": "Türkiye has kept the straits closed to warships of the countries at war since 2022 under the Montreux Convention, sealing Russia's Black Sea Fleet in the Black Sea.",
+   "checked": "2026-12-12",
+   "source": "Long-standing, widely documented",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference",
+   "confidence": "high"
+  },
+  {
+   "name": "Danish Straits",
+   "lon": 11.0,
+   "lat": 55.6,
+   "status": "open",
+   "note": "The Baltic Sea's only outlet; Russian oil exports from Baltic ports and shadow-fleet tankers pass through here.",
+   "checked": "2026-12-12",
+   "source": "Long-standing, widely documented",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference",
+   "confidence": "high"
+  },
+  {
+   "name": "Strait of Gibraltar",
+   "lon": -5.6,
+   "lat": 35.95,
+   "status": "open",
+   "note": "Gateway between the Atlantic and the Mediterranean.",
+   "checked": "2026-12-12",
+   "source": "Long-standing, widely documented",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference",
+   "confidence": "high"
+  },
+  {
+   "name": "Panama Canal",
+   "lon": -79.7,
+   "lat": 9.1,
+   "status": "open",
+   "note": "Links the Atlantic and Pacific; a focus of US–China competition over port operations.",
+   "checked": "2026-12-12",
+   "source": "Long-standing, widely documented",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference",
+   "confidence": "high"
+  }
+ ],
+ "lines": [
+  {
+   "name": "Nord Stream 1 and 2",
+   "kind": "pipeline",
+   "status": "destroyed",
+   "coords": [
+    [
+     28.7,
+     60.7
+    ],
+    [
+     26.5,
+     59.9
+    ],
+    [
+     20.5,
+     57.5
+    ],
+    [
+     15.5,
+     55.4
+    ],
+    [
+     13.65,
+     54.15
+    ]
+   ],
+   "note": "Russia–Germany gas lines under the Baltic, blown up in September 2022 and idle since.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "TurkStream",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     37.3,
+     44.9
+    ],
+    [
+     33.5,
+     43.3
+    ],
+    [
+     28.0,
+     41.63
+    ],
+    [
+     26.5,
+     42.4
+    ],
+    [
+     21.0,
+     44.8
+    ],
+    [
+     19.5,
+     46.2
+    ]
+   ],
+   "note": "Russia's last working gas route to Europe since transit through Ukraine stopped in January 2025, via Türkiye, Bulgaria, Serbia and Hungary.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Ukrainian gas transit",
+   "kind": "pipeline",
+   "status": "halted",
+   "coords": [
+    [
+     35.3,
+     51.2
+    ],
+    [
+     30.5,
+     50.2
+    ],
+    [
+     22.3,
+     48.6
+    ]
+   ],
+   "note": "Soviet-era route that carried Russian gas across Ukraine to Europe until Ukraine let its contract expire on 1 January 2025.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Yamal–Europe",
+   "kind": "pipeline",
+   "status": "halted",
+   "coords": [
+    [
+     34.97,
+     57.0
+    ],
+    [
+     27.5,
+     53.9
+    ],
+    [
+     21.0,
+     52.2
+    ],
+    [
+     14.55,
+     52.35
+    ]
+   ],
+   "note": "Russia–Poland–Germany gas line, unused since 2022.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Druzhba oil pipeline, southern branch",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     52.3,
+     54.9
+    ],
+    [
+     50.1,
+     53.2
+    ],
+    [
+     32.7,
+     52.9
+    ],
+    [
+     25.2,
+     50.1
+    ],
+    [
+     22.2,
+     48.7
+    ],
+    [
+     19.0,
+     47.5
+    ]
+   ],
+   "note": "Carries Russian crude across Ukraine to Hungary and Slovakia, the last EU buyers. Damaged in a strike on 27 January 2026 and restarted on 22 April 2026 after repairs.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "World Pipelines, citing Reuters",
+   "url": "https://www.worldpipelines.com/business-news/22042026/druzhba-pipeline-restarts-russian-oil-flows-to-europe/amp/",
+   "as_of": "2026-04-22",
+   "src_type": "independent"
+  },
+  {
+   "name": "Druzhba oil pipeline, northern branch",
+   "kind": "pipeline",
+   "status": "halted",
+   "coords": [
+    [
+     32.7,
+     52.9
+    ],
+    [
+     29.2,
+     52.0
+    ],
+    [
+     23.7,
+     52.1
+    ],
+    [
+     19.7,
+     52.5
+    ],
+    [
+     14.3,
+     53.06
+    ]
+   ],
+   "note": "Through Belarus to Poland and Germany, which no longer buy Russian oil; Kazakh crude to Germany's Schwedt refinery stopped in May 2026.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "World Pipelines, citing Reuters",
+   "url": "https://www.worldpipelines.com/business-news/22042026/druzhba-pipeline-restarts-russian-oil-flows-to-europe/amp/",
+   "as_of": "2026-04-22",
+   "src_type": "independent"
+  },
+  {
+   "name": "Power of Siberia",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     108.0,
+     60.3
+    ],
+    [
+     123.9,
+     54.0
+    ],
+    [
+     127.5,
+     50.3
+    ],
+    [
+     124.5,
+     46.0
+    ],
+    [
+     121.5,
+     41.0
+    ],
+    [
+     118.8,
+     32.0
+    ]
+   ],
+   "note": "Russia's gas line to China, carrying about 38 billion cubic meters a year.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "The Moscow Times",
+   "url": "https://www.themoscowtimes.com/2026/08/06/what-the-power-of-siberia-2-deal-really-means-for-russia-and-china",
+   "as_of": "2026-08-06",
+   "src_type": "independent"
+  },
+  {
+   "name": "Power of Siberia 2 (planned)",
+   "kind": "pipeline",
+   "status": "planned",
+   "coords": [
+    [
+     75.0,
+     64.0
+    ],
+    [
+     86.0,
+     55.0
+    ],
+    [
+     98.0,
+     50.5
+    ],
+    [
+     106.9,
+     47.9
+    ],
+    [
+     111.9,
+     43.7
+    ],
+    [
+     116.4,
+     40.0
+    ]
+   ],
+   "note": "Planned 50-billion-cubic-meter line from western Siberia to China via Mongolia. A memorandum was signed but construction has not started, and it is unlikely to operate before 2030.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "The Moscow Times",
+   "url": "https://www.themoscowtimes.com/2026/11/19/has-the-iran-war-sealed-the-fate-of-power-of-siberia-2",
+   "as_of": "2026-11-19",
+   "src_type": "independent"
+  },
+  {
+   "name": "ESPO oil pipeline",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     98.0,
+     55.9
+    ],
+    [
+     110.0,
+     56.5
+    ],
+    [
+     123.9,
+     54.0
+    ],
+    [
+     129.0,
+     49.0
+    ],
+    [
+     133.0,
+     42.75
+    ]
+   ],
+   "note": "Eastern Siberia–Pacific line carrying Russian crude to the Pacific coast, with a branch to China.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "ESPO branch to China",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     123.9,
+     54.0
+    ],
+    [
+     124.6,
+     50.5
+    ],
+    [
+     125.0,
+     46.6
+    ]
+   ],
+   "note": "Carries Russian crude to Daqing.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Central Asia–China gas pipeline",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     62.5,
+     37.4
+    ],
+    [
+     66.9,
+     39.6
+    ],
+    [
+     69.6,
+     42.3
+    ],
+    [
+     80.4,
+     44.2
+    ],
+    [
+     87.6,
+     43.8
+    ],
+    [
+     95.0,
+     40.5
+    ],
+    [
+     103.8,
+     36.0
+    ]
+   ],
+   "note": "Turkmen gas to China across Uzbekistan and Kazakhstan; China's largest pipeline gas source.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "China–Myanmar oil and gas pipelines",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     93.55,
+     19.43
+    ],
+    [
+     96.08,
+     21.97
+    ],
+    [
+     97.85,
+     24.0
+    ],
+    [
+     102.7,
+     25.0
+    ]
+   ],
+   "note": "Lets China import oil and gas without passing the Strait of Malacca; runs through Myanmar's war zones.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Baltic Pipe",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     3.0,
+     58.0
+    ],
+    [
+     8.5,
+     55.5
+    ],
+    [
+     12.0,
+     55.3
+    ],
+    [
+     14.8,
+     54.1
+    ]
+   ],
+   "note": "Norwegian gas to Poland via Denmark, opened in 2022.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Balticconnector",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     24.0,
+     60.05
+    ],
+    [
+     24.05,
+     59.35
+    ]
+   ],
+   "note": "Finland–Estonia gas line damaged by a ship's anchor in October 2023 and repaired.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Baku–Tbilisi–Ceyhan",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     49.9,
+     40.4
+    ],
+    [
+     44.8,
+     41.7
+    ],
+    [
+     41.3,
+     39.9
+    ],
+    [
+     35.8,
+     36.9
+    ]
+   ],
+   "note": "Caspian crude to the Mediterranean, bypassing Russia.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Southern Gas Corridor (TANAP and TAP)",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     42.8,
+     41.2
+    ],
+    [
+     41.3,
+     39.9
+    ],
+    [
+     30.5,
+     39.8
+    ],
+    [
+     26.3,
+     41.0
+    ],
+    [
+     19.5,
+     40.7
+    ],
+    [
+     18.35,
+     40.27
+    ]
+   ],
+   "note": "Azerbaijani gas to Europe through Türkiye, Greece and Albania.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Kirkuk–Ceyhan",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     44.4,
+     35.5
+    ],
+    [
+     42.4,
+     37.1
+    ],
+    [
+     35.8,
+     36.9
+    ]
+   ],
+   "note": "Iraqi and Kurdish crude to Türkiye's coast; restarted in September 2025 after a two-year halt.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Saudi East–West pipeline",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     49.7,
+     25.9
+    ],
+    [
+     46.7,
+     24.9
+    ],
+    [
+     42.0,
+     24.4
+    ],
+    [
+     38.06,
+     24.09
+    ]
+   ],
+   "note": "Moves Saudi crude to the Red Sea port of Yanbu, bypassing the Strait of Hormuz.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Habshan–Fujairah",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     53.6,
+     23.85
+    ],
+    [
+     56.35,
+     25.15
+    ]
+   ],
+   "note": "Moves UAE crude to the Gulf of Oman, bypassing the Strait of Hormuz.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "SUMED",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     32.35,
+     29.6
+    ],
+    [
+     29.67,
+     31.07
+    ]
+   ],
+   "note": "Egyptian pipeline from the Red Sea to the Mediterranean, parallel to the Suez Canal.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Transmed and Medgaz",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     3.3,
+     32.9
+    ],
+    [
+     10.2,
+     36.5
+    ],
+    [
+     12.6,
+     37.6
+    ],
+    [
+     15.6,
+     38.2
+    ]
+   ],
+   "note": "Algerian gas to Italy via Tunisia; Medgaz runs separately to Spain.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Medgaz",
+   "kind": "pipeline",
+   "status": "operating",
+   "coords": [
+    [
+     3.3,
+     32.9
+    ],
+    [
+     -1.38,
+     35.3
+    ],
+    [
+     -2.46,
+     36.84
+    ]
+   ],
+   "note": "Algerian gas to Spain.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Red Sea cable corridor",
+   "kind": "cable",
+   "status": "at risk",
+   "coords": [
+    [
+     32.5,
+     30.0
+    ],
+    [
+     34.5,
+     27.5
+    ],
+    [
+     38.5,
+     20.5
+    ],
+    [
+     42.5,
+     14.5
+    ],
+    [
+     43.4,
+     12.6
+    ],
+    [
+     45.5,
+     12.0
+    ],
+    [
+     51.5,
+     12.5
+    ],
+    [
+     60.0,
+     15.0
+    ],
+    [
+     72.8,
+     19.0
+    ]
+   ],
+   "note": "More than a dozen Europe–Asia data cables, including AAE-1, SEA-ME-WE 5 and PEACE. About 17% of global internet traffic passes the southern exit of the Red Sea; three cables were cut in February 2024 after a Houthi strike on the ship Rubymar.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Forbes España",
+   "url": "https://forbes.es/en/nautik-magazine/1005458/the-west-faces-the-challenge-of-protecting-its-undersea-cables-and-pipelines-from-sabotage/",
+   "as_of": "2026",
+   "src_type": "independent"
+  },
+  {
+   "name": "Baltic data cables (C-Lion1 and others)",
+   "kind": "cable",
+   "status": "at risk",
+   "coords": [
+    [
+     24.9,
+     60.15
+    ],
+    [
+     20.0,
+     57.5
+    ],
+    [
+     14.5,
+     55.0
+    ],
+    [
+     12.1,
+     54.2
+    ]
+   ],
+   "note": "Finland–Germany and other Baltic links. Six cable outages occurred in the Baltic within a week between December 2025 and January 2026, part of a series of suspected sabotage cases.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "National Maritime Foundation (India)",
+   "url": "https://maritimeindia.org/elements-of-a-legal-finish-for-the-protection-of-critical-underwater-infrastructure/",
+   "as_of": "2026-01",
+   "src_type": "independent",
+   "source2": "Bulletin of the Atomic Scientists",
+   "url2": "https://thebulletin.org/2026/02/seabed-zero-baltic-sabotage/"
+  },
+  {
+   "name": "Gulf of Finland power and data cables",
+   "kind": "cable",
+   "status": "at risk",
+   "coords": [
+    [
+     25.9,
+     60.4
+    ],
+    [
+     27.0,
+     59.4
+    ]
+   ],
+   "note": "Includes the Estlink 2 power cable, damaged in December 2024, and Helsinki–Tallinn data cables damaged in late 2025.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Bulletin of the Atomic Scientists",
+   "url": "https://thebulletin.org/2026/02/seabed-zero-baltic-sabotage/",
+   "as_of": "2026-02-13",
+   "src_type": "independent"
+  },
+  {
+   "name": "Taiwan–Penghu cable (TPKM3)",
+   "kind": "cable",
+   "status": "at risk",
+   "coords": [
+    [
+     120.2,
+     23.4
+    ],
+    [
+     119.6,
+     23.55
+    ]
+   ],
+   "note": "Cut in February 2025 by the Togo-flagged, Chinese-crewed ship Hong Tai 58 inside Taiwan's territorial sea.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Texas National Security Review",
+   "url": "https://muse.jhu.edu/article/996726",
+   "as_of": "2026-06",
+   "src_type": "independent"
+  },
+  {
+   "name": "Taiwan international cables (north coast)",
+   "kind": "cable",
+   "status": "at risk",
+   "coords": [
+    [
+     121.69,
+     25.2
+    ],
+    [
+     123.0,
+     25.9
+    ],
+    [
+     127.0,
+     27.0
+    ],
+    [
+     130.5,
+     31.0
+    ]
+   ],
+   "note": "Taiwan's links to Japan and beyond. Taiwan investigated a Chinese-crewed ship after an international cable was damaged near the island in January 2025.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Forbes España",
+   "url": "https://forbes.es/en/nautik-magazine/1005458/the-west-faces-the-challenge-of-protecting-its-undersea-cables-and-pipelines-from-sabotage/",
+   "as_of": "2026",
+   "src_type": "independent"
+  },
+  {
+   "name": "Taiwan–Matsu cables",
+   "kind": "cable",
+   "status": "at risk",
+   "coords": [
+    [
+     121.4,
+     25.15
+    ],
+    [
+     119.95,
+     26.15
+    ]
+   ],
+   "note": "Cut twice in February 2023, leaving the Matsu islands with limited internet for weeks.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Transatlantic cables (e.g. MAREA)",
+   "kind": "cable",
+   "status": "operating",
+   "coords": [
+    [
+     -75.98,
+     36.85
+    ],
+    [
+     -50.0,
+     41.5
+    ],
+    [
+     -25.0,
+     43.5
+    ],
+    [
+     -2.93,
+     43.4
+    ]
+   ],
+   "note": "Dozens of cables link North America and Europe; MAREA (Virginia–Bilbao) is one of the largest. Russian spy ships have been tracked mapping North Atlantic seabed infrastructure.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  },
+  {
+   "name": "Norway–Svalbard cable",
+   "kind": "cable",
+   "status": "at risk",
+   "coords": [
+    [
+     16.0,
+     69.3
+    ],
+    [
+     15.6,
+     78.2
+    ]
+   ],
+   "note": "Arctic link damaged in January 2022; Svalbard hosts a major satellite ground station.",
+   "checked": "2026-12-12",
+   "confidence": "high",
+   "source": "Long-standing, widely documented route; drawn approximately",
+   "url": "",
+   "as_of": "",
+   "src_type": "reference"
+  }
+ ]
+}
