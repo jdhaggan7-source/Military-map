@@ -326,7 +326,7 @@ function draw(){
 function alrHtml(d){const lv=d.rank&&d.of?` (${d.rank} of ${d.of})`:"";return `<b>${esc(d.country)}: ${esc(d.level)}${esc(lv)}</b><span>${esc(d.system)}${d.since&&d.since!=="—"?" · since "+esc(d.since):""}</span><br><span>${esc(d.meaning)}${d.note?" "+esc(d.note):""}</span>${srcHtml(d)}`;}
 function carHtml(d){const o=opOf(d.operator);return `<b>${esc(d.name)}</b><span style="color:${esc(o.color)}">${esc(o.name)}</span> <span class="conf">${esc(d.status)}</span><br><span>${esc(d.where)}. ${esc(d.note)}</span>${srcHtml(d)}`;}
 function restyle(){
- gBase.selectAll("circle").attr("r",3.6/Math.sqrt(k)).attr("stroke-width",1.2).attr("display",d=>on[d.operator]!==false?null:"none");
+ gBase.selectAll("circle").attr("r",2.2/Math.pow(k,.65)).attr("stroke-width",.8).attr("display",d=>on[d.operator]!==false?null:"none");
  gHeat.selectAll("circle").attr("r",function(){return (+this.dataset.r)/Math.pow(k,.8);}).attr("display",d=>on["L_"+d.layer]!==false?null:"none");
  gFront.attr("display",on.front?null:"none");
  gUst.attr("display",on.ust?null:"none");
