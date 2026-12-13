@@ -63,7 +63,30 @@ nav a:hover{background:var(--line)}
 .sat{display:inline-block;margin-top:10px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px;text-decoration:none}
 .rowlbl{font-size:13px;color:var(--mute);width:100%;margin:6px 0 -2px}
 .load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:14px}
-.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ctrl{display:flex;flex-direction:column;gap:8px}
+.ctrl details.sec{border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.ctrl summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;font-size:15px;font-weight:500}
+.ctrl summary::-webkit-details-marker{display:none}
+.ctrl summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);margin-left:auto;transition:transform .15s}
+.ctrl details[open]>summary::after{transform:rotate(-135deg)}
+.ctrl summary .sc{font-size:13px;font-weight:400;color:var(--mute)}
+.ctrl .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 12px 12px}
+.ctrl .hint{width:100%;font-size:13px;color:var(--mute);margin:0 0 2px}
+.findbar{display:flex;gap:8px;align-items:center;margin:12px 0;position:relative;flex-wrap:wrap}
+.findbar input{flex:1 1 220px;min-height:44px;border:1px solid var(--line);border-radius:999px;padding:0 16px;font:inherit;font-size:15px;background:var(--card);color:var(--ink)}
+.findbar .share{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
+.qres{position:absolute;left:0;right:0;top:50px;z-index:5;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.12);overflow:hidden}
+.qres button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);padding:10px 14px;font-size:15px;min-height:44px}
+.qres button:last-child{border-bottom:0}.qres button span{display:block;font-size:13px;color:var(--mute)}
+.qres button:hover,.qres button:focus{background:light-dark(#f1f3f5,#2b2f33)}
+.legend{position:absolute;left:12px;top:12px;max-width:min(300px,calc(100% - 90px));max-height:45%;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;font-size:12px;line-height:1.35}
+.legend summary{cursor:pointer;padding:8px 12px;font-weight:600;font-size:13px;list-style:none}
+.legend summary::-webkit-details-marker{display:none}
+.legend .lb{padding:0 12px 10px}
+.legend .lg{margin-top:6px}.legend .lg b{display:block;font-size:12px;color:var(--mute);font-weight:500;margin-bottom:2px}
+.legend .li{display:flex;align-items:center;gap:6px;margin:2px 0}
+.mapbox .legend svg{position:static;inset:auto;width:14px;height:14px;display:inline-block;flex:none}
+.legend .li .dot,.legend .li .heatkey,.legend .li .linekey,.legend .li svg{transform:scale(.85)}
 .chip{display:inline-flex;align-items:center;gap:8px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
 .chip[aria-pressed=false]{opacity:.45}
 .dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid var(--edge);box-shadow:0 0 0 1px var(--line);flex:none}
@@ -80,9 +103,10 @@ nav a:hover{background:var(--line)}
 <div class="load" id="load">Loading map…</div>
 <svg id="svg" role="img" aria-label="World map with troop concentration heat and military base markers"></svg>
 <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Reset view" style="font-size:14px">Reset</button></div>
+<details class="legend" id="legend"><summary>Key</summary><div class="lb" id="legbody"></div></details>
 <div class="panel" id="panel"><b>Tap a glow, the front line or a pin</b><span>Each item shows its source, date and how sure it is. Positions are approximate, at city level.</span></div>
 </div>
-<div class="band" style="padding-bottom:0"><div class="wrap"><div class="weekbar" id="weekbar"><div class="wkhead"><b>Week</b><span id="wklabel">Loading…</span></div><input type="range" id="wk" min="0" max="0" value="0" step="1" aria-label="Choose which week the map shows" disabled><div class="wkticks" id="wkticks"></div><div class="wkdiff" id="wkdiff"></div></div><div class="ctrl" id="ctrl"></div><p class="count" id="count" style="margin:10px 0 0"></p></div></div>
+<div class="band" style="padding-bottom:0"><div class="wrap"><div class="weekbar" id="weekbar"><div class="wkhead"><b>Week</b><span id="wklabel">Loading…</span></div><input type="range" id="wk" min="0" max="0" value="0" step="1" aria-label="Choose which week the map shows" disabled><div class="wkticks" id="wkticks"></div><div class="wkdiff" id="wkdiff"></div></div><div class="findbar"><input id="gq" type="search" placeholder="Search bases, places, ships, countries…" aria-label="Search the map" autocomplete="off"><button class="share" id="share" type="button">Copy link to this view</button><div class="qres" id="gqres" hidden></div></div><div class="ctrl" id="ctrl"></div><p class="count" id="count" style="margin:10px 0 0"></p></div></div>
 </section>
 
 <style>
@@ -254,6 +278,15 @@ const ctrl=$("ctrl");
 ctrl.innerHTML=`<span class="rowlbl">Troop concentrations</span>`+Object.entries(LAYERS).map(([k,v])=>`<button class="chip" data-k="L_${k}" aria-pressed="true"><span class="heatkey ${v.cls}"></span>${v.name} <span class="count">${ZONES.filter(z=>z.layer===k).length}</span></button>`).join("")+`<button class="chip" data-k="front" aria-pressed="true"><span class="linekey"></span>Ukraine front line</button><span class="rowlbl">At sea</span><button class="chip" data-k="car" aria-pressed="true"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-6L5.5,5H-5.5Z" fill="var(--ink)"/></svg>Carriers and warship groups <span class="count">${CAR.length}</span></button><span class="rowlbl">Capitals</span><button class="chip" data-k="alr" aria-pressed="true"><span class="dot" style="background:#e8590c;border-radius:3px"></span>National alert levels <span class="count">${ALR.length}</span></button><span class="rowlbl">US troops present</span><button class="chip" data-k="ust" aria-pressed="false"><span class="dot" style="background:transparent;border-color:#1d4ed8;box-shadow:none"></span>US troops by country (estimate; dashed ring = official count)</button>`
 +`<span class="rowlbl">Bases, by operator</span>`+opsArr.filter(o=>o.group!=="national").map(o=>`<button class="chip" data-k="${esc(o.code)}" aria-pressed="true"><span class="dot" style="background:${esc(o.color)}"></span>${esc(o.name)} <span class="count">${BASES.filter(b=>b.operator===o.code).length}</span></button>`).join("")+(()=>{const nat=opsArr.filter(o=>o.group==="national"),n=BASES.filter(b=>nat.some(o=>o.code===b.operator)).length;return nat.length?`<button class="chip" data-k="G_national" aria-pressed="true"><span class="dot" style="background:conic-gradient(#be123c,#0f766e,#b45309,#4338ca,#be123c)"></span>Other countries' own forces <span class="count">${n}</span></button>`:"";})()+`<span class="rowlbl">Alliances and defense treaties</span>`+ALLY.map(a=>`<button class="chip" data-k="A_${esc(a.id)}" aria-pressed="true"><span class="dot" style="background:${esc(a.color)};border-radius:3px"></span>${esc(a.name)} <span class="count" data-ac="${esc(a.id)}">${a.members.length}</span></button>`).join("")
 +`<span class="rowlbl">Chokepoints and infrastructure</span><button class="chip" data-k="chk" aria-pressed="true"><span class="dot" style="background:#fff;border:2px solid #c92a2a"></span>Chokepoints <span class="count">${INF.chokepoints.length}</span></button><button class="chip" data-k="pipe" aria-pressed="false"><span class="dot" style="background:#8d5524;border-radius:1px;height:3px"></span>Pipelines <span class="count">${INF.lines.filter(l=>l.kind==="pipeline").length}</span></button><button class="chip" data-k="cable" aria-pressed="false"><span class="dot" style="background:#7048e8;border-radius:1px;height:3px"></span>Undersea cables <span class="count">${INF.lines.filter(l=>l.kind==="cable").length}</span></button>`+`<span class="rowlbl">Last 30 days and sanctions</span>`+Object.entries(INCT).map(([k,v])=>`<button class="chip" data-k="I_${k}" aria-pressed="true"><span class="dot" style="background:${v.c};clip-path:polygon(50% 0,62% 35%,100% 50%,62% 65%,50% 100%,38% 65%,0 50%,38% 35%)"></span>${v.n} <span class="count">${INC.events.filter(e=>e.type===k).length}</span></button>`).join("")+`<button class="chip" data-k="san" aria-pressed="false"><span class="dot" style="background:repeating-linear-gradient(45deg,#c92a2a 0 2px,#fff 2px 4px)"></span>Sanctioned countries <span class="count">${SAN.tiers.reduce((n,t)=>n+t.countries.length,0)}</span></button>`+`<span class="rowlbl">Ballistic missile reach (dashed ring = what the country claims, solid = likely real reach)</span>`+MSL.countries.map(c=>`<button class="chip" data-k="M_${esc(c.code)}" aria-pressed="false"><span class="dot" style="background:transparent;border:2px solid ${esc(opOf(c.code).color)};box-shadow:none"></span>${esc(c.name)} <span class="count">${c.systems.length}</span></button>`).join("")+`<span class="rowlbl">Missile defence</span><button class="chip" data-k="ad" aria-pressed="false"><span class="dot" style="background:rgba(18,184,134,.35);border:2px solid #0ca678;box-shadow:none"></span>Area likely protected (80% of missiles stopped) <span class="count">${AD.sites.filter(d=>d.tier!=="limited").length}</span></button><button class="chip" data-k="adl" aria-pressed="false"><span class="dot" style="background:rgba(18,184,134,.12);border:2px dashed #0ca678;box-shadow:none"></span>Limited defence (a few missiles, not a full attack) <span class="count">${AD.sites.filter(d=>d.tier==="limited").length}</span></button>`+`<span class="rowlbl">Naval missile defence (moves with the weekly ship positions)</span><button class="chip" data-k="nd6" aria-pressed="false"><span class="dot" style="background:rgba(25,113,194,.3);border:2px solid #1971c2;box-shadow:none"></span>SM-6 zones around warship groups</button><button class="chip" data-k="nd3" aria-pressed="false"><span class="dot" style="background:rgba(25,113,194,.08);border:2px dashed #1971c2;box-shadow:none"></span>SM-3 long-range shield</button>`;
+const DEF={...on};
+(()=>{const P=new URLSearchParams(location.search).get("f");if(P)P.split(",").forEach(t=>{const k=t.slice(1);if(k in on&&(t[0]==="+"||t[0]==="-"))on[k]=t[0]==="+";});})();
+ctrl.querySelectorAll("button[data-k]").forEach(b=>b.setAttribute("aria-pressed",on[b.dataset.k]!==false&&!!on[b.dataset.k]));
+(()=>{const kids=[...ctrl.childNodes];ctrl.innerHTML="";let cur=null;const wide=matchMedia("(min-width:700px)").matches;
+ kids.forEach(n=>{if(n.nodeType===1&&n.classList.contains("rowlbl")){const t=n.textContent,i=t.indexOf(" (");const d=document.createElement("details");d.className="sec";if(wide&&!ctrl.children.length)d.open=true;
+   d.innerHTML=`<summary><span class="st"></span><span class="sc"></span></summary><div class="chips"></div>`;d.querySelector(".st").textContent=i>0?t.slice(0,i):t;cur=d.querySelector(".chips");
+   if(i>0){const h=document.createElement("p");h.className="hint";h.textContent=t.slice(i+2,-1).replace(/^./,c=>c.toUpperCase())+".";cur.appendChild(h);}ctrl.appendChild(d);}
+  else if(cur&&!(n.nodeType===3&&!n.textContent.trim()))cur.appendChild(n);});})();
+if(!matchMedia("(min-width:700px)").matches)$("legend").open=false;else $("legend").open=true;
 const svg=d3.select("#svg"),box=$("mapbox"),panel=$("panel");
 const g=svg.append("g"),gSea=g.append("g"),gLand=g.append("g"),gAlly=g.append("g"),gSan=g.append("g"),gMsl=g.append("g"),gAD=g.append("g"),gNav=g.append("g"),gHeat=g.append("g"),gInfra=g.append("g"),gFront=g.append("g"),gUst=g.append("g"),gBase=g.append("g"),gClus=g.append("g"),gCar=g.append("g"),gAlr=g.append("g"),gChk=g.append("g"),gInc=g.append("g");
 const defs=svg.append("defs");
@@ -305,14 +338,14 @@ function drawLand(path){
  else if(L)L.textContent=landTried>=2?"Country outlines couldn't load; everything else on the map still works.":"Loading country outlines…";
 }
 function loadLand(){
- get("world50.json").then(G=>{if(!G.features||!G.features.length)throw 0;landFeatures=G.features;landTried=2;draw();})
-  .catch(()=>get("world.topo.json").then(T=>{landFeatures=topoFeatures(T,T.objects.world);landTried=2;draw();})).catch(()=>loadLandCdn());
+ get("world50.json").then(G=>{if(!G.features||!G.features.length)throw 0;landFeatures=G.features;landTried=2;draw();applyPendingView();})
+  .catch(()=>get("world.topo.json").then(T=>{landFeatures=topoFeatures(T,T.objects.world);landTried=2;draw();applyPendingView();})).catch(()=>loadLandCdn());
 }
 function loadLandCdn(){
  const SRC=["https://cdn.jsdelivr.net/npm/datamaps@0.5.10/dist/datamaps.world.min.js","https://unpkg.com/datamaps@0.5.10/dist/datamaps.world.min.js"];
- const tryOne=i=>{if(i>=SRC.length){landTried=2;draw();return;}
+ const tryOne=i=>{if(i>=SRC.length){landTried=2;draw();applyPendingView();return;}
   const sc=document.createElement("script");sc.src=SRC[i];sc.async=true;
-  sc.onload=()=>{try{const T=window.Datamap&&Datamap.prototype.worldTopo;if(!T)throw 0;landFeatures=topoFeatures(T,T.objects.world);landTried=2;draw();}catch(e){tryOne(i+1);}};
+  sc.onload=()=>{try{const T=window.Datamap&&Datamap.prototype.worldTopo;if(!T)throw 0;landFeatures=topoFeatures(T,T.objects.world);landTried=2;draw();applyPendingView();}catch(e){tryOne(i+1);}};
   sc.onerror=()=>tryOne(i+1);document.head.appendChild(sc);};
  tryOne(0);
 }
@@ -493,10 +526,56 @@ svg.call(zoom);
 $("zin").onclick=()=>svg.transition().duration(300).call(zoom.scaleBy,1.8);
 $("zout").onclick=()=>svg.transition().duration(300).call(zoom.scaleBy,1/1.8);
 $("zreset").onclick=()=>svg.transition().duration(300).call(zoom.transform,d3.zoomIdentity);
-ctrl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const key=b.dataset.k;on[key]=!on[key];if(key.startsWith("G_"))opsArr.filter(o=>"G_"+o.group===key).forEach(o=>on[o.code]=on[key]);b.setAttribute("aria-pressed",on[key]);restyle();});
+ctrl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const key=b.dataset.k;on[key]=!on[key];if(key.startsWith("G_"))opsArr.filter(o=>"G_"+o.group===key).forEach(o=>on[o.code]=on[key]);b.setAttribute("aria-pressed",on[key]);restyle();updateUI();});
+function updateUI(){
+ ctrl.querySelectorAll("details.sec").forEach(d=>{const bs=[...d.querySelectorAll("button[data-k]")],n=bs.filter(b=>b.getAttribute("aria-pressed")==="true").length;d.querySelector(".sc").textContent=`${n} of ${bs.length} on`;});
+ const lb=$("legbody");let h="";
+ ctrl.querySelectorAll("details.sec").forEach(d=>{const t=d.querySelector(".st").textContent,bs=[...d.querySelectorAll("button[data-k]")].filter(b=>b.getAttribute("aria-pressed")==="true");if(!bs.length)return;
+  let items;
+  if(/^Bases/.test(t)&&bs.length>3)items=`<div class="li"><span class="dot" style="background:conic-gradient(#1d4ed8,#9d174d,#15803d,#a16207,#1d4ed8)"></span>Dots: bases, coloured by operator (${bs.length} groups on)</div><div class="li"><span class="dot" style="background:#495057;color:#fff;font-size:9px;display:inline-grid;place-items:center">2</span>Number: several bases close together</div>`;
+  else items=bs.map(b=>{const c=b.cloneNode(true);c.querySelectorAll(".count").forEach(x=>x.remove());const sw=c.querySelector(".dot,.heatkey,.linekey,svg");const lbl=c.textContent.trim();return `<div class="li">${sw?sw.outerHTML:""}<span>${esc(lbl)}</span></div>`;}).join("");
+  h+=`<div class="lg"><b>${esc(t)}</b>${items}</div>`;});
+ if(on.adl||on.ad||on.nd3||on.nd6)h+=`<div class="lg"><b>Rings</b><div class="li">Solid edge: likely ~80% protected · dashed: limited</div></div>`;
+ if(MSL.countries.some(c=>on["M_"+c.code]))h+=`<div class="lg"><b>Missile rings</b><div class="li">Dashed: claimed range · solid: likely range · ◇ launch area</div></div>`;
+ lb.innerHTML=h||'<span style="color:var(--mute)">No layers switched on.</span>';
+ scheduleUrl();
+}
+function viewState(){const t=d3.zoomTransform(svg.node()),W=box.clientWidth,H=box.clientHeight,p=new URLSearchParams();
+ const c=proj&&proj.invert([(W/2-t.x)/t.k,(H/2-t.y)/t.k]);if(t.k>1.01&&c&&isFinite(c[0]))p.set("v",`${c[1].toFixed(3)},${c[0].toFixed(3)},${t.k.toFixed(2)}`);
+ const f=Object.keys(on).filter(k=>!!on[k]!==!!DEF[k]).map(k=>(on[k]?"+":"-")+k);if(f.length)p.set("f",f.join(","));return p.toString();}
+let urlT;function scheduleUrl(){clearTimeout(urlT);urlT=setTimeout(()=>{try{const q=viewState();history.replaceState(null,"",location.pathname+(q?"?"+q:"")+location.hash);}catch(e){}},400);}
+const PUBLIC_URL="https://jdhaggan7-source.github.io/Military-map/";
+$("share").addEventListener("click",async()=>{const q=viewState(),u=PUBLIC_URL+(q?"?"+q:"")+"#map",b=$("share");
+ try{await navigator.clipboard.writeText(u);b.textContent="Link copied";setTimeout(()=>b.textContent="Copy link to this view",2000);}
+ catch(e){show(`<b>Link to this view</b><span>Copy this address:</span><br><input readonly value="${esc(u)}" style="width:100%;margin-top:6px;font:inherit;font-size:13px;padding:6px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)">`);}});
+let pendingView=(()=>{const v=new URLSearchParams(location.search).get("v");if(!v)return null;const a=v.split(",").map(Number);return a.length===3&&a.every(isFinite)?a:null;})();
+function applyPendingView(){if(!pendingView||!proj)return;const [la,lo,kk]=pendingView;pendingView=null;const p=proj([lo,la]);if(!p)return;const W=box.clientWidth,H=box.clientHeight,s=Math.max(1,Math.min(60,kk));svg.call(zoom.transform,d3.zoomIdentity.translate(W/2-s*p[0],H/2-s*p[1]).scale(s));}
+zoom.on("end",scheduleUrl);
+function setOn(key,val){on[key]=val;const c=ctrl.querySelector(`[data-k="${CSS.escape(key)}"]`);if(c)c.setAttribute("aria-pressed",String(val));}
+function flyTo(lon,lat,s){location.hash="map";const p=proj([+lon,+lat]);if(!p)return;const W=box.clientWidth,H=box.clientHeight;svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity.translate(W/2-s*p[0],H/2-s*p[1]).scale(s));}
+function flyToFeature(f){location.hash="map";const [[x0,y0],[x1,y1]]=d3.geoPath(proj).bounds(f),W=box.clientWidth,H=box.clientHeight,s=Math.max(1,Math.min(20,.8/Math.max((x1-x0)/W,(y1-y0)/H)));svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity.translate(W/2-s*(x0+x1)/2,H/2-s*(y0+y1)/2).scale(s));}
+let QIDX=null;
+function buildIndex(){const ix=[];
+ BASES.forEach((d,i)=>ix.push({l:d.name,s:"Base · "+opOf(d.operator).name,go:()=>focusBase(i)}));
+ ZONES.forEach(d=>ix.push({l:d.name,s:"Troop concentration"+(d.troops?" · "+d.troops:""),go:()=>{setOn("L_"+d.layer,true);flyTo(d.lon,d.lat,5);show(zoneHtml(d),d,8);}}));
+ CAR.forEach(d=>ix.push({l:d.name,s:"Ship · "+(d.where||""),go:()=>{setOn("car",true);flyTo(d.lon,d.lat,5);show(carHtml(d),d,9);}}));
+ INF.chokepoints.forEach(d=>ix.push({l:d.name,s:"Chokepoint · "+d.status,go:()=>{setOn("chk",true);flyTo(d.lon,d.lat,6);show(chkHtml(d),d,9);}}));
+ INC.events.forEach(d=>ix.push({l:d.title,s:"Incident · "+fmtDate(d.date),go:()=>{setOn("I_"+d.type,true);flyTo(d.lon,d.lat,6);show(incHtml(d),d,12);}}));
+ AD.sites.forEach(d=>ix.push({l:d.name,s:"Missile defence · "+d.system,go:()=>{setOn(d.tier==="limited"?"adl":"ad",true);if(d.circles)flyTo(d.circles[0][0],d.circles[0][1],2);else flyTo(d.lon,d.lat,d.r80_km>500?2.5:6);show(adHtml(d),d.circles?null:d,10);}}));
+ (landFeatures||[]).forEach(f=>{const n=f.properties&&f.properties.name;if(n)ix.push({l:n,s:"Country",go:()=>{flyToFeature(f);show(allyHtml(isoOf(f),f));}});});
+ return ix;}
+const qin=$("gq"),qres=$("gqres");let QHITS=[];
+qin.addEventListener("input",()=>{const t=qin.value.trim().toLowerCase();if(t.length<2){qres.hidden=true;return;}
+ if(!QIDX||QIDX.n!==(landFeatures||[]).length+BASES.length){QIDX=buildIndex();QIDX.n=(landFeatures||[]).length+BASES.length;}
+ QHITS=QIDX.filter(x=>x.l.toLowerCase().includes(t)).sort((a,b)=>(a.l.toLowerCase().startsWith(t)?0:1)-(b.l.toLowerCase().startsWith(t)?0:1)||a.l.length-b.l.length).slice(0,8);
+ qres.innerHTML=QHITS.length?QHITS.map((x,i)=>`<button type="button" data-qi="${i}">${esc(x.l)}<span>${esc(x.s)}</span></button>`).join(""):`<button type="button" disabled>No matches<span>Try a base, city, country, ship or chokepoint</span></button>`;qres.hidden=false;});
+const pick=i=>{const x=QHITS[i];if(!x)return;qres.hidden=true;qin.value=x.l;x.go();restyle();updateUI();};
+qres.addEventListener("click",e=>{const b=e.target.closest("[data-qi]");if(b)pick(+b.dataset.qi);});
+qin.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();pick(0);}else if(e.key==="Escape")qres.hidden=true;});
+document.addEventListener("click",e=>{if(!e.target.closest(".findbar"))qres.hidden=true;});
 function focusBase(i){
  const d=BASES[i];if(!d)return;
- if(on[d.operator]===false){on[d.operator]=true;const og=opOf(d.operator).group;if(og)on["G_"+og]=true;const c=ctrl.querySelector(`[data-k="${CSS.escape(og?"G_"+og:d.operator)}"]`);if(c)c.setAttribute("aria-pressed","true");restyle();}
+ if(on[d.operator]===false){on[d.operator]=true;const og=opOf(d.operator).group;if(og)on["G_"+og]=true;const c=ctrl.querySelector(`[data-k="${CSS.escape(og?"G_"+og:d.operator)}"]`);if(c)c.setAttribute("aria-pressed","true");restyle();updateUI();}
  location.hash="map";
  const [x,y]=proj([+d.lon,+d.lat]),W=box.clientWidth,H=box.clientHeight,s=5;
  svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity.translate(W/2-s*x,H/2-s*y).scale(s));
@@ -558,6 +637,7 @@ get("history/index.json").then(ix=>{
  showWeek(n-1);
  wk.addEventListener("input",()=>showWeek(+wk.value));
 }).catch(()=>{$("weekbar").style.display="none";});
+updateUI();
 loadLand();
 }).catch(err=>{const L=$("load");if(L)L.textContent="The map couldn't start ("+String(err&&err.message||err).slice(0,80)+"). Try reloading the page.";console.error(err);});
 }

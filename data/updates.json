@@ -1,6 +1,10 @@
 [
  {
   "date": "2026-12-12",
+  "text": "Filters are now grouped into fold-out sections showing how many are on. Added a search box for bases, places, ships, chokepoints, incidents, missile defences and countries; a 'Copy link to this view' button that saves your zoom and filters in the link; and a Key on the map that lists only the layers switched on."
+ },
+ {
+  "date": "2026-12-12",
   "text": "Added naval missile defence, two separate chips, both off by default: SM-6 zones (about 40 km) around every US carrier and destroyer group at sea, and SM-3 long-range rings (about 1,200 km, limited defence) where US destroyers are on missile-defence duty. They move with the weekly ship positions."
  },
  {
