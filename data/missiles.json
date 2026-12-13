@@ -1,0 +1,544 @@
+{
+ "as_of": "2026-12-12",
+ "countries": [
+  {
+   "code": "US",
+   "name": "United States",
+   "systems": [
+    {
+     "name": "Minuteman III",
+     "class": "ICBM",
+     "claimed_km": 13000,
+     "likely_km": 13000,
+     "status": "operational",
+     "launch": [
+      [
+       -104.87,
+       41.15,
+       "F.E. Warren AFB, Wyoming"
+      ],
+      [
+       -111.2,
+       47.5,
+       "Malmstrom AFB, Montana"
+      ],
+      [
+       -101.36,
+       48.42,
+       "Minot AFB, North Dakota"
+      ]
+     ],
+     "note": "The only US land-based ballistic missile with strategic range. Published range and independent estimates agree.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/united-states/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "code": "RU",
+   "name": "Russia",
+   "systems": [
+    {
+     "name": "Iskander-M",
+     "class": "SRBM",
+     "claimed_km": 500,
+     "likely_km": 500,
+     "status": "operational",
+     "launch": [
+      [
+       20.5,
+       54.7,
+       "Kaliningrad"
+      ],
+      [
+       36.6,
+       50.6,
+       "Belgorod region"
+      ],
+      [
+       30.3,
+       59.9,
+       "Leningrad region"
+      ]
+     ],
+     "note": "Used throughout the war in Ukraine. Some analysts think it can fly further than the 500 km Russia states, but that is unproven.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/russia/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "Oreshnik",
+     "class": "IRBM",
+     "claimed_km": 5000,
+     "likely_km": 3500,
+     "status": "operational",
+     "launch": [
+      [
+       27.6,
+       53.9,
+       "Belarus (declared deployment)"
+      ]
+     ],
+     "note": "Belarus's defence ministry claims 5,000 km. US estimates run from 3,500 to 5,470 km, so the likely ring uses the low end. Fired at Ukraine in Nov 2024 and Jan 2026.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/missile/oreshnik/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "RS-24 Yars",
+     "class": "ICBM",
+     "claimed_km": 12000,
+     "likely_km": 11000,
+     "status": "operational",
+     "launch": [
+      [
+       83.0,
+       55.3,
+       "Novosibirsk"
+      ],
+      [
+       40.6,
+       56.9,
+       "Teykovo"
+      ]
+     ],
+     "note": "Russia's main road-mobile ICBM.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/russia/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "RS-28 Sarmat",
+     "class": "ICBM",
+     "claimed_km": 35000,
+     "likely_km": null,
+     "status": "testing",
+     "launch": [
+      [
+       89.8,
+       55.3,
+       "Uzhur"
+      ]
+     ],
+     "note": "Putin claims more than 35,000 km, which would reach anywhere on Earth. Western analysts estimate about 18,000 km, and only one launch has been confirmed as successful, so no likely ring is drawn.",
+     "source": "Al Jazeera; Carnegie Endowment",
+     "url": "https://www.aljazeera.com/news/2026/5/13/most-powerful-whats-the-sarmat-missile-russia-has-test-launched?trafficsource=rss",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "code": "CN",
+   "name": "China",
+   "systems": [
+    {
+     "name": "DF-16",
+     "class": "SRBM",
+     "claimed_km": 1000,
+     "likely_km": 800,
+     "status": "operational",
+     "launch": [
+      [
+       117.5,
+       26.5,
+       "Fujian–Jiangxi brigades"
+      ]
+     ],
+     "note": "The main missile aimed across the Taiwan Strait.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/china/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "DF-21D",
+     "class": "MRBM",
+     "claimed_km": 1500,
+     "likely_km": 1500,
+     "status": "operational",
+     "launch": [
+      [
+       113.6,
+       24.8,
+       "Guangdong"
+      ]
+     ],
+     "note": "The anti-ship missile meant to keep carriers away from China's coast.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/china/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "DF-17",
+     "class": "MRBM",
+     "claimed_km": 2500,
+     "likely_km": 1800,
+     "status": "operational",
+     "launch": [
+      [
+       117.0,
+       25.0,
+       "South-east China"
+      ]
+     ],
+     "note": "Carries a hypersonic glide vehicle. Chinese reporting suggests longer ranges than outside estimates.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/china/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "DF-26",
+     "class": "IRBM",
+     "claimed_km": 4000,
+     "likely_km": 4000,
+     "status": "operational",
+     "launch": [
+      [
+       112.5,
+       34.0,
+       "Henan"
+      ]
+     ],
+     "note": "Often called the 'Guam killer': it reaches US bases on Guam from inland China.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/china/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "DF-41",
+     "class": "ICBM",
+     "claimed_km": 15000,
+     "likely_km": 12000,
+     "status": "operational",
+     "launch": [
+      [
+       114.1,
+       32.1,
+       "Henan"
+      ],
+      [
+       106.0,
+       38.5,
+       "North-central China"
+      ]
+     ],
+     "note": "Chinese media cite up to 15,000 km. CSIS gives 12,000–15,000 km, so the likely ring uses the low end.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/china/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "code": "IN",
+   "name": "India",
+   "systems": [
+    {
+     "name": "Agni-II",
+     "class": "MRBM",
+     "claimed_km": 2000,
+     "likely_km": 2000,
+     "status": "operational",
+     "launch": [
+      [
+       79.1,
+       21.1,
+       "Central India"
+      ]
+     ],
+     "note": "Deployment areas are not public, so rings start from central India.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/india/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "Agni-III",
+     "class": "IRBM",
+     "claimed_km": 3000,
+     "likely_km": 3000,
+     "status": "operational",
+     "launch": [
+      [
+       79.1,
+       21.1,
+       "Central India"
+      ]
+     ],
+     "note": "",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/india/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "Agni-V",
+     "class": "ICBM",
+     "claimed_km": 5000,
+     "likely_km": 5000,
+     "status": "operational",
+     "launch": [
+      [
+       79.1,
+       21.1,
+       "Central India"
+      ]
+     ],
+     "note": "India states 'over 5,000 km'. Some outside reports suggest it could go further, but there is no proof.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/india/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "code": "PK",
+   "name": "Pakistan",
+   "systems": [
+    {
+     "name": "Shaheen-II",
+     "class": "MRBM",
+     "claimed_km": 1500,
+     "likely_km": 1500,
+     "status": "operational",
+     "launch": [
+      [
+       72.5,
+       31.5,
+       "Punjab"
+      ]
+     ],
+     "note": "Deployment areas are not public, so rings start from Punjab.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/pakistan/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "Shaheen-III",
+     "class": "MRBM",
+     "claimed_km": 2750,
+     "likely_km": 2750,
+     "status": "operational",
+     "launch": [
+      [
+       72.5,
+       31.5,
+       "Punjab"
+      ]
+     ],
+     "note": "Pakistan's longest-range missile.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/pakistan/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "code": "IL",
+   "name": "Israel",
+   "systems": [
+    {
+     "name": "Jericho II",
+     "class": "MRBM",
+     "claimed_km": null,
+     "likely_km": 1500,
+     "status": "operational",
+     "launch": [
+      [
+       34.9,
+       31.7,
+       "Central Israel"
+      ]
+     ],
+     "note": "Israel publishes nothing about its ballistic missiles. Outside estimates run from 1,500 to 3,500 km; the ring uses the low end.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/israel/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "Jericho III",
+     "class": "ICBM",
+     "claimed_km": null,
+     "likely_km": 4800,
+     "status": "operational",
+     "launch": [
+      [
+       34.9,
+       31.7,
+       "Central Israel"
+      ]
+     ],
+     "note": "No Israeli claim. Outside estimates run from 4,800 to 6,500 km; the ring uses the low end.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/israel/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "code": "KP",
+   "name": "North Korea",
+   "systems": [
+    {
+     "name": "Hwasong-11 (KN-23)",
+     "class": "SRBM",
+     "claimed_km": 600,
+     "likely_km": 690,
+     "status": "operational",
+     "launch": [
+      [
+       125.8,
+       39.0,
+       "North Korea"
+      ]
+     ],
+     "note": "Also supplied to Russia and fired at Ukraine.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/dprk/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "Hwasong-12",
+     "class": "IRBM",
+     "claimed_km": 4500,
+     "likely_km": 4500,
+     "status": "operational",
+     "launch": [
+      [
+       125.8,
+       39.0,
+       "North Korea"
+      ]
+     ],
+     "note": "Can reach Guam.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/dprk/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "Hwasong-19",
+     "class": "ICBM",
+     "claimed_km": 15000,
+     "likely_km": 15000,
+     "status": "operational",
+     "launch": [
+      [
+       125.8,
+       39.0,
+       "North Korea"
+      ]
+     ],
+     "note": "Tested in 2024. US intelligence says North Korea has tested ICBMs able to reach the entire US. Whether its warhead survives re-entry is still unproven.",
+     "source": "Congressional Research Service",
+     "url": "https://www.everycrsreport.com/files/2026-10-13_IF10472_41de9844f8b4ffa47f4db978eac049ce027c4bb6.html",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "Hwasong-20",
+     "class": "ICBM",
+     "claimed_km": 15000,
+     "likely_km": null,
+     "status": "untested",
+     "launch": [
+      [
+       125.8,
+       39.0,
+       "North Korea"
+      ]
+     ],
+     "note": "Paraded in Oct 2025 and called the country's most powerful weapon, but never flight-tested, so no likely ring is drawn.",
+     "source": "Arms Control Association",
+     "url": "https://www.armscontrol.org/act/2025-11/news/north-and-south-korea-invest-new-missiles",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "code": "IR",
+   "name": "Iran",
+   "systems": [
+    {
+     "name": "Zolfaghar / Fateh family",
+     "class": "SRBM",
+     "claimed_km": 700,
+     "likely_km": 700,
+     "status": "operational",
+     "launch": [
+      [
+       47.1,
+       34.3,
+       "Western Iran"
+      ],
+      [
+       56.3,
+       27.2,
+       "Gulf coast"
+      ]
+     ],
+     "note": "The short-range missiles that threaten Gulf bases and shipping.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/iran/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "Emad",
+     "class": "MRBM",
+     "claimed_km": 1700,
+     "likely_km": 1500,
+     "status": "operational",
+     "launch": [
+      [
+       47.1,
+       34.3,
+       "Western Iran"
+      ]
+     ],
+     "note": "Iran claims 1,700 km; US estimates are closer to 1,500 km.",
+     "source": "USIP Iran Primer",
+     "url": "https://iranprimer.usip.org/node/8856",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    },
+    {
+     "name": "Khorramshahr / Sejjil",
+     "class": "MRBM",
+     "claimed_km": 2000,
+     "likely_km": 2000,
+     "status": "operational",
+     "launch": [
+      [
+       53.4,
+       35.5,
+       "Semnan"
+      ]
+     ],
+     "note": "Iran's longest-range missiles. Iran says it limits itself to 2,000 km. Launchers and stocks were hit hard in the 2025 and 2026 wars.",
+     "source": "CSIS Missile Defense Project",
+     "url": "https://missilethreat.csis.org/country/iran/",
+     "src_type": "research",
+     "as_of": "2026-12-12"
+    }
+   ]
+  }
+ ]
+}
