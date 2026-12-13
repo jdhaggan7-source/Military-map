@@ -1,19 +1,74 @@
 [
-{"date": "2026-12-10", "text": "Site launched: 80 concentration zones, 150 bases, 12 ranked hotspots."},
-{"date": "2026-12-10", "text": "Accuracy update. Removed US forces from Syria and Iraq (left Apr and Sep 2026; Erbil pin removed). Germany updated for the 2nd Cavalry withdrawal. Caribbean surge lowered. Ukraine figures updated to June 2026. Heat now split into active combat, standing forces and temporary surges, sized by reported troop numbers where known. Every item now shows its source, date and confidence. Added the Ukraine front line, 8 NATO battlegroups, 7 UN missions and Japanese, Italian and UAE bases abroad."},
-{"date": "2026-12-10", "text": "Loaded the full Defense Manpower Data Center location report (30 Sep 2026): official US active-duty counts for all 175 overseas locations and every state. New US troops by country layer and table. US home-base glows are now sized from state counts. Notes added where the official count misses rotating forces (Djibouti, Kuwait, Qatar, Poland, Romania). UK corrected to 10,372."},
-{"date": "2026-12-10", "text": "US troop layer now shows estimated actual presence instead of the bare official count. Sourced estimates replace the official figure where rotating or deployed forces are large: South Korea ~28,500, Poland ~10,000, Kuwait ~13,500, Qatar ~10,000, Bahrain ~9,000, Djibouti ~4,000, Jordan ~3,800, UAE ~3,500, Saudi Arabia ~2,700, Romania ~1,000. The official count is shown as a dashed ring and in every popup for context."},
-{"date": "2026-12-10", "text": "Source grading: every item now names its type of source (own government, opposing government, other government, independent, editor's estimate or well-documented installation). High confidence now requires official records or two independent sources; a single source from a party to a conflict, another government or the editor is capped at medium. Russia: Moscow, Kaliningrad and Far East glows lowered because many units there are fighting in Ukraine; Finland-border zone now uses Finland's figure of about 20,000 troops, with new pins at Novaya Vilga, Kamenka, Kandalaksha and Pechenga. China: Taiwan Strait glows now sized from monthly PLA sortie counts; added headquarters of all 13 PLA group armies."},
-{"date": "2026-12-10", "text": "Added carriers and amphibious groups: four US carrier strike groups and two amphibious groups at their 7 Dec 2026 positions (USNI Fleet Tracker), plus China's three carriers, the UK's Prince of Wales, France's Charles de Gaulle, Italy's Cavour, India's two carriers, Japan's Kaga and Russia's out-of-service Kuznetsov. Ships whose positions aren't published are shown at home port and marked low confidence."},
-{"date": "2026-12-10", "text": "Added national alert and readiness levels at 19 capitals. The US does not publish its DEFCON level, so Washington shows 'not published' rather than an unofficial estimate. Official levels shown for the UK, France, Poland, Ukraine, Russia, the Netherlands, Denmark, Sweden, Australia and Israel; eight major countries publish no national level."},
-{"date": "2026-12-11", "text": "China rebuilt with troop estimates. The five theater glows are replaced by glows at all 13 PLA group armies, each estimated at 45,000–60,000 troops (China publishes no figures; the Pentagon puts the PLA ground force at about 915,000). India–China border now sized at more than 50,000 PLA troops. Added Xinjiang and Tibet military districts. Taiwan Strait and India–China table rows updated."},
-{"date": "2026-12-11", "text": "Removed alert-level markers for countries with no public national level (China, Japan, South Korea, India, Germany, Iran, North Korea, Taiwan)."},
-{"date": "2026-12-11", "text": "Every heat glow now carries a troop estimate and is sized by it. Sourced figures: Russian Pokrovsk grouping 106,000, Sumy border 50,000, North Korea's forward forces about 700,000, Israeli forces in Gaza about 25,000, Kashmir LoC about 200,000, Gulf US surge numbers. The rest are marked as editor's estimates with low confidence. Türkiye split into its four field armies plus Northern Cyprus."},
-{"date": "2026-12-11", "text": "Added warship groups beyond carriers: US surface groups in the Arabian Sea, Red Sea, Mediterranean and Indian Ocean; China's Gulf of Aden task force; Russia's Mediterranean escort and its Black Sea Fleet bottled up in Novorossiysk; and Russia's two Kirov-class battlecruisers. No navy currently has a battleship in service."},
-{"date": "2026-12-11", "text": "Added a week slider under the map and saved the first weekly snapshot. From now on the map is updated every Monday afternoon, and each update adds a step to the slider showing what changed."},
-{"date": "2026-12-12", "text": "Added Ukrainian forces along the front as a new blue-and-yellow layer: seven sectors from Sumy to Kherson, about 310,000 troops in all. Ukraine publishes no figures by sector, so these are editor's estimates."},
-{"date": "2026-12-12", "text": "Removed doubt labels from base locations. Bases are now flagged only where there is a real reason their status may change: Bosaso (contested), Tartus and Hmeimim (Syria handover deal) and Grafenwöhr–Vilseck (named for withdrawal)."},
-{"date": "2026-12-12", "text": "Added about 520 bases: major home bases of the US, Russia, China, the UK, France, India, Pakistan, Israel and North Korea, and the main bases of every country with more than about 100,000 active troops, from Iran and South Korea to Brazil and Nigeria. Other countries' own bases share one filter button."},
-{"date": "2026-12-12", "text": "Added alliances and defense treaties as shaded countries (NATO, US treaty allies, CSTO, Russia–North Korea, China–North Korea, the August 2026 Mecca pact and the GCC), plus 10 shipping chokepoints with their current status, 22 major pipelines and 8 undersea cable routes."},
-{"date": "2026-12-12", "text": "Added a layer of the past 30 days' strikes, fighting, attacks at sea, airspace intrusions and missile tests (16 events), sanctions shading for 14 countries (off by default), and a 30-day report section. Pipelines now start switched off."}
+ {
+  "date": "2026-12-12",
+  "text": "Fixed alliance and sanctions shading: country outlines are now bundled with the site instead of loaded from an outside server, and the shading is stronger. Alliance chips show how many members are shaded."
+ },
+ {
+  "date": "2026-12-10",
+  "text": "Site launched: 80 concentration zones, 150 bases, 12 ranked hotspots."
+ },
+ {
+  "date": "2026-12-10",
+  "text": "Accuracy update. Removed US forces from Syria and Iraq (left Apr and Sep 2026; Erbil pin removed). Germany updated for the 2nd Cavalry withdrawal. Caribbean surge lowered. Ukraine figures updated to June 2026. Heat now split into active combat, standing forces and temporary surges, sized by reported troop numbers where known. Every item now shows its source, date and confidence. Added the Ukraine front line, 8 NATO battlegroups, 7 UN missions and Japanese, Italian and UAE bases abroad."
+ },
+ {
+  "date": "2026-12-10",
+  "text": "Loaded the full Defense Manpower Data Center location report (30 Sep 2026): official US active-duty counts for all 175 overseas locations and every state. New US troops by country layer and table. US home-base glows are now sized from state counts. Notes added where the official count misses rotating forces (Djibouti, Kuwait, Qatar, Poland, Romania). UK corrected to 10,372."
+ },
+ {
+  "date": "2026-12-10",
+  "text": "US troop layer now shows estimated actual presence instead of the bare official count. Sourced estimates replace the official figure where rotating or deployed forces are large: South Korea ~28,500, Poland ~10,000, Kuwait ~13,500, Qatar ~10,000, Bahrain ~9,000, Djibouti ~4,000, Jordan ~3,800, UAE ~3,500, Saudi Arabia ~2,700, Romania ~1,000. The official count is shown as a dashed ring and in every popup for context."
+ },
+ {
+  "date": "2026-12-10",
+  "text": "Source grading: every item now names its type of source (own government, opposing government, other government, independent, editor's estimate or well-documented installation). High confidence now requires official records or two independent sources; a single source from a party to a conflict, another government or the editor is capped at medium. Russia: Moscow, Kaliningrad and Far East glows lowered because many units there are fighting in Ukraine; Finland-border zone now uses Finland's figure of about 20,000 troops, with new pins at Novaya Vilga, Kamenka, Kandalaksha and Pechenga. China: Taiwan Strait glows now sized from monthly PLA sortie counts; added headquarters of all 13 PLA group armies."
+ },
+ {
+  "date": "2026-12-10",
+  "text": "Added carriers and amphibious groups: four US carrier strike groups and two amphibious groups at their 7 Dec 2026 positions (USNI Fleet Tracker), plus China's three carriers, the UK's Prince of Wales, France's Charles de Gaulle, Italy's Cavour, India's two carriers, Japan's Kaga and Russia's out-of-service Kuznetsov. Ships whose positions aren't published are shown at home port and marked low confidence."
+ },
+ {
+  "date": "2026-12-10",
+  "text": "Added national alert and readiness levels at 19 capitals. The US does not publish its DEFCON level, so Washington shows 'not published' rather than an unofficial estimate. Official levels shown for the UK, France, Poland, Ukraine, Russia, the Netherlands, Denmark, Sweden, Australia and Israel; eight major countries publish no national level."
+ },
+ {
+  "date": "2026-12-11",
+  "text": "China rebuilt with troop estimates. The five theater glows are replaced by glows at all 13 PLA group armies, each estimated at 45,000–60,000 troops (China publishes no figures; the Pentagon puts the PLA ground force at about 915,000). India–China border now sized at more than 50,000 PLA troops. Added Xinjiang and Tibet military districts. Taiwan Strait and India–China table rows updated."
+ },
+ {
+  "date": "2026-12-11",
+  "text": "Removed alert-level markers for countries with no public national level (China, Japan, South Korea, India, Germany, Iran, North Korea, Taiwan)."
+ },
+ {
+  "date": "2026-12-11",
+  "text": "Every heat glow now carries a troop estimate and is sized by it. Sourced figures: Russian Pokrovsk grouping 106,000, Sumy border 50,000, North Korea's forward forces about 700,000, Israeli forces in Gaza about 25,000, Kashmir LoC about 200,000, Gulf US surge numbers. The rest are marked as editor's estimates with low confidence. Türkiye split into its four field armies plus Northern Cyprus."
+ },
+ {
+  "date": "2026-12-11",
+  "text": "Added warship groups beyond carriers: US surface groups in the Arabian Sea, Red Sea, Mediterranean and Indian Ocean; China's Gulf of Aden task force; Russia's Mediterranean escort and its Black Sea Fleet bottled up in Novorossiysk; and Russia's two Kirov-class battlecruisers. No navy currently has a battleship in service."
+ },
+ {
+  "date": "2026-12-11",
+  "text": "Added a week slider under the map and saved the first weekly snapshot. From now on the map is updated every Monday afternoon, and each update adds a step to the slider showing what changed."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Added Ukrainian forces along the front as a new blue-and-yellow layer: seven sectors from Sumy to Kherson, about 310,000 troops in all. Ukraine publishes no figures by sector, so these are editor's estimates."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Removed doubt labels from base locations. Bases are now flagged only where there is a real reason their status may change: Bosaso (contested), Tartus and Hmeimim (Syria handover deal) and Grafenwöhr–Vilseck (named for withdrawal)."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Added about 520 bases: major home bases of the US, Russia, China, the UK, France, India, Pakistan, Israel and North Korea, and the main bases of every country with more than about 100,000 active troops, from Iran and South Korea to Brazil and Nigeria. Other countries' own bases share one filter button."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Added alliances and defense treaties as shaded countries (NATO, US treaty allies, CSTO, Russia–North Korea, China–North Korea, the August 2026 Mecca pact and the GCC), plus 10 shipping chokepoints with their current status, 22 major pipelines and 8 undersea cable routes."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Added a layer of the past 30 days' strikes, fighting, attacks at sea, airspace intrusions and missile tests (16 events), sanctions shading for 14 countries (off by default), and a 30-day report section. Pipelines now start switched off."
+ }
 ]
