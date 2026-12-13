@@ -1,6 +1,10 @@
 [
  {
   "date": "2026-12-12",
+  "text": "Map now zooms about four times closer (up to 60x) with more detailed Natural Earth coastlines and borders. Every base, glow, chokepoint, ship, alert level, incident and missile-defence panel has a 'View on satellite' button that opens Google Maps at that spot."
+ },
+ {
+  "date": "2026-12-12",
   "text": "Added a 'Limited defence' layer (off by default): the US homeland interceptors cover all 50 states and Moscow's missile shield covers the capital, against a handful of missiles but not a full-scale attack."
  },
  {

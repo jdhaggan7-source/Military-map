@@ -60,6 +60,7 @@ nav a:hover{background:var(--line)}
 .panel .warn{display:inline-block;margin-top:6px;font-size:12px;padding:2px 8px;border-radius:999px;background:light-dark(#fff3bf,#3b3000);color:light-dark(#7a5b00,#ffd43b)}
 .panel .x{position:absolute;top:4px;right:4px;min-height:36px;width:36px;border:0;background:none;color:var(--mute);font-size:18px}
 .conf{font-size:12px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.sat{display:inline-block;margin-top:10px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px;text-decoration:none}
 .rowlbl{font-size:13px;color:var(--mute);width:100%;margin:6px 0 -2px}
 .load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:14px}
 .ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -190,7 +191,7 @@ td:first-child{font-weight:600}
 <div><h3>Alliances and infrastructure</h3><p>Countries are shaded by the defense treaties that bind them: NATO, US treaty allies, the Russia-led CSTO, the Russia–North Korea and China–North Korea treaties, the 2026 Mecca pact and the GCC. Tap a country to see every treaty it belongs to. Chokepoints are marked by status (red disrupted, orange restricted, amber recovering, grey open). Pipelines are brown, dashed when halted, destroyed or only planned; undersea cables are dotted purple. Routes are drawn approximately.</p></div><div><h3>Last 30 days and sanctions</h3><p>Stars mark notable events from the past 30 days: strikes, ground fighting, attacks at sea, airspace intrusions and missile tests, each with its date and source. Events older than 30 days drop off at the weekly update. Striped countries are under sanctions: dark red for comprehensive or broad sanctions, orange for targeted sanctions or UN arms embargoes (switched off by default). The 30-day report above the hotspots table summarises the same period.</p></div><div><h3>Pins</h3><p>Publicly acknowledged installations, placed at city level. Major bases are listed for every country with nuclear weapons and every country with more than about 100,000 active troops: headquarters, main army formations, air bases, naval bases, missile bases and launch sites. Base locations are treated as settled; a base is only flagged when there is a real reason its status may have changed, such as a withdrawal or a contested deal. Many smaller sites, rotating positions and classified locations are left out.</p></div>
 <div><h3>Missile reach and missile defence</h3><p>Both layers start switched off. Each ballistic missile ring is drawn from a known or likely launch area; mobile launchers can move, so treat the rings as a guide. A <b>dashed ring</b> is the range the country itself claims. A <b>solid ring</b> is the likely real range, using the lower end of independent estimates (mostly the CSIS Missile Defense Project). Where a missile has never been proven in flight, only the claim is shown. Submarine-launched missiles are left out because their launch points move. The <b>green missile-defence areas</b> are the editor's estimate of where about 4 in 5 incoming ballistic missiles of the kind each system is built for would probably be stopped, assuming two interceptors per target and enough interceptors on hand. Real results depend on salvo size, decoys and stocks, so these are rough. <b>Dashed green areas</b> are limited defences, such as the US homeland interceptors and Moscow's missile shield: built to stop a handful of missiles, but they would be overwhelmed by a large attack.</p></div>
 <div><h3>The front line</h3><p>The Ukraine line is hand-traced from public battle maps. It shows the general line of contact to within tens of kilometres, not village by village.</p></div>
-<div><h3>Limits</h3><p>US overseas counts come from quarterly Defense Department data, which leaves out temporary surges; those come from news reporting. Troop numbers for Russia's forces are Ukrainian estimates. Deployments move, so check recent reporting before relying on any single point.</p></div>
+<div><h3>Limits</h3><p>US overseas counts come from quarterly Defense Department data, which leaves out temporary surges; those come from news reporting. Troop numbers for Russia's forces are Ukrainian estimates. Deployments move, so check recent reporting before relying on any single point. Each panel has a "View on satellite" button that opens Google Maps at that spot; since most positions are city-level, the installation may be nearby rather than in the centre of the view. Country outlines are from Natural Earth (1:50m).</p></div>
 </div>
 <p class="src count" style="margin-top:14px" id="srclist"></p>
 </div></section>
@@ -259,7 +260,9 @@ const defs=svg.append("defs");
 Object.entries(LAYERS).forEach(([k,v])=>{const rg=defs.append("radialGradient").attr("id","hg-"+k);[[0,v.stops[0],.9],[.35,v.stops[1],.6],[.7,v.stops[2],.22],[1,v.stops[2],0]].forEach(s=>rg.append("stop").attr("offset",s[0]).attr("stop-color",s[1]).attr("stop-opacity",s[2]));});
 let proj,k=1;
 const dark=()=>{const t=document.documentElement.dataset.theme;return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches;};
-function show(html){panel.innerHTML=`<button class="x" aria-label="Close details">×</button>`+html;}
+function satLink(d,z){const la=+d.lat,lo=+d.lon;if(!isFinite(la)||!isFinite(lo)||Math.abs(la)>90||Math.abs(lo)>180)return"";
+ return `<a class="sat" href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${la.toFixed(4)},${lo.toFixed(4)}&amp;zoom=${z||14}&amp;basemap=satellite" target="_blank" rel="noopener">View on satellite ↗</a>`;}
+function show(html,d,z){panel.innerHTML=`<button class="x" aria-label="Close details">×</button>`+html+(d?satLink(d,z):"");}
 panel.addEventListener("click",e=>{if(e.target.closest(".x"))panel.innerHTML=`<b>Tap a glow, the front line or a pin</b><span>Each item shows its source, date and how sure it is.</span>`;});
 function actHtml(d){if(d.activity!=="taiwan"||!TWA||!TWA.months)return"";const mx=Math.max(...TWA.months.map(m=>+m[1]));return `<span class="meta">${esc(TWA.label)}:</span><span style="display:flex;gap:6px;align-items:flex-end;height:44px;margin-top:4px">${TWA.months.map(m=>`<span style="display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--mute)"><span style="width:22px;height:${Math.round(28*(+m[1])/mx)}px;background:#c92a2a;border-radius:3px 3px 0 0"></span>${esc(fmtDate(m[0]).replace(/ \d{4}$/,""))}</span>`).join("")}</span>`;}
 function zoneHtml(d){const L=LAYERS[d.layer]||{name:d.layer};const sized=+d.troops>0?`Sized from ${d.src_type==="editor"?"an estimated":"a reported"} ${(+d.troops).toLocaleString()} troops`:`Size is an editor's estimate (${esc(d.intensity)} of 5)`;return `<b>${esc(d.name)}</b><span>${esc(L.name)}</span><br><span>${esc(d.note)}</span><span class="meta">${sized}</span>${actHtml(d)}${srcHtml(d)}`;}
@@ -302,7 +305,8 @@ function drawLand(path){
  else if(L)L.textContent=landTried>=2?"Country outlines couldn't load; everything else on the map still works.":"Loading country outlines…";
 }
 function loadLand(){
- get("world.topo.json").then(T=>{landFeatures=topoFeatures(T,T.objects.world);landTried=2;draw();}).catch(()=>loadLandCdn());
+ get("world50.json").then(G=>{if(!G.features||!G.features.length)throw 0;landFeatures=G.features;landTried=2;draw();})
+  .catch(()=>get("world.topo.json").then(T=>{landFeatures=topoFeatures(T,T.objects.world);landTried=2;draw();})).catch(()=>loadLandCdn());
 }
 function loadLandCdn(){
  const SRC=["https://cdn.jsdelivr.net/npm/datamaps@0.5.10/dist/datamaps.world.min.js","https://unpkg.com/datamaps@0.5.10/dist/datamaps.world.min.js"];
@@ -358,13 +362,13 @@ function drawAD(path){
  gAD.selectAll("path").data(sites).join("path").attr("class",d=>d.tier==="limited"?"adl":"adh").attr("d",d=>path(geoOf(d)))
   .attr("fill","#12b886").attr("fill-opacity",d=>d.tier==="limited"?.1:.22).attr("stroke","#0ca678").attr("stroke-width",d=>d.tier==="limited"?1.6:1.4).attr("stroke-dasharray",d=>d.tier==="limited"?"6 4":null).attr("vector-effect","non-scaling-stroke").style("cursor","pointer")
   .on("click",(e,d)=>{e.stopPropagation();const lim=d.tier==="limited";
-   show(`<b>${esc(d.name)}</b><span>${lim?"Limited defence":"Likely protected area"} · ${esc(d.system)} · operated by ${esc(opOf(d.operator).name)}</span><br><span>${lim?`<b>Limited defence:</b> ${d.area_iso?"covers the whole country":`about ${esc(fmtKm(d.r80_km))} around the site`} against a handful of incoming missiles. A larger attack would get through.`:`<b>Likely protected area:</b> about ${esc(fmtKm(d.r80_km))} around the site, where roughly 4 in 5 incoming ballistic missiles of the kind it is built for would probably be stopped, if enough interceptors are ready.<br><b>Longest interceptor reach:</b> ${esc(fmtKm(d.max_km))} (against aircraft or in ideal conditions).`}</span><br><span>${esc(d.note)}</span><span class="src">Editor's estimate · ${esc(d.confidence)} confidence · based on ${safeUrl(d.url)?`<a href="${esc(safeUrl(d.url))}" style="color:inherit">${esc(d.source)}</a>`:esc(d.source)}</span>`);});
+   show(`<b>${esc(d.name)}</b><span>${lim?"Limited defence":"Likely protected area"} · ${esc(d.system)} · operated by ${esc(opOf(d.operator).name)}</span><br><span>${lim?`<b>Limited defence:</b> ${d.area_iso?"covers the whole country":`about ${esc(fmtKm(d.r80_km))} around the site`} against a handful of incoming missiles. A larger attack would get through.`:`<b>Likely protected area:</b> about ${esc(fmtKm(d.r80_km))} around the site, where roughly 4 in 5 incoming ballistic missiles of the kind it is built for would probably be stopped, if enough interceptors are ready.<br><b>Longest interceptor reach:</b> ${esc(fmtKm(d.max_km))} (against aircraft or in ideal conditions).`}</span><br><span>${esc(d.note)}</span><span class="src">Editor's estimate · ${esc(d.confidence)} confidence · based on ${safeUrl(d.url)?`<a href="${esc(safeUrl(d.url))}" style="color:inherit">${esc(d.source)}</a>`:esc(d.source)}</span>`,d.area_iso?null:d,10);});
 }
 function drawInc(){
  gInc.selectAll("*").remove();
  const star="M0,-7L2,-2L7,0L2,2L0,7L-2,2L-7,0L-2,-2Z";
  gInc.selectAll("g").data(INC.events).join("g").attr("class","incp").attr("data-t",d=>d.type).attr("data-x",d=>proj([d.lon,d.lat])[0]).attr("data-y",d=>proj([d.lon,d.lat])[1]).style("cursor","pointer")
-  .on("click",(e,d)=>{e.stopPropagation();show(incHtml(d));})
+  .on("click",(e,d)=>{e.stopPropagation();show(incHtml(d),d,12);})
   .each(function(d){const c=(INCT[d.type]||{c:"#495057"}).c;d3.select(this).append("path").attr("d",star).attr("fill",c).attr("stroke","#fff").attr("stroke-width",1.2).attr("vector-effect","non-scaling-stroke");});
 }
 function incHtml(d){const t=INCT[d.type]||{n:d.type};return `<b>${esc(d.title)}</b><span>${esc(t.n)} · ${esc(fmtDate(d.date))}</span><br><span>${esc(d.note)}</span>${srcHtml(d,true)}`;}
@@ -375,7 +379,7 @@ function drawInfra(path){
   const gg=ln.append("g").attr("class","inf "+(pipe?"pipe":"cable")).style("cursor","pointer").on("click",e=>{e.stopPropagation();show(infHtml(d));});
   gg.append("path").attr("d",path(geo)).attr("fill","none").attr("stroke","transparent").attr("stroke-width",12).attr("vector-effect","non-scaling-stroke");
   gg.append("path").attr("d",path(geo)).attr("fill","none").attr("stroke",pipe?"#8d5524":"#7048e8").attr("stroke-opacity",dead?.55:.85).attr("stroke-width",pipe?1.8:1.3).attr("stroke-linecap","round").attr("stroke-dasharray",pipe?(dead?"5 4":null):"1 3").attr("vector-effect","non-scaling-stroke");});
- gChk.selectAll("*").remove();gChk.append("g").attr("class","chk").selectAll("g").data(INF.chokepoints).join("g").attr("class","chkp").attr("data-x",d=>proj([d.lon,d.lat])[0]).attr("data-y",d=>proj([d.lon,d.lat])[1]).style("cursor","pointer").on("click",(e,d)=>{e.stopPropagation();show(chkHtml(d));})
+ gChk.selectAll("*").remove();gChk.append("g").attr("class","chk").selectAll("g").data(INF.chokepoints).join("g").attr("class","chkp").attr("data-x",d=>proj([d.lon,d.lat])[0]).attr("data-y",d=>proj([d.lon,d.lat])[1]).style("cursor","pointer").on("click",(e,d)=>{e.stopPropagation();show(chkHtml(d),d,9);})
   .each(function(d){const el=d3.select(this),c=CHKCOL[d.status]||"#495057";el.append("circle").attr("r",7).attr("fill","#fff").attr("fill-opacity",.85).attr("stroke",c).attr("stroke-width",2.2).attr("vector-effect","non-scaling-stroke");el.append("path").attr("d","M-3.5,-3.5L3.5,3.5M-3.5,3.5L3.5,-3.5").attr("stroke",c).attr("stroke-width",1.6).attr("vector-effect","non-scaling-stroke");});
 }
 function infHtml(d){return `<b>${esc(d.name)}</b><span>${d.kind==="pipeline"?"Pipeline":"Undersea cables"}</span> <span class="conf">${esc(d.status)}</span><br><span>${esc(d.note)}</span>${srcHtml(d,true)}`;}
@@ -392,7 +396,7 @@ function draw(){
  const order=["garrison","surge","combat","ukraine"];
  const zs=ZONES.slice().sort((a,b)=>order.indexOf(a.layer)-order.indexOf(b.layer));
  gHeat.selectAll("circle").data(zs).join("circle").attr("cx",d=>P(d)[0]).attr("cy",d=>P(d)[1]).attr("data-r",d=>(2.5+sizeOf(d)*2.6)*u*glowF(d)).attr("r",d=>(2.5+sizeOf(d)*2.6)*u*glowF(d)/Math.pow(k,.8)).attr("fill",d=>`url(#hg-${LAYERS[d.layer]?d.layer:"garrison"})`).attr("opacity",d=>.45+sizeOf(d)*.11).style("mix-blend-mode",dark()?"screen":"multiply").style("cursor","pointer")
-  .on("click",(e,d)=>show(zoneHtml(d)));
+  .on("click",(e,d)=>show(zoneHtml(d),d,8));
  const line=d3.line().curve(d3.curveCatmullRom.alpha(.5));
  const pts=(FRONT.coords||[]).map(c=>proj([+c[0],+c[1]])).filter(Boolean);
  gFront.selectAll("*").remove();
@@ -406,14 +410,14 @@ function draw(){
  gUst.selectAll("circle.est").data(ustPts).join("circle").attr("class","est").attr("cx",d=>P(d)[0]).attr("cy",d=>P(d)[1]).attr("r",d=>R(d.est)).attr("fill","#1d4ed8").attr("fill-opacity",.1).attr("stroke","#1d4ed8").attr("stroke-width",1.5).attr("vector-effect","non-scaling-stroke").style("cursor","pointer")
   .on("click",(e,d)=>show(ustHtml(d)));
  gBase.selectAll("circle").data(BASES).join("circle").attr("cx",d=>P(d)[0]).attr("cy",d=>P(d)[1]).attr("fill",d=>opOf(d.operator).color).attr("stroke","var(--edge)").attr("stroke-dasharray",d=>d.confidence==="low"?"2 1.5":null).attr("vector-effect","non-scaling-stroke").style("cursor","pointer")
-  .on("click",(e,d)=>show(baseHtml(d)));
+  .on("click",(e,d)=>show(baseHtml(d),d,14));
  gCar.selectAll("*").remove();
  const tri=d=>d.kind==="amphibious"?"M0,-4.5L4,3.5H-4Z":d.kind==="surface"?"M0,-5.5L5,0L0,5.5L-5,0Z":d.kind==="battlecruiser"?"M-8,0L-4.5,-3.5H4.5L8,0L4.5,3.5H-4.5Z":"M0,-6.5L6,5H-6Z";
- gCar.selectAll("g").data(CAR).join("g").attr("class","car").attr("data-x",d=>P(d)[0]).attr("data-y",d=>P(d)[1]).style("cursor","pointer").on("click",(e,d)=>{e.stopPropagation();show(carHtml(d));})
+ gCar.selectAll("g").data(CAR).join("g").attr("class","car").attr("data-x",d=>P(d)[0]).attr("data-y",d=>P(d)[1]).style("cursor","pointer").on("click",(e,d)=>{e.stopPropagation();show(carHtml(d),d,9);})
   .each(function(d){const el=d3.select(this),col=d.status==="not operational"?"#868e96":opOf(d.operator).color,solid=d.status==="at sea";
    el.append("path").attr("d",tri(d)).attr("fill",solid?col:"var(--card)").attr("stroke",solid?"var(--edge)":col).attr("stroke-width",1.6).attr("stroke-dasharray",d.confidence==="low"?"2 1.5":null).attr("vector-effect","non-scaling-stroke");});
  gAlr.selectAll("*").remove();
- gAlr.selectAll("g").data(ALR).join("g").attr("class","alr").attr("data-x",d=>P(d)[0]).attr("data-y",d=>P(d)[1]).style("cursor","pointer").on("click",(e,d)=>{e.stopPropagation();show(alrHtml(d));})
+ gAlr.selectAll("g").data(ALR).join("g").attr("class","alr").attr("data-x",d=>P(d)[0]).attr("data-y",d=>P(d)[1]).style("cursor","pointer").on("click",(e,d)=>{e.stopPropagation();show(alrHtml(d),d,12);})
   .each(function(d){d3.select(this).append("rect").attr("x",-5).attr("y",-5).attr("width",10).attr("height",10).attr("rx",2.5).attr("fill",alrCol(d)).attr("stroke","var(--edge)").attr("stroke-width",1).attr("vector-effect","non-scaling-stroke");});
  restyle();
 }
@@ -437,7 +441,7 @@ function clusterBases(){
  return hid;
 }
 function clusHtml(c){return `<b>${c.m.length} bases here</b><span>They are too close together to show separately at this zoom. Tap one, or zoom in to split them.</span><ul class="clist">${c.m.map(i=>{const b=BASES[i],o=opOf(b.operator);return `<li><button class="lnk" data-bi="${i}">${esc(b.name)}</button> <span style="color:${esc(o.color)}">${esc(o.name)}</span></li>`;}).join("")}</ul><button class="lnk" data-zx="${c.x}" data-zy="${c.y}">Zoom in here</button>`;}
-panel.addEventListener("click",e=>{const b=e.target.closest("[data-bi]");if(b){show(baseHtml(BASES[+b.dataset.bi]));return;}
+panel.addEventListener("click",e=>{const b=e.target.closest("[data-bi]");if(b){show(baseHtml(BASES[+b.dataset.bi]),BASES[+b.dataset.bi],14);return;}
  const z=e.target.closest("[data-zx]");if(z){const W=box.clientWidth,H=box.clientHeight,nk=Math.min(14,Math.max(k*2.5,4));svg.transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(nk).translate(-+z.dataset.zx,-+z.dataset.zy));}});
 function restyle(){
  const hid=clusterBases();
@@ -461,7 +465,7 @@ function restyle(){
  const nz=ZONES.filter(z=>on["L_"+z.layer]!==false).length;
  $("count").textContent=`${BASES.filter(b=>on[b.operator]!==false).length} bases and ${nz} concentration zones shown`;
 }
-const zoom=d3.zoom().scaleExtent([1,14]).on("zoom",e=>{k=e.transform.k;g.attr("transform",e.transform);restyle();});
+const zoom=d3.zoom().scaleExtent([1,60]).on("zoom",e=>{k=e.transform.k;g.attr("transform",e.transform);restyle();});
 svg.call(zoom);
 $("zin").onclick=()=>svg.transition().duration(300).call(zoom.scaleBy,1.8);
 $("zout").onclick=()=>svg.transition().duration(300).call(zoom.scaleBy,1/1.8);
@@ -473,7 +477,7 @@ function focusBase(i){
  location.hash="map";
  const [x,y]=proj([+d.lon,+d.lat]),W=box.clientWidth,H=box.clientHeight,s=5;
  svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity.translate(W/2-s*x,H/2-s*y).scale(s));
- show(baseHtml(d));
+ show(baseHtml(d),d,14);
 }
 function renderGroups(){
  const q=$("q").value.trim().toLowerCase();let n=0;
