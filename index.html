@@ -42,7 +42,7 @@ nav a:hover{background:var(--line)}
 .stamp{font-size:13px;color:var(--mute);margin-top:10px}
 </style>
 <nav><div class="wrap"><span class="brand">Global military footprint</span>
-<div class="scroll"><a href="#map">Map</a><a href="#hotspots">Hotspots</a><a href="#ustroops">US troops</a><a href="#carriers">Navies</a><a href="#alerts">Alert levels</a><a href="#bases">Bases</a><a href="#method">Method</a><a href="#updates">Updates</a></div></div></nav>
+<div class="scroll"><a href="#map">Map</a><a href="#report">30-day report</a><a href="#hotspots">Hotspots</a><a href="#ustroops">US troops</a><a href="#carriers">Navies</a><a href="#alerts">Alert levels</a><a href="#bases">Bases</a><a href="#method">Method</a><a href="#updates">Updates</a></div></div></nav>
 <header class="band top" style="padding-bottom:20px"><div class="wrap">
 <h1>Where the world's troops and bases are</h1>
 <p>Heat marks where forces are massed: front lines, garrison belts, fleet hubs and surge deployments. Pins mark major bases, colored by the country that runs them. Drag to pan, zoom with the buttons or a pinch, and tap anything for details.</p>
@@ -85,6 +85,11 @@ nav a:hover{background:var(--line)}
 </section>
 
 <style>
+.repsum{margin:8px 0 18px;padding-left:20px;font-size:16px}.repsum li{margin:6px 0}
+.repgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.repgrid .rs{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.repgrid h3{margin:0 0 6px;font-size:16px}.repgrid ul{margin:0;padding-left:18px}.repgrid li{margin:6px 0;font-size:14.5px}
+.repgrid .src{display:block;font-size:12.5px;color:var(--mute)}
 .clist{margin:6px 0;padding-left:18px}.clist li{margin:3px 0}
 button.lnk{background:none;border:0;padding:0;color:inherit;font:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
 .weekbar{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:14px}
@@ -105,6 +110,12 @@ td:first-child{font-weight:600}
 .lvl i{display:block;height:100%;background:var(--hot)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-weight:400}.stack td:empty{display:none}}
 </style>
+<section class="band" id="report"><div class="wrap">
+<h2>30-day report</h2>
+<p class="lead" id="repmeta"></p>
+<ul class="repsum" id="repsum"></ul>
+<div class="repgrid" id="repsecs"></div>
+</div></section>
 <section class="band" id="hotspots"><div class="wrap">
 <h2>The biggest concentrations right now</h2>
 <p class="lead">Ranked by how much force is massed and how active it is. Figures are public estimates and change often.</p>
@@ -176,7 +187,7 @@ td:first-child{font-weight:600}
 <div><h3>Weekly updates</h3><p>The map is refreshed every Monday afternoon (US Eastern time): ship positions, front lines, troop figures, alert levels and bases are re-checked against their sources, and every change is logged under Updates. Each update saves a snapshot, and the week slider under the map steps through them and lists what changed. Snapshots start on 11 December 2026; earlier weeks are not reconstructed.</p></div><div><h3>How big each glow is</h3><p>Every glow is sized from a troop number on a log scale (about 100,000 or more is the largest, about 1,500 the smallest). Where no one has published a figure, the number is an editor's estimate built from national totals and known unit sizes; those are marked low confidence and the item says so. Glows show relative mass, not a head count.</p></div>
 <div><h3>Sources and confidence</h3><p>Every item names its source and what kind of source it is: a government reporting its own forces, a government on the opposing side, another government, independent media or research, a well-documented installation, or the editor's estimate. <b>High</b> confidence needs official records, two independent sources, or an installation whose existence nobody disputes. A single source from a party to a conflict, another government or the editor is capped at <b>medium</b>. Anything over six months old is flagged; low-confidence pins have a dashed outline.</p></div>
 <div><h3>Russia and China</h3><p>Neither country publishes where its forces are. Russian troop numbers come from Ukraine, Finland and independent satellite analysis; home garrisons are sized for what is actually there, since many units are fighting in Ukraine. Monthly PLA aircraft sorties near Taiwan, reported by Taiwan's defence ministry, are charted in the Taiwan Strait items. PLA army headquarters come from published orders of battle, and each of the 13 group armies is sized at an outside estimate of 45,000–60,000 troops, since China publishes no unit strengths.</p></div>
-<div><h3>Alliances and infrastructure</h3><p>Countries are shaded by the defense treaties that bind them: NATO, US treaty allies, the Russia-led CSTO, the Russia–North Korea and China–North Korea treaties, the 2026 Mecca pact and the GCC. Tap a country to see every treaty it belongs to. Chokepoints are marked by status (red disrupted, orange restricted, amber recovering, grey open). Pipelines are brown, dashed when halted, destroyed or only planned; undersea cables are dotted purple. Routes are drawn approximately.</p></div><div><h3>Pins</h3><p>Publicly acknowledged installations, placed at city level. Major bases are listed for every country with nuclear weapons and every country with more than about 100,000 active troops: headquarters, main army formations, air bases, naval bases, missile bases and launch sites. Base locations are treated as settled; a base is only flagged when there is a real reason its status may have changed, such as a withdrawal or a contested deal. Many smaller sites, rotating positions and classified locations are left out.</p></div>
+<div><h3>Alliances and infrastructure</h3><p>Countries are shaded by the defense treaties that bind them: NATO, US treaty allies, the Russia-led CSTO, the Russia–North Korea and China–North Korea treaties, the 2026 Mecca pact and the GCC. Tap a country to see every treaty it belongs to. Chokepoints are marked by status (red disrupted, orange restricted, amber recovering, grey open). Pipelines are brown, dashed when halted, destroyed or only planned; undersea cables are dotted purple. Routes are drawn approximately.</p></div><div><h3>Last 30 days and sanctions</h3><p>Stars mark notable events from the past 30 days: strikes, ground fighting, attacks at sea, airspace intrusions and missile tests, each with its date and source. Events older than 30 days drop off at the weekly update. Striped countries are under sanctions: dark red for comprehensive or broad sanctions, orange for targeted sanctions or UN arms embargoes (switched off by default). The 30-day report above the hotspots table summarises the same period.</p></div><div><h3>Pins</h3><p>Publicly acknowledged installations, placed at city level. Major bases are listed for every country with nuclear weapons and every country with more than about 100,000 active troops: headquarters, main army formations, air bases, naval bases, missile bases and launch sites. Base locations are treated as settled; a base is only flagged when there is a real reason its status may have changed, such as a withdrawal or a contested deal. Many smaller sites, rotating positions and classified locations are left out.</p></div>
 <div><h3>The front line</h3><p>The Ukraine line is hand-traced from public battle maps. It shows the general line of contact to within tens of kilometres, not village by village.</p></div>
 <div><h3>Limits</h3><p>US overseas counts come from quarterly Defense Department data, which leaves out temporary surges; those come from news reporting. Troop numbers for Russia's forces are Ukrainian estimates. Deployments move, so check recent reporting before relying on any single point.</p></div>
 </div>
@@ -221,14 +232,18 @@ function srcHtml(d,isBase){
  else if(!d.as_of&&!d.url)h+=`<span class="warn">Not individually verified</span>`;
  return h;
 }
-Promise.all(["operators.json","zones.json","bases.json","hotspots.json","updates.json","frontline.json","us_troops.json","taiwan_activity.json","carriers.json","alert_levels.json","alliances.json","infrastructure.json"].map(get)).then(([opsArr,Z0,B0,HOT,UPD,F0,UST,TWA,C0,A0,ALLY,INF])=>{
+Promise.all(["operators.json","zones.json","bases.json","hotspots.json","updates.json","frontline.json","us_troops.json","taiwan_activity.json","carriers.json","alert_levels.json","alliances.json","infrastructure.json","incidents.json","sanctions.json","report.json"].map(get)).then(([opsArr,Z0,B0,HOT,UPD,F0,UST,TWA,C0,A0,ALLY,INF,INC,SAN,REP])=>{
 let ZONES=Z0,BASES=B0,FRONT=F0,CAR=C0,ALR=A0;const LIVE={zones:Z0,bases:B0,frontline:F0,carriers:C0,alert_levels:A0};
 const OPS={};opsArr.forEach(o=>OPS[o.code]=o);
 const opOf=c=>OPS[c]||{name:c,color:"#78716c"};
-const on={front:true,ust:false,car:true,alr:true,chk:true,pipe:true,cable:true};
-const alrCol=d=>{if(!d.rank||!d.of)return"#868e96";const r=d.rank/d.of;return r>=.99?"#c92a2a":r>.6?"#e8590c":r>.34?"#f59f00":"#2f9e44";};Object.keys(LAYERS).forEach(k=>on["L_"+k]=true);ALLY.forEach(a=>on["A_"+a.id]=true);opsArr.forEach(o=>on[o.code]=true);opsArr.forEach(o=>{if(o.group)on["G_"+o.group]=true;});
+const on={front:true,ust:false,car:true,alr:true,chk:true,pipe:false,cable:true,inc:true,san:false};
+const INCT={strike:{n:"Strikes",c:"#e03131"},clash:{n:"Ground fighting",c:"#9c36b5"},naval:{n:"Attacks at sea",c:"#1971c2"},airspace:{n:"Airspace intrusions",c:"#0ca678"},missile:{n:"Missile tests",c:"#f08c00"}};
+const alrCol=d=>{if(!d.rank||!d.of)return"#868e96";const r=d.rank/d.of;return r>=.99?"#c92a2a":r>.6?"#e8590c":r>.34?"#f59f00":"#2f9e44";};Object.keys(LAYERS).forEach(k=>on["L_"+k]=true);ALLY.forEach(a=>on["A_"+a.id]=true);Object.keys(INCT).forEach(k=>on["I_"+k]=true);opsArr.forEach(o=>on[o.code]=true);opsArr.forEach(o=>{if(o.group)on["G_"+o.group]=true;});
 UPD.sort((a,b)=>String(b.date).localeCompare(String(a.date)));
 if(UPD[0])$("stamp").textContent="Last updated "+fmtDate(UPD[0].date)+" · "+BASES.length+" bases · "+ZONES.length+" concentration zones";
+$("repmeta").textContent=`Covering ${fmtDate(REP.period_start)} to ${fmtDate(REP.period_end)}. Updated every Monday with the map; every item links to its source.`;
+$("repsum").innerHTML=REP.summary.map(x=>`<li>${esc(x)}</li>`).join("");
+$("repsecs").innerHTML=REP.sections.map(sec=>`<div class="rs"><h3>${esc(sec.title)}</h3><ul>${sec.items.map(i=>{const u=safeUrl(i.url);return `<li>${esc(i.text)}<span class="src">${u?`<a href="${esc(u)}" style="color:inherit">${esc(i.source)}</a>`:esc(i.source)}${i.date?" · "+esc(fmtDate(i.date)):""}</span></li>`;}).join("")}</ul></div>`).join("");
 $("log").innerHTML=UPD.map(u=>`<li><time>${esc(fmtDate(u.date))}</time><span>${esc(u.text)}</span></li>`).join("");
 $("hotrows").innerHTML=HOT.map(r=>{const u=safeUrl(r.url);return `<tr><td>${esc(r.area)}</td><td><span class="lvl" role="img" aria-label="${esc(r.intensity)} of 5"><i style="width:${Math.max(0,Math.min(5,+r.intensity||0))*20}%"></i></span></td><td>${esc(r.forces)}</td><td>${esc(r.status)}</td><td>${u?`<a href="${esc(u)}" style="color:inherit">${esc(r.source)}</a>`:esc(r.source||"")}${r.source2?`<br><span class="count">Corroborated: ${safeUrl(r.url2)?`<a href="${esc(safeUrl(r.url2))}" style="color:inherit">${esc(r.source2)}</a>`:esc(r.source2)}</span>`:""}${r.as_of?`<br><span class="count">${esc(fmtDate(r.as_of))}${stale(r.as_of)?" · over 6 months old":""}${r.confidence?" · "+esc((CONF[r.confidence]||"").toLowerCase()):""}</span>`:""}</td></tr>`;}).join("");
 const seen=new Map();[...ZONES,...BASES,...HOT,FRONT,...CAR,...ALR].forEach(d=>{const u=safeUrl(d.url);if(u&&!seen.has(u))seen.set(u,d.source);});
@@ -236,9 +251,9 @@ $("srclist").innerHTML="Sources used: "+[...seen].map(([u,s])=>`<a href="${esc(u
 const ctrl=$("ctrl");
 ctrl.innerHTML=`<span class="rowlbl">Troop concentrations</span>`+Object.entries(LAYERS).map(([k,v])=>`<button class="chip" data-k="L_${k}" aria-pressed="true"><span class="heatkey ${v.cls}"></span>${v.name} <span class="count">${ZONES.filter(z=>z.layer===k).length}</span></button>`).join("")+`<button class="chip" data-k="front" aria-pressed="true"><span class="linekey"></span>Ukraine front line</button><span class="rowlbl">At sea</span><button class="chip" data-k="car" aria-pressed="true"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M0,-6L5.5,5H-5.5Z" fill="var(--ink)"/></svg>Carriers and warship groups <span class="count">${CAR.length}</span></button><span class="rowlbl">Capitals</span><button class="chip" data-k="alr" aria-pressed="true"><span class="dot" style="background:#e8590c;border-radius:3px"></span>National alert levels <span class="count">${ALR.length}</span></button><span class="rowlbl">US troops present</span><button class="chip" data-k="ust" aria-pressed="false"><span class="dot" style="background:transparent;border-color:#1d4ed8;box-shadow:none"></span>US troops by country (estimate; dashed ring = official count)</button>`
 +`<span class="rowlbl">Bases, by operator</span>`+opsArr.filter(o=>o.group!=="national").map(o=>`<button class="chip" data-k="${esc(o.code)}" aria-pressed="true"><span class="dot" style="background:${esc(o.color)}"></span>${esc(o.name)} <span class="count">${BASES.filter(b=>b.operator===o.code).length}</span></button>`).join("")+(()=>{const nat=opsArr.filter(o=>o.group==="national"),n=BASES.filter(b=>nat.some(o=>o.code===b.operator)).length;return nat.length?`<button class="chip" data-k="G_national" aria-pressed="true"><span class="dot" style="background:conic-gradient(#be123c,#0f766e,#b45309,#4338ca,#be123c)"></span>Other countries' own forces <span class="count">${n}</span></button>`:"";})()+`<span class="rowlbl">Alliances and defense treaties</span>`+ALLY.map(a=>`<button class="chip" data-k="A_${esc(a.id)}" aria-pressed="true"><span class="dot" style="background:${esc(a.color)};border-radius:3px"></span>${esc(a.name)}</button>`).join("")
-+`<span class="rowlbl">Chokepoints and infrastructure</span><button class="chip" data-k="chk" aria-pressed="true"><span class="dot" style="background:#fff;border:2px solid #c92a2a"></span>Chokepoints <span class="count">${INF.chokepoints.length}</span></button><button class="chip" data-k="pipe" aria-pressed="true"><span class="dot" style="background:#8d5524;border-radius:1px;height:3px"></span>Pipelines <span class="count">${INF.lines.filter(l=>l.kind==="pipeline").length}</span></button><button class="chip" data-k="cable" aria-pressed="true"><span class="dot" style="background:#7048e8;border-radius:1px;height:3px"></span>Undersea cables <span class="count">${INF.lines.filter(l=>l.kind==="cable").length}</span></button>`;
++`<span class="rowlbl">Chokepoints and infrastructure</span><button class="chip" data-k="chk" aria-pressed="true"><span class="dot" style="background:#fff;border:2px solid #c92a2a"></span>Chokepoints <span class="count">${INF.chokepoints.length}</span></button><button class="chip" data-k="pipe" aria-pressed="false"><span class="dot" style="background:#8d5524;border-radius:1px;height:3px"></span>Pipelines <span class="count">${INF.lines.filter(l=>l.kind==="pipeline").length}</span></button><button class="chip" data-k="cable" aria-pressed="true"><span class="dot" style="background:#7048e8;border-radius:1px;height:3px"></span>Undersea cables <span class="count">${INF.lines.filter(l=>l.kind==="cable").length}</span></button>`+`<span class="rowlbl">Last 30 days and sanctions</span>`+Object.entries(INCT).map(([k,v])=>`<button class="chip" data-k="I_${k}" aria-pressed="true"><span class="dot" style="background:${v.c};clip-path:polygon(50% 0,62% 35%,100% 50%,62% 65%,50% 100%,38% 65%,0 50%,38% 35%)"></span>${v.n} <span class="count">${INC.events.filter(e=>e.type===k).length}</span></button>`).join("")+`<button class="chip" data-k="san" aria-pressed="false"><span class="dot" style="background:repeating-linear-gradient(45deg,#c92a2a 0 2px,#fff 2px 4px)"></span>Sanctioned countries <span class="count">${SAN.tiers.reduce((n,t)=>n+t.countries.length,0)}</span></button>`;
 const svg=d3.select("#svg"),box=$("mapbox"),panel=$("panel");
-const g=svg.append("g"),gSea=g.append("g"),gLand=g.append("g"),gAlly=g.append("g"),gHeat=g.append("g"),gInfra=g.append("g"),gFront=g.append("g"),gUst=g.append("g"),gBase=g.append("g"),gClus=g.append("g"),gCar=g.append("g"),gAlr=g.append("g"),gChk=g.append("g");
+const g=svg.append("g"),gSea=g.append("g"),gLand=g.append("g"),gAlly=g.append("g"),gSan=g.append("g"),gHeat=g.append("g"),gInfra=g.append("g"),gFront=g.append("g"),gUst=g.append("g"),gBase=g.append("g"),gClus=g.append("g"),gCar=g.append("g"),gAlr=g.append("g"),gChk=g.append("g"),gInc=g.append("g");
 const defs=svg.append("defs");
 Object.entries(LAYERS).forEach(([k,v])=>{const rg=defs.append("radialGradient").attr("id","hg-"+k);[[0,v.stops[0],.9],[.35,v.stops[1],.6],[.7,v.stops[2],.22],[1,v.stops[2],0]].forEach(s=>rg.append("stop").attr("offset",s[0]).attr("stop-color",s[1]).attr("stop-opacity",s[2]));});
 let proj,k=1;
@@ -303,6 +318,22 @@ function drawAlly(path){
 }
 function allyHtml(m,f){const nm=(f&&f.properties&&f.properties.name)||m;const list=ALLY.filter(a=>(a.members.includes(m)||(a.suspended||[]).includes(m))&&on["A_"+a.id]!==false);
  return `<b>${esc(nm)}: alliances and defense treaties</b>`+list.map(a=>`<div style="margin-top:8px"><span class="dot" style="background:${esc(a.color)};border-radius:3px"></span> <b>${esc(a.name)}</b>${(a.suspended||[]).includes(m)?' <span class="conf">membership suspended</span>':""}<br><span>${esc(a.treaty)}. ${esc(a.note)}</span>${srcHtml(a,true)}</div>`).join("");}
+function drawSan(path){
+ gSan.selectAll("*").remove();if(!landFeatures)return;
+ const byId=new Map(landFeatures.map(f=>[f.id,f]));
+ const defs=svg.select("defs").empty()?svg.insert("defs",":first-child"):svg.select("defs");
+ SAN.tiers.forEach(t=>{defs.select("#hatch-"+t.id).remove();const p=defs.append("pattern").attr("id","hatch-"+t.id).attr("patternUnits","userSpaceOnUse").attr("width",6).attr("height",6).attr("patternTransform","rotate(45)");p.append("line").attr("x1",0).attr("y1",0).attr("x2",0).attr("y2",6).attr("stroke",t.color).attr("stroke-width",t.id==="broad"?2.4:1.4).attr("stroke-opacity",.75);
+  gSan.append("g").selectAll("path").data(t.countries.filter(c=>byId.has(c.iso))).join("path").attr("d",c=>path(byId.get(c.iso))).attr("fill",`url(#hatch-${t.id})`).attr("stroke",t.color).attr("stroke-width",.8).attr("stroke-opacity",.6).attr("vector-effect","non-scaling-stroke").style("cursor","pointer")
+   .on("click",(e,c)=>{e.stopPropagation();const f=byId.get(c.iso);show(`<b>${esc((f.properties&&f.properties.name)||c.iso)}: ${esc(t.name.toLowerCase())}</b><br><span>${esc(c.why)}</span>${srcHtml(c,true)}`);});});
+}
+function drawInc(){
+ gInc.selectAll("*").remove();
+ const star="M0,-7L2,-2L7,0L2,2L0,7L-2,2L-7,0L-2,-2Z";
+ gInc.selectAll("g").data(INC.events).join("g").attr("class","incp").attr("data-t",d=>d.type).attr("data-x",d=>proj([d.lon,d.lat])[0]).attr("data-y",d=>proj([d.lon,d.lat])[1]).style("cursor","pointer")
+  .on("click",(e,d)=>{e.stopPropagation();show(incHtml(d));})
+  .each(function(d){const c=(INCT[d.type]||{c:"#495057"}).c;d3.select(this).append("path").attr("d",star).attr("fill",c).attr("stroke","#fff").attr("stroke-width",1.2).attr("vector-effect","non-scaling-stroke");});
+}
+function incHtml(d){const t=INCT[d.type]||{n:d.type};return `<b>${esc(d.title)}</b><span>${esc(t.n)} · ${esc(fmtDate(d.date))}</span><br><span>${esc(d.note)}</span>${srcHtml(d,true)}`;}
 function drawInfra(path){
  gInfra.selectAll("*").remove();
  const ln=gInfra.append("g").attr("class","infl");
@@ -320,7 +351,7 @@ function draw(){
  proj=d3.geoNaturalEarth1().fitExtent([[8,8],[W-8,H-8]],{type:"Sphere"});const path=d3.geoPath(proj);
  gSea.selectAll("*").remove();
  gSea.append("path").datum({type:"Sphere"}).attr("d",path).attr("fill","var(--sea)");
- drawAlly(path);drawInfra(path);
+ drawAlly(path);drawSan(path);drawInfra(path);drawInc();
  gSea.append("path").datum(d3.geoGraticule10()).attr("d",path).attr("fill","none").attr("stroke","var(--line)").attr("stroke-width",.5).attr("vector-effect","non-scaling-stroke");
  drawLand(path);
  const u=Math.min(W,H)/320,P=d=>proj([+d.lon,+d.lat])||[-99,-99];
@@ -382,6 +413,8 @@ function restyle(){
  gAlly.selectAll("g.ally").attr("display",function(){return on["A_"+this.dataset.a]!==false?null:"none";});
  gInfra.selectAll("g.pipe").attr("display",on.pipe?null:"none");gInfra.selectAll("g.cable").attr("display",on.cable?null:"none");
  gChk.attr("display",on.chk?null:"none");
+ gSan.attr("display",on.san?null:"none");
+ gInc.selectAll("g.incp").attr("display",function(){return on["I_"+this.dataset.t]!==false?null:"none";}).attr("transform",function(){return `translate(${this.dataset.x},${this.dataset.y}) scale(${.6/Math.pow(k,.65)})`;});
  gChk.selectAll("g.chkp").attr("transform",function(){return `translate(${this.dataset.x},${this.dataset.y}) scale(${.6/Math.pow(k,.65)})`;});
  gUst.attr("display",on.ust?null:"none");
  gCar.attr("display",on.car?null:"none");

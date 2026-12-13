@@ -1,0 +1,141 @@
+{
+ "note": "Shaded with stripes: countries under comprehensive or broad sanctions (dark) and countries under significant targeted sanctions or UN arms embargoes (light).",
+ "tiers": [
+  {
+   "id": "broad",
+   "name": "Comprehensive or broad sanctions",
+   "color": "#c92a2a",
+   "countries": [
+    {
+     "iso": "RUS",
+     "why": "Sweeping US, EU, UK and allied sanctions over the war in Ukraine; the EU adopted its 21st package in July 2026.",
+     "source": "European Commission",
+     "url": "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-1680_en.pdf",
+     "as_of": "2026-07-23",
+     "src_type": "official"
+    },
+    {
+     "iso": "BLR",
+     "why": "EU sanctions aligned with those on Russia in July 2026; broad US and UK measures.",
+     "source": "Thomson Reuters ONESOURCE",
+     "url": "https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/july-28th/eu-21st-sanctions-package-targeting-russia",
+     "as_of": "2026-07-28",
+     "src_type": "independent"
+    },
+    {
+     "iso": "IRN",
+     "why": "Comprehensive US sanctions and restored UN sanctions; at war with the US and Israel since February 2026.",
+     "source": "Long-standing, widely documented",
+     "url": "",
+     "as_of": "",
+     "src_type": "reference"
+    },
+    {
+     "iso": "PRK",
+     "why": "Comprehensive US and UN sanctions over its nuclear and missile programs.",
+     "source": "Long-standing, widely documented",
+     "url": "",
+     "as_of": "",
+     "src_type": "reference"
+    },
+    {
+     "iso": "CUB",
+     "why": "US trade embargo in place since 1962.",
+     "source": "Long-standing, widely documented",
+     "url": "",
+     "as_of": "",
+     "src_type": "reference"
+    }
+   ]
+  },
+  {
+   "id": "targeted",
+   "name": "Targeted sanctions or UN arms embargo",
+   "color": "#f08c00",
+   "countries": [
+    {
+     "iso": "VEN",
+     "why": "Broad US blocking sanctions on the government remain, but oil-sector sanctions have been eased by license since Maduro's capture in January 2026.",
+     "source": "Davis Polk",
+     "url": "https://www.davispolk.com/insights/client-update/venezuela-sanctions-update",
+     "as_of": "2026-02",
+     "src_type": "independent"
+    },
+    {
+     "iso": "MMR",
+     "why": "US, EU and UK sanctions on the military junta and its businesses.",
+     "source": "Long-standing, widely documented",
+     "url": "",
+     "as_of": "",
+     "src_type": "reference"
+    },
+    {
+     "iso": "AFG",
+     "why": "UN sanctions on Taliban leaders.",
+     "source": "Long-standing, widely documented",
+     "url": "",
+     "as_of": "",
+     "src_type": "reference"
+    },
+    {
+     "iso": "SDN",
+     "why": "UN arms embargo on Darfur and US sanctions on both warring sides.",
+     "source": "Long-standing, widely documented",
+     "url": "",
+     "as_of": "",
+     "src_type": "reference"
+    },
+    {
+     "iso": "SSD",
+     "why": "UN arms embargo.",
+     "source": "Long-standing, widely documented",
+     "url": "",
+     "as_of": "",
+     "src_type": "reference"
+    },
+    {
+     "iso": "LBY",
+     "why": "UN arms embargo.",
+     "source": "Long-standing, widely documented",
+     "url": "",
+     "as_of": "",
+     "src_type": "reference"
+    },
+    {
+     "iso": "CAF",
+     "why": "UN sanctions on armed groups.",
+     "source": "Long-standing, widely documented",
+     "url": "",
+     "as_of": "",
+     "src_type": "reference"
+    },
+    {
+     "iso": "SOM",
+     "why": "UN arms embargo on al-Shabaab.",
+     "source": "Long-standing, widely documented",
+     "url": "",
+     "as_of": "",
+     "src_type": "reference"
+    },
+    {
+     "iso": "YEM",
+     "why": "UN arms embargo and sanctions targeting the Houthis.",
+     "source": "Long-standing, widely documented",
+     "url": "",
+     "as_of": "",
+     "src_type": "reference"
+    }
+   ]
+  }
+ ],
+ "lifted": [
+  {
+   "iso": "SYR",
+   "why": "US Caesar Act sanctions were repealed in December 2025, completing the lifting of most US sanctions after Assad's fall; not shaded.",
+   "source": "Just Security",
+   "url": "https://www.justsecurity.org/125619/removing-syria-state-sponsor-terrorism-designation/",
+   "as_of": "2025-12-18",
+   "src_type": "independent"
+  }
+ ]
+}
