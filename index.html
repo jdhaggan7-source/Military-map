@@ -328,7 +328,7 @@ function drawSan(path){
  gSan.selectAll("*").remove();if(!landFeatures)return;
  const byId=new Map(landFeatures.map(f=>[isoOf(f),f]));
  const defs=svg.select("defs").empty()?svg.insert("defs",":first-child"):svg.select("defs");
- SAN.tiers.forEach(t=>{defs.select("#hatch-"+t.id).remove();const p=defs.append("pattern").attr("id","hatch-"+t.id).attr("patternUnits","userSpaceOnUse").attr("width",6).attr("height",6).attr("patternTransform","rotate(45)");p.append("line").attr("x1",0).attr("y1",0).attr("x2",0).attr("y2",6).attr("stroke",t.color).attr("stroke-width",t.id==="broad"?2.6:1.8).attr("stroke-opacity",.9);
+ SAN.tiers.forEach(t=>{defs.select("#hatch-"+t.id).remove();const p=defs.append("pattern").attr("id","hatch-"+t.id).attr("patternUnits","userSpaceOnUse").attr("width",6).attr("height",6).attr("patternTransform","rotate(45)");p.append("line").attr("x1",0).attr("y1",0).attr("x2",0).attr("y2",6).attr("stroke",t.color).attr("stroke-width",t.id==="broad"?2.4:1.4).attr("stroke-opacity",.75);
   gSan.append("g").selectAll("path").data(t.countries.filter(c=>byId.has(c.iso))).join("path").attr("d",c=>path(byId.get(c.iso))).attr("fill",`url(#hatch-${t.id})`).attr("stroke",t.color).attr("stroke-width",.8).attr("stroke-opacity",.6).attr("vector-effect","non-scaling-stroke").style("cursor","pointer")
    .on("click",(e,c)=>{e.stopPropagation();const f=byId.get(c.iso);show(`<b>${esc((f.properties&&f.properties.name)||c.iso)}: ${esc(t.name.toLowerCase())}</b><br><span>${esc(c.why)}</span>${srcHtml(c,true)}`);});});
 }
