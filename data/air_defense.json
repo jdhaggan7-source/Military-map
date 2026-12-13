@@ -245,18 +245,37 @@
    "name": "United States (homeland interceptors)",
    "operator": "US",
    "system": "Ground-based Midcourse Defense (44 interceptors at Fort Greely, Alaska and Vandenberg, California)",
-   "area_iso": "USA",
    "lon": -147.7,
    "lat": 63.95,
    "r80_km": null,
    "max_km": null,
    "tier": "limited",
-   "note": "Designed to protect all 50 states from a limited long-range missile attack, such as a few North Korean ICBMs using simple decoys. Its test record is mixed, and a large Russian or Chinese salvo would overwhelm it.",
+   "note": "Designed to protect all 50 states from a limited long-range missile attack, such as a few North Korean ICBMs using simple decoys. The outline is an estimate: the area within roughly 5,600 km of Fort Greely or 4,300 km of Vandenberg, trimmed to North America and Hawaii, the area it is built to defend. Canada falls inside largely by geography. It reaches the East Coast and Hawaii because missiles from Asia fly over Alaska and Canada, but it is weakest against attacks from the Atlantic or the south. Its test record is mixed, and a large Russian or Chinese salvo would overwhelm it.",
    "source": "CSIS Missile Defense Project",
    "url": "https://missilethreat.csis.org/system/gmd/",
    "src_type": "estimate",
    "confidence": "medium",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "circles": [
+    [
+     -145.73,
+     63.95,
+     5600,
+     "Fort Greely, Alaska"
+    ],
+    [
+     -120.57,
+     34.73,
+     4300,
+     "Vandenberg, California"
+    ]
+   ],
+   "region": [
+    -180,
+    17,
+    -52,
+    72
+   ]
   }
  ]
 }

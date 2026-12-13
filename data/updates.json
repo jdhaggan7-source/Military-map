@@ -1,6 +1,10 @@
 [
  {
   "date": "2026-12-12",
+  "text": "Undersea cables now start switched off. The US homeland missile-defence area is now an estimate of interceptor reach from Fort Greely and Vandenberg, trimmed to North America and Hawaii, instead of the US border."
+ },
+ {
+  "date": "2026-12-12",
   "text": "Map now zooms about four times closer (up to 60x) with more detailed Natural Earth coastlines and borders. Every base, glow, chokepoint, ship, alert level, incident and missile-defence panel has a 'View on satellite' button that opens Google Maps at that spot."
  },
  {
