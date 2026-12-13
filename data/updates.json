@@ -1,6 +1,10 @@
 [
  {
   "date": "2026-12-12",
+  "text": "Tap any country for a profile (troops, spending, alliances, sanctions, missiles, defences, bases at home and abroad). Added a defence spending layer that shades countries by spending, share of GDP or active troops; turning it on clears the other layers, and turning it off restores them."
+ },
+ {
+  "date": "2026-12-12",
   "text": "Filters are now grouped into fold-out sections showing how many are on. Added a search box for bases, places, ships, chokepoints, incidents, missile defences and countries; a 'Copy link to this view' button that saves your zoom and filters in the link; and a Key on the map that lists only the layers switched on."
  },
  {

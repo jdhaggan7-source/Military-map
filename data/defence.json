@@ -1,0 +1,326 @@
+{
+ "as_of": "2026-12-12",
+ "spend_year": 2025,
+ "world_bn": 2887,
+ "spend_source": "SIPRI Military Expenditure Database (fact sheet, April 2026)",
+ "spend_url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+ "troops_source": "IISS Military Balance 2026, via Business Insider",
+ "troops_url": "https://dnyuz.com/?p=312342",
+ "troops_approx_note": "Approximate, from earlier IISS Military Balance editions; not in the 2026 top-25 list.",
+ "op_iso": {
+  "US": "USA",
+  "RU": "RUS",
+  "CN": "CHN",
+  "UK": "GBR",
+  "FR": "FRA",
+  "IN": "IND",
+  "PK": "PAK",
+  "IL": "ISR",
+  "KP": "PRK",
+  "TR": "TUR",
+  "IR": "IRN",
+  "KR": "KOR",
+  "JP": "JPN",
+  "TW": "TWN",
+  "UA": "UKR",
+  "VN": "VNM",
+  "EG": "EGY",
+  "ID": "IDN",
+  "BR": "BRA",
+  "TH": "THA",
+  "MM": "MMR",
+  "CO": "COL",
+  "MX": "MEX",
+  "SA": "SAU",
+  "DZ": "DZA",
+  "MA": "MAR",
+  "IQ": "IRQ",
+  "PH": "PHL",
+  "BD": "BGD",
+  "PL": "POL",
+  "DE": "DEU",
+  "IT": "ITA",
+  "ES": "ESP",
+  "GR": "GRC",
+  "NG": "NGA",
+  "ET": "ETH",
+  "ER": "ERI",
+  "SD": "SDN",
+  "SS": "SSD",
+  "CD": "COD",
+  "AO": "AGO",
+  "VE": "VEN",
+  "AF": "AFG",
+  "LK": "LKA",
+  "KH": "KHM",
+  "MY": "MYS",
+  "JO": "JOR"
+ },
+ "countries": {
+  "USA": {
+   "spend_bn": 954.0,
+   "gdp_pct": 3.1,
+   "rank": 1,
+   "troops": 1340000
+  },
+  "CHN": {
+   "spend_bn": 336.0,
+   "gdp_pct": 1.7,
+   "rank": 2,
+   "spend_est": true,
+   "troops": 2035000
+  },
+  "RUS": {
+   "spend_bn": 190.0,
+   "gdp_pct": 7.5,
+   "rank": 3,
+   "spend_est": true,
+   "troops": 1264000
+  },
+  "DEU": {
+   "spend_bn": 114.0,
+   "gdp_pct": 2.3,
+   "rank": 4,
+   "troops": 180000,
+   "troops_approx": true
+  },
+  "IND": {
+   "spend_bn": 92.1,
+   "gdp_pct": 2.3,
+   "rank": 5,
+   "troops": 1501000
+  },
+  "GBR": {
+   "spend_bn": 89.0,
+   "gdp_pct": 2.4,
+   "rank": 6,
+   "troops": 141000,
+   "troops_approx": true
+  },
+  "UKR": {
+   "spend_bn": 84.1,
+   "gdp_pct": 40.0,
+   "rank": 7,
+   "spend_est": true,
+   "troops": 677000
+  },
+  "SAU": {
+   "spend_bn": 83.2,
+   "gdp_pct": 6.5,
+   "rank": 8,
+   "spend_est": true,
+   "troops": 257000
+  },
+  "FRA": {
+   "spend_bn": 68.0,
+   "gdp_pct": 2.0,
+   "rank": 9,
+   "troops": 204000
+  },
+  "JPN": {
+   "spend_bn": 62.2,
+   "gdp_pct": 1.4,
+   "rank": 10,
+   "troops": 247000
+  },
+  "ISR": {
+   "spend_bn": 48.3,
+   "gdp_pct": 7.8,
+   "rank": 11,
+   "troops": 170000,
+   "troops_approx": true
+  },
+  "ITA": {
+   "spend_bn": 48.1,
+   "gdp_pct": 1.9,
+   "rank": 12,
+   "troops": 165000,
+   "troops_approx": true
+  },
+  "KOR": {
+   "spend_bn": 47.8,
+   "gdp_pct": 2.6,
+   "rank": 13,
+   "troops": 450000
+  },
+  "POL": {
+   "spend_bn": 46.8,
+   "gdp_pct": 4.5,
+   "rank": 14,
+   "troops": 165000,
+   "troops_approx": true
+  },
+  "ESP": {
+   "spend_bn": 40.2,
+   "gdp_pct": 2.1,
+   "rank": 15,
+   "troops": 122000,
+   "troops_approx": true
+  },
+  "CAN": {
+   "spend_bn": 37.5,
+   "gdp_pct": 1.6,
+   "rank": 16,
+   "troops": 64000,
+   "troops_approx": true
+  },
+  "AUS": {
+   "spend_bn": 35.3,
+   "gdp_pct": 1.9,
+   "rank": 17,
+   "troops": 59000,
+   "troops_approx": true
+  },
+  "TUR": {
+   "spend_bn": 30.0,
+   "gdp_pct": 1.9,
+   "rank": 18,
+   "troops": 355000
+  },
+  "NLD": {
+   "spend_bn": 28.9,
+   "gdp_pct": 2.2,
+   "rank": 19
+  },
+  "DZA": {
+   "spend_bn": 25.4,
+   "gdp_pct": 8.8,
+   "rank": 20,
+   "troops": 139000,
+   "troops_approx": true
+  },
+  "BRA": {
+   "spend_bn": 23.9,
+   "gdp_pct": 1.6,
+   "rank": 21,
+   "troops": 375000
+  },
+  "TWN": {
+   "spend_bn": 18.2,
+   "gdp_pct": 2.1,
+   "rank": 22,
+   "troops": 169000,
+   "troops_approx": true
+  },
+  "SGP": {
+   "spend_bn": 17.4,
+   "gdp_pct": 3.0,
+   "rank": 23
+  },
+  "NOR": {
+   "spend_bn": 17.0,
+   "gdp_pct": 3.3,
+   "rank": 24
+  },
+  "SWE": {
+   "spend_bn": 16.5,
+   "gdp_pct": 2.5,
+   "rank": 25
+  },
+  "IDN": {
+   "spend_bn": 15.0,
+   "gdp_pct": 1.0,
+   "rank": 26,
+   "troops": 434000
+  },
+  "DNK": {
+   "spend_bn": 14.9,
+   "gdp_pct": 3.3,
+   "rank": 27
+  },
+  "BEL": {
+   "spend_bn": 14.5,
+   "gdp_pct": 2.0,
+   "rank": 28
+  },
+  "COL": {
+   "spend_bn": 14.5,
+   "gdp_pct": 3.2,
+   "rank": 29,
+   "troops": 285000
+  },
+  "MEX": {
+   "spend_bn": 13.6,
+   "gdp_pct": 0.7,
+   "rank": 30,
+   "troops": 301000
+  },
+  "PAK": {
+   "spend_bn": 11.9,
+   "gdp_pct": 2.9,
+   "rank": 31,
+   "troops": 660000
+  },
+  "VNM": {
+   "spend_bn": 10.5,
+   "gdp_pct": 2.2,
+   "rank": 32,
+   "troops": 450000
+  },
+  "ROU": {
+   "spend_bn": 9.7,
+   "gdp_pct": 2.3,
+   "rank": 33
+  },
+  "GRC": {
+   "spend_bn": 8.4,
+   "gdp_pct": 3.0,
+   "rank": 34,
+   "troops": 132000,
+   "troops_approx": true
+  },
+  "KWT": {
+   "spend_bn": 8.1,
+   "gdp_pct": 4.7,
+   "rank": 35
+  },
+  "FIN": {
+   "spend_bn": 8.1,
+   "gdp_pct": 2.6,
+   "rank": 36
+  },
+  "CHE": {
+   "spend_bn": 7.6,
+   "gdp_pct": 0.8,
+   "rank": 37
+  },
+  "IRN": {
+   "spend_bn": 7.4,
+   "gdp_pct": 2.1,
+   "rank": 38,
+   "troops": 610000
+  },
+  "CZE": {
+   "spend_bn": 7.1,
+   "gdp_pct": 1.8,
+   "rank": 39
+  },
+  "IRQ": {
+   "spend_bn": 6.4,
+   "gdp_pct": 2.4,
+   "rank": 40,
+   "troops": 193000
+  },
+  "MAR": {
+   "troops": 196000
+  },
+  "LKA": {
+   "troops": 260000
+  },
+  "ERI": {
+   "troops": 302000
+  },
+  "THA": {
+   "troops": 361000
+  },
+  "EGY": {
+   "troops": 439000
+  },
+  "ETH": {
+   "troops": 503000
+  },
+  "PRK": {
+   "troops": 1280000
+  }
+ }
+}
