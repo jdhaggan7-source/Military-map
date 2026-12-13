@@ -1,0 +1,23 @@
+{
+ "as_of": "2026-12-12",
+ "sm6": {
+  "radius_km": 40,
+  "label": "SM-6 (protects the group itself)",
+  "note": "SM-6 is carried by US Aegis cruisers and destroyers. It reaches about 370 km against aircraft and cruise missiles but much less against ballistic missiles. The ring is the editor's estimate of where about 4 in 5 ballistic missiles aimed at the group or nearby would be stopped, if enough interceptors remain. Drawn for every US carrier group and destroyer group at sea; amphibious groups are left out because they usually sail without Aegis escorts.",
+  "source": "Aerocorner (citing CSIS)",
+  "url": "https://aerocorner.com/blog/best-air-defense-systems/"
+ },
+ "sm3": {
+  "radius_km": 1200,
+  "label": "SM-3 (long-range shield)",
+  "note": "SM-3 hits missiles in space, so one ship can shield a wide area under the missile's flight path. CSIS puts the newest version's range at about 2,500 km; the ring uses 1,200 km as a rough area a ship can usually defend. Drawn only where US destroyers are reported to be on missile-defence duty. It is limited defence: a ship carries only a handful of SM-3s, so a large salvo would get through.",
+  "source": "Aerocorner (citing CSIS)",
+  "url": "https://aerocorner.com/blog/best-air-defense-systems/"
+ },
+ "sm3_groups": [
+  "USS George Washington (CVN-73)",
+  "US surface group, Arabian Sea",
+  "US destroyers, Red Sea",
+  "US destroyers, Mediterranean"
+ ]
+}
