@@ -14,7 +14,8 @@
    "url": "https://aerocorner.com/blog/best-air-defense-systems/",
    "src_type": "estimate",
    "confidence": "medium",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "Deveselu, Romania",
@@ -29,7 +30,8 @@
    "url": "https://aerocorner.com/blog/best-air-defense-systems/",
    "src_type": "estimate",
    "confidence": "low",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "Redzikowo, Poland",
@@ -44,7 +46,8 @@
    "url": "https://aerocorner.com/blog/best-air-defense-systems/",
    "src_type": "estimate",
    "confidence": "low",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "Seongju, South Korea",
@@ -59,7 +62,8 @@
    "url": "https://euro-sd.com/2023/06/articles/31804/thaad-comes-of-age/",
    "src_type": "estimate",
    "confidence": "medium",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "Andersen AFB, Guam",
@@ -74,7 +78,8 @@
    "url": "https://euro-sd.com/2023/06/articles/31804/thaad-comes-of-age/",
    "src_type": "estimate",
    "confidence": "medium",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "Al Dhafra, UAE",
@@ -89,7 +94,8 @@
    "url": "https://euro-sd.com/2023/06/articles/31804/thaad-comes-of-age/",
    "src_type": "estimate",
    "confidence": "medium",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "Al Udeid, Qatar",
@@ -104,7 +110,8 @@
    "url": "https://missilethreat.csis.org/system/patriot/",
    "src_type": "estimate",
    "confidence": "medium",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "Riyadh, Saudi Arabia",
@@ -119,7 +126,8 @@
    "url": "https://missilethreat.csis.org/system/patriot/",
    "src_type": "estimate",
    "confidence": "medium",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "Osan, South Korea",
@@ -134,7 +142,8 @@
    "url": "https://missilethreat.csis.org/system/patriot/",
    "src_type": "estimate",
    "confidence": "medium",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "Tokyo, Japan",
@@ -149,7 +158,8 @@
    "url": "https://missilethreat.csis.org/system/patriot/",
    "src_type": "estimate",
    "confidence": "medium",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "Warsaw, Poland",
@@ -164,22 +174,24 @@
    "url": "https://missilethreat.csis.org/system/patriot/",
    "src_type": "estimate",
    "confidence": "medium",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "Moscow",
    "operator": "RU",
-   "system": "A-135/A-235 + S-400/S-500",
+   "system": "A-135/A-235 missile defence (plus S-400/S-500)",
    "lon": 37.62,
    "lat": 55.75,
-   "r80_km": 80,
+   "r80_km": 150,
    "max_km": 400,
-   "note": "The densest air defence in Russia. How it performs against ballistic missiles has never been tested in combat.",
+   "note": "Built to stop a small number of incoming missiles aimed at the capital, not a full-scale attack. It has never been tested in combat.",
    "source": "Aerocorner (citing CSIS)",
    "url": "https://aerocorner.com/blog/best-air-defense-systems/",
    "src_type": "estimate",
    "confidence": "low",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "limited"
   },
   {
    "name": "Kaliningrad",
@@ -194,7 +206,8 @@
    "url": "https://aerocorner.com/blog/best-air-defense-systems/",
    "src_type": "estimate",
    "confidence": "low",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "Beijing",
@@ -209,7 +222,8 @@
    "url": "https://aerocorner.com/blog/best-air-defense-systems/",
    "src_type": "estimate",
    "confidence": "low",
-   "as_of": "2026-12-12"
+   "as_of": "2026-12-12",
+   "tier": "high"
   },
   {
    "name": "New Delhi",
@@ -224,6 +238,24 @@
    "url": "https://aerocorner.com/blog/best-air-defense-systems/",
    "src_type": "estimate",
    "confidence": "low",
+   "as_of": "2026-12-12",
+   "tier": "high"
+  },
+  {
+   "name": "United States (homeland interceptors)",
+   "operator": "US",
+   "system": "Ground-based Midcourse Defense (44 interceptors at Fort Greely, Alaska and Vandenberg, California)",
+   "area_iso": "USA",
+   "lon": -147.7,
+   "lat": 63.95,
+   "r80_km": null,
+   "max_km": null,
+   "tier": "limited",
+   "note": "Designed to protect all 50 states from a limited long-range missile attack, such as a few North Korean ICBMs using simple decoys. Its test record is mixed, and a large Russian or Chinese salvo would overwhelm it.",
+   "source": "CSIS Missile Defense Project",
+   "url": "https://missilethreat.csis.org/system/gmd/",
+   "src_type": "estimate",
+   "confidence": "medium",
    "as_of": "2026-12-12"
   }
  ]

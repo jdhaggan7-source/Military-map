@@ -1,6 +1,10 @@
 [
  {
   "date": "2026-12-12",
+  "text": "Added a 'Limited defence' layer (off by default): the US homeland interceptors cover all 50 states and Moscow's missile shield covers the capital, against a handful of missiles but not a full-scale attack."
+ },
+ {
+  "date": "2026-12-12",
   "text": "Added two layers, both off by default: ballistic missile reach for 8 countries (dashed = claimed range, solid = likely real range) and missile-defence areas where about 80% of incoming ballistic missiles would likely be stopped (15 sites, editor's estimates)."
  },
  {
