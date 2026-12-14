@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "text": "Japan's bases are now pink instead of green, so they can't be confused with China's."
- },
- {
   "date": "2026-12-12",
   "text": "Tap any country for a profile (troops, spending, alliances, sanctions, missiles, defences, bases at home and abroad). Added a defence spending layer that shades countries by spending, share of GDP or active troops; turning it on clears the other layers, and turning it off restores them."
  },
@@ -110,5 +106,9 @@
  {
   "date": "2026-12-14",
   "text": "Weekly update: USS George Washington is back in Yokosuka, so its SM-3 ring is removed (no new USNI fleet tracker yet, other US ships unchanged). Added 8 incidents: tanker hit off Khasab and Iranian claims of three tankers hitting mines in Hormuz, Houthi missiles at Riyadh and drones on Aden, a Saudi strike in Saada, piracy off Aden, and Russian strikes in Zaporizhzhia and on Ukraine's grid. Updated the Hormuz and Bab el-Mandeb notes, the East-West pipeline (Houthi claim of a strike), Sudan and Somalia UN sanctions renewals, and the 30-day report. No changes found to troop figures, the front line, alliances or alert levels."
+ },
+ {
+  "date": "2026-12-14",
+  "text": "Japan's bases are now pink instead of green, so they can't be confused with China's."
  }
 ]
