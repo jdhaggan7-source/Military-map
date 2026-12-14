@@ -13,7 +13,7 @@
 {"code": "UN", "name": "UN peacekeeping", "color": "#0284c7"},
 {"code": "IR", "name": "Iran", "color": "#4338ca", "group": "national"},
 {"code": "KR", "name": "South Korea", "color": "#a21caf", "group": "national"},
-{"code": "JP", "name": "Japan", "color": "#047857", "group": "national"},
+{"code": "JP", "name": "Japan", "color": "#db2777", "group": "national"},
 {"code": "TW", "name": "Taiwan", "color": "#b45309", "group": "national"},
 {"code": "UA", "name": "Ukraine", "color": "#1e40af", "group": "national"},
 {"code": "VN", "name": "Vietnam", "color": "#9f1239", "group": "national"},
