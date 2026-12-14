@@ -5,7 +5,7 @@
 {"code": "UK", "name": "United Kingdom", "color": "#475569"},
 {"code": "FR", "name": "France", "color": "#6d28d9"},
 {"code": "IN", "name": "India", "color": "#a16207"},
-{"code": "PK", "name": "Pakistan", "color": "#047857"},
+{"code": "PK", "name": "Pakistan", "color": "#0891b2"},
 {"code": "IL", "name": "Israel", "color": "#0369a1"},
 {"code": "KP", "name": "North Korea", "color": "#b91c1c"},
 {"code": "TR", "name": "Türkiye", "color": "#c2410c", "group": "national"},
