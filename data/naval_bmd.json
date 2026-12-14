@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12",
+ "as_of": "2026-12-14",
  "sm6": {
   "radius_km": 40,
   "label": "SM-6 (protects the group itself)",
@@ -15,7 +15,6 @@
   "url": "https://aerocorner.com/blog/best-air-defense-systems/"
  },
  "sm3_groups": [
-  "USS George Washington (CVN-73)",
   "US surface group, Arabian Sea",
   "US destroyers, Red Sea",
   "US destroyers, Mediterranean"

@@ -79,11 +79,11 @@
     },
     {
      "iso": "SDN",
-     "why": "UN arms embargo on Darfur and US sanctions on both warring sides.",
-     "source": "Long-standing, widely documented",
-     "url": "",
-     "as_of": "",
-     "src_type": "reference"
+     "why": "UN arms embargo on Darfur, renewed on 11 December 2026 for two months (to 12 February 2027) without new curbs on drones; US sanctions on both warring sides.",
+     "source": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/world/un-security-council-extends-sudan-sanctions-regime-for-2-months/4156122",
+     "as_of": "2026-12-11",
+     "src_type": "independent"
     },
     {
      "iso": "SSD",
@@ -111,11 +111,11 @@
     },
     {
      "iso": "SOM",
-     "why": "UN arms embargo on al-Shabaab.",
-     "source": "Long-standing, widely documented",
-     "url": "",
-     "as_of": "",
-     "src_type": "reference"
+     "why": "UN arms embargo on al-Shabaab; the sanctions regime was renewed in December 2026 (Resolution 2839).",
+     "source": "Global Sanctions",
+     "url": "https://globalsanctions.com/2026/12/un-extends-somalia-al-shabaab-regime-2/",
+     "as_of": "2026-12-01",
+     "src_type": "independent"
     },
     {
      "iso": "YEM",

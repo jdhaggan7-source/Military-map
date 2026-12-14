@@ -5,30 +5,30 @@
    "lon": 56.45,
    "lat": 26.55,
    "status": "disrupted",
-   "note": "Carried about a fifth of the world's oil and LNG before the Iran war. Traffic is still far below normal: 17 tankers were struck in the strait between 1 and 27 November 2026, and Iran's Revolutionary Guard is trying to lay mines.",
-   "checked": "2026-12-12",
-   "source": "Khaleej Times, citing the Joint Maritime Information Center",
-   "url": "https://www.khaleejtimes.com/mena/is-strait-of-hormuz-open-today-ships-still-crossing-as-tanker-attacks-disrupt-traffic",
-   "as_of": "2026-11-27",
+   "note": "Carried about a fifth of the world's oil and LNG before the Iran war. Traffic is still far below normal and attacks continue: a tanker leaving the strait was hit off Khasab on 11 December, and Iran's Revolutionary Guard said three tankers on routes it had not approved struck mines on 12-13 December. Iran is steering ships onto its own northern route, and Lloyd's List says about a third of ships using it are not Iran-linked.",
+   "checked": "2026-12-14",
+   "source": "News of Bahrain, citing UKMTO",
+   "url": "https://newsofbahrain.com/en/article/tanker-struck-by-unknown-projectile",
+   "as_of": "2026-12-12",
    "src_type": "independent",
    "confidence": "high",
-   "source2": "IndustryWeek Strait of Hormuz Watch",
-   "url2": "https://www.industryweek.com/supply-chain/news/55388479/strait-of-hormuz-watch-weekly-snapshot-of-energy-disruptions-and-market-conditions"
+   "source2": "USNI News, citing Lloyd's List Intelligence",
+   "url2": "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran"
   },
   {
    "name": "Bab el-Mandeb",
    "lon": 43.4,
    "lat": 12.6,
    "status": "recovering",
-   "note": "Southern gate to the Red Sea. November 2026 saw 1,380 transits, the most since the Houthi campaign began in December 2023, even though the Houthis seized Mocha and Perim Island beside the strait in September.",
-   "checked": "2026-12-12",
-   "source": "FDD",
-   "url": "https://www.fdd.org/analysis/policy-briefs/red-sea-traffic-is-recovering-but-the-houthis-arent-committed-to-freedom-of-navigation/",
-   "as_of": "2026-12-09",
+   "note": "Southern gate to the Red Sea. November 2026 saw 1,380 transits, the most since the Houthi campaign began in December 2023, even though the Houthis seized Mocha and Perim Island beside the strait in September. Piracy is back in the approaches: skiffs fired on a cargo ship on 8 December and a tanker on 11 December in the western Gulf of Aden.",
+   "checked": "2026-12-14",
+   "source": "Maritime Executive, citing UKMTO",
+   "url": "https://maritime-executive.com/article/skiff-approaches-and-opens-fire-on-a-tanker-in-renewed-surge-in-piracy",
+   "as_of": "2026-12-11",
    "src_type": "independent",
    "confidence": "high",
-   "source2": "Lloyd's List Intelligence Red Sea Brief",
-   "url2": "https://www.lloydslistintelligence.com/resources/blog/red-sea-brief---26-november-2026"
+   "source2": "FDD",
+   "url2": "https://www.fdd.org/analysis/policy-briefs/red-sea-traffic-is-recovering-but-the-houthis-arent-committed-to-freedom-of-navigation/"
   },
   {
    "name": "Suez Canal",
@@ -714,13 +714,13 @@
      24.09
     ]
    ],
-   "note": "Moves Saudi crude to the Red Sea port of Yanbu, bypassing the Strait of Hormuz.",
-   "checked": "2026-12-12",
-   "confidence": "high",
-   "source": "Long-standing, widely documented route; drawn approximately",
-   "url": "",
-   "as_of": "",
-   "src_type": "reference"
+   "note": "Moves Saudi crude to the Red Sea port of Yanbu, bypassing the Strait of Hormuz. The Houthis claimed a strike on one of its pumping stations on 13 December; Saudi Arabia has not confirmed any damage.",
+   "checked": "2026-12-14",
+   "confidence": "medium",
+   "source": "Gulf News live updates (Houthi claim)",
+   "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
+   "as_of": "2026-12-13",
+   "src_type": "party"
   },
   {
    "name": "Habshan–Fujairah",

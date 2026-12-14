@@ -1,40 +1,52 @@
 {
  "title": "30-day report",
- "period_start": "2026-11-12",
- "period_end": "2026-12-12",
- "generated": "2026-12-12",
+ "period_start": "2026-11-14",
+ "period_end": "2026-12-14",
+ "generated": "2026-12-14",
  "summary": [
-  "The Iran war has not ended: talks have stalled, tankers are still being hit in the Strait of Hormuz and the strait remains severely constrained.",
-  "Russia and Ukraine traded record-scale strikes: hundreds of Russian drones and dozens of missiles at Ukrainian cities and energy, and Ukrainian drones hitting refineries more than 1,000 km inside Russia.",
-  "Yemen's war has spilled into Saudi Arabia, with Houthi missiles and drones hitting three Riyadh skyscrapers in a week, even as Red Sea shipping climbed to its highest level since 2023."
+  "The Iran war ground on without a deal: a tanker was hit leaving the Strait of Hormuz on 11 December and Iran claimed three more struck mines on 12-13 December, keeping the strait badly disrupted.",
+  "Russia kept hammering Ukraine's power grid, with almost 250 strikes on energy sites in a single week leaving most regions on rolling blackouts, even as both sides agreed a holiday ceasefire for 31 December to 2 January.",
+  "The Saudi-Houthi war widened, with Houthi missiles and drones aimed at Riyadh and Aden, Saudi-led air strikes across northern Yemen, and a revival of pirate attacks in the Gulf of Aden."
  ],
  "sections": [
   {
    "title": "Russia–Ukraine war",
    "items": [
     {
-     "text": "Russia launched combined attacks on 1 December (4 ballistic and 36 cruise missiles, 100+ drones) and 5 December (25 Kh-101s, 123 Shaheds and ballistic missiles), killing civilians in Kyiv and hitting the Kaniv dam.",
+     "text": "Russia launched heavy combined attacks on 1 and 5 December, using dozens of cruise and ballistic missiles and well over 100 drones each time and hitting Kyiv among other cities.",
      "source": "NV",
      "url": "https://english.nv.ua/russian-war/russia-attacks-ukraine-with-40-missiles-and-over-100-drones-50664235.html",
      "date": "2026-12-05"
     },
     {
-     "text": "Ukraine kept up its campaign against Russian oil: the TANECO refinery in Tatarstan (3 Dec), Tyumen region (7 Dec) and a Rosneft depot in Krasnodar (8 Dec).",
+     "text": "On 10-11 December Russia fired 36 cruise missiles, ballistic missiles and 158 drones; separately, drone strikes on two buses in Zaporizhzhia killed at least 26 people.",
+     "source": "ISW",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-11-2026",
+     "date": "2026-12-11"
+    },
+    {
+     "text": "Ukraine counted almost 250 Russian attacks on its energy system in one week; by 13 December power was out in nine regions and round-the-clock scheduled outages covered most of the country.",
+     "source": "h.ua",
+     "url": "https://en.h.ua/2026/12/14/russia-strikes-ukrainian-energy-infrastructure-250-attacks",
+     "date": "2026-12-14"
+    },
+    {
+     "text": "Russia and Ukraine agreed a holiday ceasefire from 31 December to 2 January; the front line saw no confirmed advances by either side in ISW's 11 December assessment.",
+     "source": "ISW",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-11-2026",
+     "date": "2026-12-11"
+    },
+    {
+     "text": "Ukraine kept striking Russian oil: the TANECO refinery in Tatarstan (3 Dec), Tyumen region (7 Dec) and a Rosneft depot in Krasnodar (8 Dec).",
      "source": "United24 Media",
      "url": "https://united24media.com/war-in-ukraine/ukraine-and-russian-resistance-strike-one-of-russias-largest-oil-refineries-over-1000-km-from-front-line-24931",
      "date": "2026-12-08"
     },
     {
-     "text": "Ukraine counts about 721,000 Russian troops in the country, the largest grouping (about 106,000) on the Pokrovsk axis; Ukraine's own forces total about 800,000 and remain short of front-line infantry.",
+     "text": "Background (June 2026): Ukraine counts about 721,000 Russian troops in the country, the largest grouping (about 106,000) on the Pokrovsk axis.",
      "source": "Militarnyi",
      "url": "https://militarnyi.com/en/news/russia-concentrate-721000-troops-in-ukraine/",
      "date": "2026-06"
-    },
-    {
-     "text": "Drone incursions into NATO airspace continued: a drone briefly crossed into Latvia on 27 November, and Romania has recorded 35 incursions this year.",
-     "source": "Reuters, via Daily Maverick",
-     "url": "https://www.dailymaverick.co.za/article/2026-11-27-drone-briefly-violates-latvian-airspace-latvian-armed-forces-say.md",
-     "date": "2026-11-27"
     }
    ]
   },
@@ -42,22 +54,34 @@
    "title": "Iran war, the Gulf and Hormuz",
    "items": [
     {
-     "text": "Peace talks with Iran appear stalled and the Strait of Hormuz remains severely constrained, with vessel attacks continuing.",
-     "source": "IndustryWeek",
-     "url": "https://www.industryweek.com/supply-chain/news/55388479/strait-of-hormuz-watch-weekly-snapshot-of-energy-disruptions-and-market-conditions",
-     "date": "2026-12-03"
+     "text": "A tanker leaving the Strait of Hormuz was struck by an unidentified projectile about 15 nautical miles northeast of Khasab on 11 December.",
+     "source": "News of Bahrain, citing UKMTO",
+     "url": "https://newsofbahrain.com/en/article/tanker-struck-by-unknown-projectile",
+     "date": "2026-12-12"
     },
     {
-     "text": "17 tankers were struck in the strait between 1 and 27 November; US forces destroyed an Iranian sea drone trying to lay mines.",
-     "source": "Khaleej Times",
-     "url": "https://www.khaleejtimes.com/mena/is-strait-of-hormuz-open-today-ships-still-crossing-as-tanker-attacks-disrupt-traffic",
-     "date": "2026-11-27"
+     "text": "Iran's Revolutionary Guard said three tankers using routes it had not approved hit mines on 12-13 December and claimed to have downed a US MQ-9 drone; neither claim has been confirmed.",
+     "source": "La Voce di New York (AP)",
+     "url": "https://lavocedinewyork.com/en/news/2026/12/13/iran-says-3-tankers-hit-mines-in-hormuz-claims-downing-of-us-drone/",
+     "date": "2026-12-13"
     },
     {
-     "text": "Two US carrier strike groups and a separate surface group of 11 warships are operating in the Arabian Sea, with more US destroyers in the Red Sea.",
+     "text": "An outbound LNG tanker caught fire after being hit by a projectile in the strait on 7 December, while Iran's foreign minister blamed a lack of trust for the stalled peace deal.",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/amp/2026/12/08/trump-iran-war-hormuz-oil.html",
+     "date": "2026-12-08"
+    },
+    {
+     "text": "17 tankers were struck in the strait between 1 and 27 November; Lloyd's List says about a third of ships taking Iran's designated route are not Iran-linked, a sign its toll system is taking hold.",
+     "source": "USNI News, citing Lloyd's List Intelligence",
+     "url": "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
+     "date": "2026-12-04"
+    },
+    {
+     "text": "Two US carrier strike groups, the Makin Island amphibious group and a build-up of independent destroyers remain in the Middle East.",
      "source": "USNI News",
-     "url": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026",
-     "date": "2026-12-07"
+     "url": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol",
+     "date": "2026-12-11"
     }
    ]
   },
@@ -65,13 +89,25 @@
    "title": "Yemen, Saudi Arabia and the Red Sea",
    "items": [
     {
-     "text": "Houthi strikes hit Riyadh's skyscrapers on 3, 6 and 9 December, injuring 13 at the Kingdom Tower; the Saudi-led coalition answered with air strikes on Sanaa, Taiz and Saada.",
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
-     "date": "2026-12-09"
+     "text": "Houthi strikes hit Riyadh skyscrapers on 3, 6 and 9 December, injuring 13 at the Kingdom Tower; the coalition said it intercepted two more ballistic missiles fired at Riyadh on 12 December.",
+     "source": "BSS / AFP",
+     "url": "https://www.bssnews.net/international/455948",
+     "date": "2026-12-12"
     },
     {
-     "text": "Despite the fighting, November saw 1,380 transits of Bab el-Mandeb and 1,388 of the Suez Canal, the most since the Houthi shipping campaign began in December 2023.",
+     "text": "Houthi drones killed four at a coastguard headquarters in Aden on 12 December; the Houthis say Saudi-led strikes killed 57 at a prison in Saada on 11 December (unverified).",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
+     "date": "2026-12-13"
+    },
+    {
+     "text": "Pirate skiffs fired on a cargo ship on 8 December and a tanker on 11 December in the western Gulf of Aden, part of a 2026 surge in Somali piracy.",
+     "source": "Maritime Executive",
+     "url": "https://maritime-executive.com/article/skiff-approaches-and-opens-fire-on-a-tanker-in-renewed-surge-in-piracy",
+     "date": "2026-12-11"
+    },
+    {
+     "text": "Despite the fighting, November saw 1,380 transits of Bab el-Mandeb and 1,388 of the Suez Canal, the most since late 2023.",
      "source": "FDD",
      "url": "https://www.fdd.org/analysis/policy-briefs/red-sea-traffic-is-recovering-but-the-houthis-arent-committed-to-freedom-of-navigation/",
      "date": "2026-12-09"
@@ -82,16 +118,16 @@
    "title": "Israel, Gaza and Lebanon",
    "items": [
     {
+     "text": "Israeli strikes continued in Gaza, killing four people east of Deir el-Balah on 13 December.",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
+     "date": "2026-12-13"
+    },
+    {
      "text": "Israel struck Hezbollah rocket launchers in the Beqaa Valley on 26 November.",
      "source": "Times of Israel",
      "url": "https://www.timesofisrael.com/air-force-strikes-hezbollah-rockets-launchers-in-eastern-lebanon-idf/",
      "date": "2026-11-26"
-    },
-    {
-     "text": "Six Israeli brigades are operating inside Gaza.",
-     "source": "Ynet",
-     "url": "https://www.ynetnews.com/article/sj4zbjrcwx",
-     "date": "2026-11"
     }
    ]
   },
@@ -99,9 +135,9 @@
    "title": "East Asia",
    "items": [
     {
-     "text": "North Korea fired short-range ballistic missiles on 9 and 10 December, its first ballistic launches in about 40 days, shortly after Kim Jong Un's state visit to Beijing.",
-     "source": "The Defense Post",
-     "url": "https://thedefensepost.com/2026/12/10/north-korea-missiles-second-day/",
+     "text": "North Korea fired ballistic missiles on 9 and 10 December, its first in about 40 days; one flew about 870 km, possibly a longer-range KN-23 variant.",
+     "source": "AeroTime",
+     "url": "https://www.aerotime.aero/articles/north-korea-ballistic-missile-launches-december-2026",
      "date": "2026-12-10"
     },
     {
@@ -111,15 +147,15 @@
      "date": "2026-11"
     },
     {
-     "text": "The US Navy had 101 ships deployed as of 7 December, including surface groups in the Arabian Sea, Red Sea, Mediterranean and Indian Ocean.",
+     "text": "USS George Washington returned to Yokosuka on 11 December after a nearly seven-month patrol that included three months in the Middle East.",
      "source": "USNI News",
-     "url": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026",
-     "date": "2026-12-07"
+     "url": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol",
+     "date": "2026-12-11"
     }
    ]
   },
   {
-   "title": "South Asia",
+   "title": "South and Southeast Asia",
    "items": [
     {
      "text": "Pakistan struck Afghanistan's Nimroz province on 8 December, and the Taliban said retaliatory strikes on a Pakistani intelligence site killed or wounded 24.",
@@ -128,10 +164,10 @@
      "date": "2026-12-09"
     },
     {
-     "text": "More than 50,000 troops from each side remain on the India–China Line of Actual Control.",
-     "source": "Observer Research Foundation",
-     "url": "https://orfonline.org/research/schr-dinger-s-army-the-pla-s-prowess-and-the-next-crisis",
-     "date": "2026-01"
+     "text": "Myanmar's military intensified a multi-front offensive in late November, with strikes in Magway and elsewhere killing dozens of civilians.",
+     "source": "Reuters, via New Straits Times",
+     "url": "https://www.nst.com.my/amp/world/region/2026/12/1590116/myanmar-military-strikes-central-heartland-crush-resistance",
+     "date": "2026-12-01"
     }
    ]
   },
@@ -139,16 +175,16 @@
    "title": "Africa",
    "items": [
     {
-     "text": "In Sudan, RSF raids in South Kordofan killed at least 14 civilians as the war's focus stays on Kordofan.",
-     "source": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee",
-     "date": "2026-12-08"
+     "text": "In Sudan, RSF raids in South Kordofan killed at least 14 civilians, and renewed fighting in South and West Kordofan sent thousands fleeing to El Obeid.",
+     "source": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322258",
+     "date": "2026-12-11"
     },
     {
-     "text": "In eastern DR Congo, Western powers urged the new FRN rebel coalition to halt its advance on a key city.",
-     "source": "AFP, via Ahram Online",
-     "url": "https://english.ahram.org.eg/News/585173.aspx",
-     "date": "2026-12-05"
+     "text": "In eastern DR Congo, the FRN rebel coalition paused near Uvira after Western powers demanded a halt; it said it met Burundi's president on 8 December, while Burundi has massed about 2,400 troops on the border.",
+     "source": "Critical Threats",
+     "url": "https://www.criticalthreats.org/briefs/congo-war-security-review/december-11-2026",
+     "date": "2026-12-11"
     },
     {
      "text": "In Mali, JNIM jihadists imposed a blockade on the northern trading hub of Tonka, where Malian and Russian Africa Corps troops had deployed.",
@@ -159,19 +195,36 @@
    ]
   },
   {
+   "title": "Europe and NATO",
+   "items": [
+    {
+     "text": "Poland said Russia violated its airspace three times overnight on 20 November, which Prime Minister Tusk called a provocation.",
+     "source": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/11/20/poland-condemns-russian-provocation-after-airspace-violations",
+     "date": "2026-11-20"
+    },
+    {
+     "text": "A drone briefly crossed into Latvian airspace on 27 November.",
+     "source": "Reuters, via Daily Maverick",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-27-drone-briefly-violates-latvian-airspace-latvian-armed-forces-say.md",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
    "title": "Alliances and sanctions",
    "items": [
     {
-     "text": "At the CSTO summit in Moscow on 11 November, Armenia lost its voting rights over unpaid dues; the other five members agreed to develop collective aviation forces.",
-     "source": "Times of Central Asia",
-     "url": "https://timesca.com/?p=60617",
-     "date": "2026-11-13"
+     "text": "The UN Security Council renewed the Sudan sanctions regime and Darfur arms embargo for two months, to 12 February 2027, after dropping proposed curbs on military drones.",
+     "source": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/world/un-security-council-extends-sudan-sanctions-regime-for-2-months/4156122",
+     "date": "2026-12-11"
     },
     {
-     "text": "The Mecca Joint Defense Agreement between Saudi Arabia, Türkiye and Pakistan (August 2026) frames the Saudi response to Houthi and Iranian attacks.",
-     "source": "GlobalSecurity",
-     "url": "https://www.globalsecurity.org/military/world/int/makkah.htm",
-     "date": "2026-08-07"
+     "text": "The Council also renewed the al-Shabaab sanctions regime for Somalia, including powers to intercept arms shipments.",
+     "source": "Global Sanctions",
+     "url": "https://globalsanctions.com/2026/12/un-extends-somalia-al-shabaab-regime-2/",
+     "date": "2026-12-01"
     }
    ]
   },
@@ -179,16 +232,22 @@
    "title": "Navies and infrastructure",
    "items": [
     {
-     "text": "Russia's battlecruiser Admiral Nakhimov is back at Severomorsk after final sea trials, while a commission ruled in late October that its sister ship Pyotr Velikiy is too worn to repair.",
-     "source": "Marine Insight",
-     "url": "https://www.marineinsight.com/?p=1894912",
-     "date": "2026"
+     "text": "The Houthis claimed a strike on a pumping station of Saudi Arabia's East-West oil pipeline on 13 December; Riyadh has not confirmed damage.",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
+     "date": "2026-12-13"
     },
     {
      "text": "Power of Siberia 2 remains stalled and is unlikely to operate before 2030.",
      "source": "The Moscow Times",
      "url": "https://www.themoscowtimes.com/2026/11/19/has-the-iran-war-sealed-the-fate-of-power-of-siberia-2",
      "date": "2026-11-19"
+    },
+    {
+     "text": "Background: Russia's battlecruiser Admiral Nakhimov is back at Severomorsk after final sea trials, while its sister ship Pyotr Velikiy was judged too worn to repair in late October.",
+     "source": "Marine Insight",
+     "url": "https://www.marineinsight.com/?p=1894912",
+     "date": "2026"
     }
    ]
   }
