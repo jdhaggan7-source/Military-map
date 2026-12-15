@@ -410,9 +410,10 @@ function drawMsl(path){
  gMsl.selectAll("*").remove();
  MSL.countries.forEach(c=>{const col=opOf(c.code).color,gc=gMsl.append("g").attr("class","msl").attr("data-c",c.code);
   c.systems.forEach(sy=>sy.launch.forEach(([lon,lat,lbl])=>{
-   const ring=(km,dash,fill)=>{const geo=d3.geoCircle().center([lon,lat]).radius(Math.min(km/KM,179))();const gg=gc.append("g").style("cursor","pointer").on("click",e=>{e.stopPropagation();show(mslHtml(c,sy,lbl));});
-    gg.append("path").attr("d",path(geo)).attr("fill",fill?col:"none").attr("fill-opacity",.035).attr("stroke",col).attr("stroke-width",dash?1.2:1.6).attr("stroke-opacity",.85).attr("stroke-dasharray",dash?"5 4":null).attr("vector-effect","non-scaling-stroke").attr("pointer-events","none");
-    gg.append("path").attr("d",path(geo)).attr("fill","none").attr("stroke","transparent").attr("stroke-width",12).attr("vector-effect","non-scaling-stroke").attr("pointer-events","visibleStroke");};
+   const ring=(km,dash,fill)=>{const geo=d3.geoCircle().center([lon,lat]).radius(Math.min(km/KM,179))(),edge={type:"LineString",coordinates:geo.coordinates[0]};const gg=gc.append("g").style("cursor","pointer").on("click",e=>{e.stopPropagation();show(mslHtml(c,sy,lbl));});
+    if(fill)gg.append("path").attr("d",path(geo)).attr("fill",col).attr("fill-opacity",.035).attr("stroke","none").attr("pointer-events","none");
+    gg.append("path").attr("d",path(edge)).attr("fill","none").attr("stroke",col).attr("stroke-width",dash?1.2:1.6).attr("stroke-opacity",.85).attr("stroke-dasharray",dash?"5 4":null).attr("vector-effect","non-scaling-stroke").attr("pointer-events","none");
+    gg.append("path").attr("d",path(edge)).attr("fill","none").attr("stroke","transparent").attr("stroke-width",12).attr("vector-effect","non-scaling-stroke").attr("pointer-events","visibleStroke");};
    if(sy.likely_km)ring(sy.likely_km,false,true);
    if(sy.claimed_km&&sy.claimed_km!==sy.likely_km&&sy.claimed_km<20000)ring(sy.claimed_km,true,false);
   }));
