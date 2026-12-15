@@ -130,5 +130,9 @@
  {
   "date": "2026-12-14",
   "text": "Missile range rings no longer draw an outline along the edges of the map; only the real edge of each range is outlined."
+ },
+ {
+  "date": "2026-12-14",
+  "text": "Added a 'Reset filters' button next to the search box that puts every layer and the zoom back to the standard view."
  }
 ]

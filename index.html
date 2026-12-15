@@ -106,7 +106,7 @@ nav a:hover{background:var(--line)}
 <details class="legend" id="legend"><summary>Key</summary><div class="lb" id="legbody"></div></details>
 <div class="panel" id="panel"><b>Tap a glow, the front line or a pin</b><span>Each item shows its source, date and how sure it is. Positions are approximate, at city level.</span></div>
 </div>
-<div class="band" style="padding-bottom:0"><div class="wrap"><div class="findbar"><input id="gq" type="search" placeholder="Search bases, places, ships, countries…" aria-label="Search the map" autocomplete="off"><button class="share" id="share" type="button">Copy link to this view</button><div class="qres" id="gqres" hidden></div></div><div class="ctrl" id="ctrl"></div><p class="count" id="count" style="margin:10px 0 0"></p><div class="weekbar" id="weekbar"><div class="wkhead"><b>Week</b><span id="wklabel">Loading…</span></div><input type="range" id="wk" min="0" max="0" value="0" step="1" aria-label="Choose which week the map shows" disabled><div class="wkticks" id="wkticks"></div><div class="wkdiff" id="wkdiff"></div></div></div></div>
+<div class="band" style="padding-bottom:0"><div class="wrap"><div class="findbar"><input id="gq" type="search" placeholder="Search bases, places, ships, countries…" aria-label="Search the map" autocomplete="off"><button class="share" id="resetf" type="button">Reset filters</button><button class="share" id="share" type="button">Copy link to this view</button><div class="qres" id="gqres" hidden></div></div><div class="ctrl" id="ctrl"></div><p class="count" id="count" style="margin:10px 0 0"></p><div class="weekbar" id="weekbar"><div class="wkhead"><b>Week</b><span id="wklabel">Loading…</span></div><input type="range" id="wk" min="0" max="0" value="0" step="1" aria-label="Choose which week the map shows" disabled><div class="wkticks" id="wkticks"></div><div class="wkdiff" id="wkdiff"></div></div></div></div>
 </section>
 
 <style>
@@ -563,6 +563,9 @@ svg.call(zoom);
 $("zin").onclick=()=>svg.transition().duration(300).call(zoom.scaleBy,1.8);
 $("zout").onclick=()=>svg.transition().duration(300).call(zoom.scaleBy,1/1.8);
 $("zreset").onclick=()=>svg.transition().duration(300).call(zoom.transform,d3.zoomIdentity);
+$("resetf").addEventListener("click",()=>{Object.keys(on).forEach(k=>on[k]=k in DEF?DEF[k]:on[k]);savedOn=null;
+ ctrl.querySelectorAll("button[data-k]").forEach(x=>x.setAttribute("aria-pressed",String(!!on[x.dataset.k])));
+ svg.transition().duration(300).call(zoom.transform,d3.zoomIdentity);restyle();updateUI();});
 ctrl.addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(!b)return;const key=b.dataset.k;
  if(SPK.includes(key)){const was=on[key];
   if(!was){if(!savedOn)savedOn={...on};Object.keys(on).forEach(k=>on[k]=false);on[key]=true;}
