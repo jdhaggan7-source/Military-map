@@ -1,41 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "text": "Tap any country for a profile (troops, spending, alliances, sanctions, missiles, defences, bases at home and abroad). Added a defence spending layer that shades countries by spending, share of GDP or active troops; turning it on clears the other layers, and turning it off restores them."
- },
- {
-  "date": "2026-12-12",
-  "text": "Filters are now grouped into fold-out sections showing how many are on. Added a search box for bases, places, ships, chokepoints, incidents, missile defences and countries; a 'Copy link to this view' button that saves your zoom and filters in the link; and a Key on the map that lists only the layers switched on."
- },
- {
-  "date": "2026-12-12",
-  "text": "Added naval missile defence, two separate chips, both off by default: SM-6 zones (about 40 km) around every US carrier and destroyer group at sea, and SM-3 long-range rings (about 1,200 km, limited defence) where US destroyers are on missile-defence duty. They move with the weekly ship positions."
- },
- {
-  "date": "2026-12-12",
-  "text": "Added Chinese missile defences (all low-confidence estimates): an HQ-29 limited-defence area over northern China, and protected zones at Fuzhou, Xiamen, Shanghai and the Pearl River Delta. Beijing's zone was widened."
- },
- {
-  "date": "2026-12-12",
-  "text": "Undersea cables now start switched off. The US homeland missile-defence area is now an estimate of interceptor reach from Fort Greely and Vandenberg, trimmed to North America and Hawaii, instead of the US border."
- },
- {
-  "date": "2026-12-12",
-  "text": "Map now zooms about four times closer (up to 60x) with more detailed Natural Earth coastlines and borders. Every base, glow, chokepoint, ship, alert level, incident and missile-defence panel has a 'View on satellite' button that opens Google Maps at that spot."
- },
- {
-  "date": "2026-12-12",
-  "text": "Added a 'Limited defence' layer (off by default): the US homeland interceptors cover all 50 states and Moscow's missile shield covers the capital, against a handful of missiles but not a full-scale attack."
- },
- {
-  "date": "2026-12-12",
-  "text": "Added two layers, both off by default: ballistic missile reach for 8 countries (dashed = claimed range, solid = likely real range) and missile-defence areas where about 80% of incoming ballistic missiles would likely be stopped (15 sites, editor's estimates)."
- },
- {
-  "date": "2026-12-12",
-  "text": "Fixed alliance and sanctions shading: country outlines are now bundled with the site instead of loaded from an outside server, and the shading is stronger. Alliance chips show how many members are shaded."
- },
- {
   "date": "2026-12-10",
   "text": "Site launched: 80 concentration zones, 150 bases, 12 ranked hotspots."
  },
@@ -82,6 +46,42 @@
  {
   "date": "2026-12-11",
   "text": "Added a week slider under the map and saved the first weekly snapshot. From now on the map is updated every Monday afternoon, and each update adds a step to the slider showing what changed."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Tap any country for a profile (troops, spending, alliances, sanctions, missiles, defences, bases at home and abroad). Added a defence spending layer that shades countries by spending, share of GDP or active troops; turning it on clears the other layers, and turning it off restores them."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Filters are now grouped into fold-out sections showing how many are on. Added a search box for bases, places, ships, chokepoints, incidents, missile defences and countries; a 'Copy link to this view' button that saves your zoom and filters in the link; and a Key on the map that lists only the layers switched on."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Added naval missile defence, two separate chips, both off by default: SM-6 zones (about 40 km) around every US carrier and destroyer group at sea, and SM-3 long-range rings (about 1,200 km, limited defence) where US destroyers are on missile-defence duty. They move with the weekly ship positions."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Added Chinese missile defences (all low-confidence estimates): an HQ-29 limited-defence area over northern China, and protected zones at Fuzhou, Xiamen, Shanghai and the Pearl River Delta. Beijing's zone was widened."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Undersea cables now start switched off. The US homeland missile-defence area is now an estimate of interceptor reach from Fort Greely and Vandenberg, trimmed to North America and Hawaii, instead of the US border."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Map now zooms about four times closer (up to 60x) with more detailed Natural Earth coastlines and borders. Every base, glow, chokepoint, ship, alert level, incident and missile-defence panel has a 'View on satellite' button that opens Google Maps at that spot."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Added a 'Limited defence' layer (off by default): the US homeland interceptors cover all 50 states and Moscow's missile shield covers the capital, against a handful of missiles but not a full-scale attack."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Added two layers, both off by default: ballistic missile reach for 8 countries (dashed = claimed range, solid = likely real range) and missile-defence areas where about 80% of incoming ballistic missiles would likely be stopped (15 sites, editor's estimates)."
+ },
+ {
+  "date": "2026-12-12",
+  "text": "Fixed alliance and sanctions shading: country outlines are now bundled with the site instead of loaded from an outside server, and the shading is stronger. Alliance chips show how many members are shaded."
  },
  {
   "date": "2026-12-12",
@@ -146,5 +146,9 @@
  {
   "date": "2026-12-14",
   "text": "North Korean troops in Russia now have their own glow in Kursk region (about 11,000 by South Korea's count). The Russian Kursk–Sumy border glow moved onto the Russian side of the border."
+ },
+ {
+  "date": "2026-12-14",
+  "text": "Error-check fixes: corrected North Korea's Hwasong-11 range, removed the US alert marker (no public level), moved the Copenhagen, Stockholm and Jerusalem markers onto land, renamed the two Cartagena bases, clarified the Chinese Gulf of Aden task force's position, gave 13 countries clearer colours, restored Grafenwöhr to high confidence and put the change log back in date order."
  }
 ]

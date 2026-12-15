@@ -397,7 +397,7 @@
     {
      "name": "Hwasong-11 (KN-23)",
      "class": "SRBM",
-     "claimed_km": 600,
+     "claimed_km": 690,
      "likely_km": 690,
      "status": "operational",
      "launch": [
@@ -407,7 +407,7 @@
        "North Korea"
       ]
      ],
-     "note": "Also supplied to Russia and fired at Ukraine.",
+     "note": "Flew about 690 km in tests; North Korea gives no separate range claim. Also supplied to Russia and fired at Ukraine.",
      "source": "CSIS Missile Defense Project",
      "url": "https://missilethreat.csis.org/country/dprk/",
      "src_type": "research",
