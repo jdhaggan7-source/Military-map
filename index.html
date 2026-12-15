@@ -93,7 +93,6 @@ nav a:hover{background:var(--line)}
 .heatkey{width:14px;height:14px;border-radius:50%;flex:none}
 .hk-combat{background:radial-gradient(#c92a2a,#fa525280 55%,transparent 72%)}
 .hk-garrison{background:radial-gradient(#e8590c,#fcc41980 55%,transparent 72%)}
-.hk-ukraine{background:radial-gradient(#1864ab,#ffd43b80 55%,transparent 72%)}
 .hk-surge{background:radial-gradient(#2b8a3e,#8ce99a80 55%,transparent 72%)}
 .linekey{width:18px;height:0;border-top:3px solid #7f1d1d;flex:none}
 .count{color:var(--mute);font-size:13px}
@@ -244,7 +243,7 @@ const parseD=s=>{const p=String(s||"").split("-").map(Number);return p[0]?new Da
 const fmtDate=s=>{const d=parseD(s);if(!d)return"";const p=String(s).split("-").length;return d.toLocaleDateString(undefined,p>2?{year:"numeric",month:"short",day:"numeric"}:{year:"numeric",month:"short"});};
 const today=new Date();
 const stale=s=>{const d=parseD(s);return d?(today-d)/864e5>183:false;};
-const LAYERS={combat:{name:"Active combat",stops:["#c92a2a","#fa5252","#ff8787"],cls:"hk-combat"},garrison:{name:"Standing forces",stops:["#e8590c","#fd7e14","#fcc419"],cls:"hk-garrison"},surge:{name:"Temporary surges",stops:["#2b8a3e","#40c057","#8ce99a"],cls:"hk-surge"},ukraine:{name:"Ukrainian forces",stops:["#1864ab","#4dabf7","#ffd43b"],cls:"hk-ukraine"}};
+const LAYERS={combat:{name:"Active combat",stops:["#c92a2a","#fa5252","#ff8787"],cls:"hk-combat"},garrison:{name:"Standing forces",stops:["#e8590c","#fd7e14","#fcc419"],cls:"hk-garrison"},surge:{name:"Temporary surges",stops:["#2b8a3e","#40c057","#8ce99a"],cls:"hk-surge"}};
 const CONF={high:"High confidence",medium:"Medium confidence",low:"Low confidence"};
 const glowF=z=>.9;
 function sizeOf(z){const t=+z.troops;if(t>0)return Math.max(1,Math.min(5,1+(Math.log10(t)-3.18)*2.2));return Math.max(1,Math.min(5,+z.intensity||1));}
@@ -486,7 +485,7 @@ function draw(){
  gSea.append("path").datum(d3.geoGraticule10()).attr("d",path).attr("fill","none").attr("stroke","var(--line)").attr("stroke-width",.5).attr("vector-effect","non-scaling-stroke");
  drawLand(path);
  const u=Math.min(W,H)/320,P=d=>proj([+d.lon,+d.lat])||[-99,-99];
- const order=["garrison","surge","combat","ukraine"];
+ const order=["garrison","surge","combat"];
  const zs=ZONES.slice().sort((a,b)=>order.indexOf(a.layer)-order.indexOf(b.layer));
  gHeat.selectAll("circle").data(zs).join("circle").attr("cx",d=>P(d)[0]).attr("cy",d=>P(d)[1]).attr("data-r",d=>(2.5+sizeOf(d)*2.6)*u*glowF(d)).attr("r",d=>(2.5+sizeOf(d)*2.6)*u*glowF(d)/Math.pow(k,.8)).attr("fill",d=>`url(#hg-${LAYERS[d.layer]?d.layer:"garrison"})`).attr("opacity",d=>.45+sizeOf(d)*.11).style("mix-blend-mode",dark()?"screen":"multiply").style("cursor","pointer")
   .on("click",(e,d)=>show(zoneHtml(d),d,8));
