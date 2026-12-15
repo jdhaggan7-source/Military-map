@@ -106,7 +106,7 @@ nav a:hover{background:var(--line)}
 <details class="legend" id="legend"><summary>Key</summary><div class="lb" id="legbody"></div></details>
 <div class="panel" id="panel"><b>Tap a glow, the front line or a pin</b><span>Each item shows its source, date and how sure it is. Positions are approximate, at city level.</span></div>
 </div>
-<div class="band" style="padding-bottom:0"><div class="wrap"><div class="weekbar" id="weekbar"><div class="wkhead"><b>Week</b><span id="wklabel">Loading…</span></div><input type="range" id="wk" min="0" max="0" value="0" step="1" aria-label="Choose which week the map shows" disabled><div class="wkticks" id="wkticks"></div><div class="wkdiff" id="wkdiff"></div></div><div class="findbar"><input id="gq" type="search" placeholder="Search bases, places, ships, countries…" aria-label="Search the map" autocomplete="off"><button class="share" id="share" type="button">Copy link to this view</button><div class="qres" id="gqres" hidden></div></div><div class="ctrl" id="ctrl"></div><p class="count" id="count" style="margin:10px 0 0"></p></div></div>
+<div class="band" style="padding-bottom:0"><div class="wrap"><div class="findbar"><input id="gq" type="search" placeholder="Search bases, places, ships, countries…" aria-label="Search the map" autocomplete="off"><button class="share" id="share" type="button">Copy link to this view</button><div class="qres" id="gqres" hidden></div></div><div class="ctrl" id="ctrl"></div><p class="count" id="count" style="margin:10px 0 0"></p><div class="weekbar" id="weekbar"><div class="wkhead"><b>Week</b><span id="wklabel">Loading…</span></div><input type="range" id="wk" min="0" max="0" value="0" step="1" aria-label="Choose which week the map shows" disabled><div class="wkticks" id="wkticks"></div><div class="wkdiff" id="wkdiff"></div></div></div></div>
 </section>
 
 <style>
@@ -117,7 +117,7 @@ nav a:hover{background:var(--line)}
 .repgrid .src{display:block;font-size:12.5px;color:var(--mute)}
 .clist{margin:6px 0;padding-left:18px}.clist li{margin:3px 0}
 button.lnk{background:none;border:0;padding:0;color:inherit;font:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
-.weekbar{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+.weekbar{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:16px 0 0}
 .wkhead{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:15px}
 .wkhead span{color:var(--mute)}
 #wk{width:100%;margin:10px 0 2px;accent-color:#c92a2a}

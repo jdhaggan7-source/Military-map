@@ -122,5 +122,9 @@
  {
   "date": "2026-12-14",
   "text": "The week-by-week comparison no longer lists bases, since base locations don't change from week to week."
+ },
+ {
+  "date": "2026-12-14",
+  "text": "The week slider and its list of changes now sit below the filters, just above the 30-day report."
  }
 ]
