@@ -650,8 +650,6 @@ function diff(a,b){
  const zA=idx(a.zones),zB=idx(b.zones);
  zB.forEach((z,n)=>{const o=zA.get(n);if(!o)out.push(["New zone",`${n}${+z.troops>0?" ("+fmt(z.troops)+" troops)":""}`]);else if(+o.troops!==+z.troops&&+z.troops>0&&+o.troops>0){const d=+z.troops-+o.troops;out.push([d>0?"up":"down",`${n}: ${fmt(o.troops)} → ${fmt(z.troops)} troops`]);}});
  zA.forEach((z,n)=>{if(!zB.has(n))out.push(["Removed zone",n]);});
- const bA=idx(a.bases),bB=idx(b.bases);
- bB.forEach((x,n)=>{if(!bA.has(n))out.push(["New base",n]);});bA.forEach((x,n)=>{if(!bB.has(n))out.push(["Removed base",n]);});
  const cA=idx(a.carriers),cB=idx(b.carriers);
  cB.forEach((c,n)=>{const o=cA.get(n);if(!o)out.push(["New ship or group",`${n}, ${c.where}`]);else if(o.where!==c.where||o.status!==c.status||Math.hypot(+o.lon-+c.lon,+o.lat-+c.lat)>1.5)out.push(["Ship moved",`${n}: ${o.where} (${o.status}) → ${c.where} (${c.status})`]);});
  cA.forEach((c,n)=>{if(!cB.has(n))out.push(["Ship or group removed",n]);});
