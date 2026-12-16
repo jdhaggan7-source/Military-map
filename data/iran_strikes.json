@@ -1,0 +1,413 @@
+{
+ "as_of": "2026-12-16",
+ "note": "Major reported strike locations on Iranian territory since the June 2025 war. The 2026 campaign hit far more targets than can be shown: CENTCOM counted more than 11,000 by March 28.",
+ "count_source": "US Department of Defense fact sheet",
+ "count_url": "https://media.defense.gov/2026/Mar/29/2003904283/-1/-1/1/OPERATION-EPIC-FURY-FACT-SHEET-THE-FIRST-29-DAYS.PDF?stream=top",
+ "places": [
+  {
+   "place": "Tehran",
+   "lon": 51.39,
+   "lat": 35.69,
+   "strikes": [
+    {
+     "date": "2025-06-13",
+     "by": "Israel",
+     "target": "Opening of the June 2025 war; the capital came under heavy attack alongside nuclear sites.",
+     "source": "Al Jazeera",
+     "url": "https://aljazeera.com/features/2026/3/11/12-days-how-2025-iran-blueprint-trapped-us-israel-in-longer-war",
+     "src_type": "independent",
+     "confidence": "medium"
+    },
+    {
+     "date": "2026-02-28",
+     "by": "US and Israel",
+     "target": "Opening strikes of the 2026 war on government buildings and IRGC command sites, including the compound of Supreme Leader Ali Khamenei, who was killed.",
+     "source": "The Hill",
+     "url": "https://www.aol.com/articles/targets-hit-us-israel-during-000142568.html",
+     "src_type": "independent",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "place": "Natanz",
+   "lon": 51.73,
+   "lat": 33.72,
+   "strikes": [
+    {
+     "date": "2025-06",
+     "by": "Israel and US",
+     "target": "Uranium enrichment site, a main target of the June 2025 war.",
+     "source": "Al Jazeera",
+     "url": "https://aljazeera.com/features/2026/3/11/12-days-how-2025-iran-blueprint-trapped-us-israel-in-longer-war",
+     "src_type": "independent",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "place": "Fordow",
+   "lon": 50.99,
+   "lat": 34.88,
+   "strikes": [
+    {
+     "date": "2025-06",
+     "by": "Israel and US",
+     "target": "Underground enrichment site, a main target of the June 2025 war.",
+     "source": "Al Jazeera",
+     "url": "https://aljazeera.com/features/2026/3/11/12-days-how-2025-iran-blueprint-trapped-us-israel-in-longer-war",
+     "src_type": "independent",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "place": "Isfahan",
+   "lon": 51.68,
+   "lat": 32.65,
+   "strikes": [
+    {
+     "date": "2025-06",
+     "by": "Israel and US",
+     "target": "Nuclear facilities, a main target of the June 2025 war.",
+     "source": "Al Jazeera",
+     "url": "https://aljazeera.com/features/2026/3/11/12-days-how-2025-iran-blueprint-trapped-us-israel-in-longer-war",
+     "src_type": "independent",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-03-31",
+     "by": "US and Israel",
+     "target": "Large explosion and fire reported in the city.",
+     "source": "ABC News",
+     "url": "https://www.aol.com/articles/iran-war-timeline-1-month-182554852.html",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "Bandar Abbas",
+   "lon": 56.27,
+   "lat": 27.18,
+   "strikes": [
+    {
+     "date": "2026-02-28",
+     "by": "US and Israel",
+     "target": "IRGC Navy and Southern Fleet headquarters; struck again on March 2 and 5. The forward base ship Makran and a Kilo-class submarine were destroyed in port.",
+     "source": "FDD's Long War Journal",
+     "url": "https://www.fdd.org/analysis/2026/03/18/10-major-iranian-naval-targets-struck-in-operation-epic-fury/",
+     "src_type": "independent",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-07-07",
+     "by": "US",
+     "target": "Part of about 80 targets hit after Iran attacked three merchant ships, including more than 60 IRGC small boats; strikes continued on July 8.",
+     "source": "US Central Command",
+     "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4538814/us-forces-complete-another-round-of-strikes-against-iran/",
+     "src_type": "official",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-07-13",
+     "by": "US",
+     "target": "Military targets hit as fighting around Hormuz continued.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/7/13/missile-strikes-and-attacks-on-ships-reported-around-strait-of-hormuz",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "Qeshm Island",
+   "lon": 55.9,
+   "lat": 26.95,
+   "strikes": [
+    {
+     "date": "2026-07-07",
+     "by": "US",
+     "target": "Explosions reported during the strikes that followed the attacks on merchant ships.",
+     "source": "The Maritime Executive",
+     "url": "https://maritime-executive.com/index.php/article/photos-u-s-hits-iranian-ports-and-military-bases-in-new-wave-of-strikes",
+     "src_type": "independent",
+     "confidence": "medium"
+    },
+    {
+     "date": "2026-11-07",
+     "by": "US",
+     "target": "Hit as US strikes continued after more ships were attacked in Hormuz.",
+     "source": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/11/7/qeshm-island-and-hormuz-hit-as-mediators-try-to-prevent-us-iran-escalation",
+     "src_type": "independent",
+     "confidence": "medium"
+    },
+    {
+     "date": "2026-11-17",
+     "by": "US",
+     "target": "IRGC missile launch site struck in what US officials called self-defence.",
+     "source": "gCaptain",
+     "url": "https://gcaptain.com/u-s-military-strikes-iranian-missile-site-near-strait-of-hormuz/",
+     "src_type": "independent",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "place": "Chabahar",
+   "lon": 60.64,
+   "lat": 25.29,
+   "strikes": [
+    {
+     "date": "2026-02-28",
+     "by": "US and Israel",
+     "target": "IRGC Navy Imam Ali base; struck again on March 5.",
+     "source": "FDD's Long War Journal",
+     "url": "https://www.fdd.org/analysis/2026/03/18/10-major-iranian-naval-targets-struck-in-operation-epic-fury/",
+     "src_type": "independent",
+     "confidence": "medium"
+    },
+    {
+     "date": "2026-07-08",
+     "by": "US",
+     "target": "Port docks and the maritime traffic control tower damaged; about half the city lost power.",
+     "source": "The Maritime Executive",
+     "url": "https://maritime-executive.com/index.php/article/photos-u-s-hits-iranian-ports-and-military-bases-in-new-wave-of-strikes",
+     "src_type": "independent",
+     "confidence": "medium"
+    },
+    {
+     "date": "2026-07-13",
+     "by": "US",
+     "target": "Military targets.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/7/13/missile-strikes-and-attacks-on-ships-reported-around-strait-of-hormuz",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "Konarak",
+   "lon": 60.39,
+   "lat": 25.35,
+   "strikes": [
+    {
+     "date": "2026-02-28",
+     "by": "US and Israel",
+     "target": "Headquarters of the navy's 3rd Naval District; struck again on March 5.",
+     "source": "FDD's Long War Journal",
+     "url": "https://www.fdd.org/analysis/2026/03/18/10-major-iranian-naval-targets-struck-in-operation-epic-fury/",
+     "src_type": "independent",
+     "confidence": "medium"
+    },
+    {
+     "date": "2026-07-08",
+     "by": "US",
+     "target": "Hit in the second day of US strikes.",
+     "source": "The Maritime Executive",
+     "url": "https://maritime-executive.com/index.php/article/photos-u-s-hits-iranian-ports-and-military-bases-in-new-wave-of-strikes",
+     "src_type": "independent",
+     "confidence": "medium"
+    },
+    {
+     "date": "2026-07-13",
+     "by": "US",
+     "target": "Military targets.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/7/13/missile-strikes-and-attacks-on-ships-reported-around-strait-of-hormuz",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "Bushehr",
+   "lon": 50.84,
+   "lat": 28.92,
+   "strikes": [
+    {
+     "date": "2026-03",
+     "by": "US and Israel",
+     "target": "IRGC Navy district headquarters and vessels.",
+     "source": "FDD's Long War Journal",
+     "url": "https://www.fdd.org/analysis/2026/03/18/10-major-iranian-naval-targets-struck-in-operation-epic-fury/",
+     "src_type": "independent",
+     "confidence": "medium"
+    },
+    {
+     "date": "2026-07-08",
+     "by": "US",
+     "target": "Hit in the July strikes.",
+     "source": "The Maritime Executive",
+     "url": "https://maritime-executive.com/index.php/article/photos-u-s-hits-iranian-ports-and-military-bases-in-new-wave-of-strikes",
+     "src_type": "independent",
+     "confidence": "medium"
+    },
+    {
+     "date": "2026-07-13",
+     "by": "US",
+     "target": "Military targets.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/7/13/missile-strikes-and-attacks-on-ships-reported-around-strait-of-hormuz",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "Bandar Mahshahr",
+   "lon": 49.2,
+   "lat": 30.56,
+   "strikes": [
+    {
+     "date": "2026-03",
+     "by": "US and Israel",
+     "target": "IRGC Navy 3rd Naval District headquarters, hit in the first days of the war.",
+     "source": "FDD's Long War Journal",
+     "url": "https://www.fdd.org/analysis/2026/03/18/10-major-iranian-naval-targets-struck-in-operation-epic-fury/",
+     "src_type": "independent",
+     "confidence": "medium"
+    },
+    {
+     "date": "2026-07-08",
+     "by": "US",
+     "target": "Iran said the port city was attacked.",
+     "source": "Al Jazeera live updates",
+     "url": "https://www.aljazeera.com/amp/news/liveblog/2026/7/8/iran-war-live-us-bombs-sirik-qeshm-bandar-abbas-over-hormuz-attacks",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "Sirik",
+   "lon": 57.1,
+   "lat": 26.52,
+   "strikes": [
+    {
+     "date": "2026-07-08",
+     "by": "US",
+     "target": "Projectiles hit the port.",
+     "source": "The Maritime Executive",
+     "url": "https://maritime-executive.com/index.php/article/photos-u-s-hits-iranian-ports-and-military-bases-in-new-wave-of-strikes",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "Jask",
+   "lon": 57.77,
+   "lat": 25.64,
+   "strikes": [
+    {
+     "date": "2026-07-13",
+     "by": "US",
+     "target": "Military targets.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/7/13/missile-strikes-and-attacks-on-ships-reported-around-strait-of-hormuz",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "Abu Musa",
+   "lon": 55.03,
+   "lat": 25.88,
+   "strikes": [
+    {
+     "date": "2026-07-13",
+     "by": "US",
+     "target": "Military targets on the island.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/7/13/missile-strikes-and-attacks-on-ships-reported-around-strait-of-hormuz",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "Omidiyeh",
+   "lon": 49.7,
+   "lat": 30.75,
+   "strikes": [
+    {
+     "date": "2026-07-13",
+     "by": "US",
+     "target": "Iranian media said at least four people were wounded.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/7/13/missile-strikes-and-attacks-on-ships-reported-around-strait-of-hormuz",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "Kharg Island",
+   "lon": 50.32,
+   "lat": 29.24,
+   "strikes": [
+    {
+     "date": "2026-04-07",
+     "by": "US",
+     "target": "Iran's main oil export terminal.",
+     "source": "Express Tribune timeline",
+     "url": "https://tribune.com.pk/story/2613315/timeline-how-the-us-israel-war-with-iran-unfolded-over-108-days",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "South Pars gas field (Asaluyeh)",
+   "lon": 52.6,
+   "lat": 27.47,
+   "strikes": [
+    {
+     "date": "2026-03-18",
+     "by": "Israel",
+     "target": "Strike on the gas field Iran shares with Qatar.",
+     "source": "ABC News",
+     "url": "https://www.aol.com/articles/iran-war-timeline-1-month-182554852.html",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "Larak Island",
+   "lon": 56.35,
+   "lat": 26.86,
+   "strikes": [
+    {
+     "date": "2026-08",
+     "by": "US",
+     "target": "Two IRGC rocket launchers preparing to fire sea mines toward the strait.",
+     "source": "Newsweek",
+     "url": "https://www.newsweek.com/us-forces-strike-iranian-military-as-sea-mines-headed-for-strait-of-hormuz-12385629",
+     "src_type": "independent",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "place": "Minab",
+   "lon": 57.08,
+   "lat": 27.15,
+   "strikes": [
+    {
+     "date": "2026-02-28",
+     "by": "Not confirmed",
+     "target": "A strike on a girls' primary school killed around 168 people. Who carried it out has not been confirmed.",
+     "source": "Express Tribune timeline",
+     "url": "https://tribune.com.pk/story/2613315/timeline-how-the-us-israel-war-with-iran-unfolded-over-108-days",
+     "src_type": "independent",
+     "confidence": "low"
+    }
+   ]
+  }
+ ]
+}

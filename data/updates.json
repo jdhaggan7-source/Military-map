@@ -162,5 +162,9 @@
  {
   "date": "2026-12-16",
   "text": "Swapped glow colours: standing forces are now green and temporary surges are now orange."
+ },
+ {
+  "date": "2026-12-16",
+  "text": "New 'Strikes on Iran' filter, off by default: 18 places in Iran hit by major reported strikes since the June 2025 war, from Tehran and the nuclear sites to Bandar Abbas, Chabahar and Qeshm. Tap one for the dates, who struck and what was hit."
  }
 ]
