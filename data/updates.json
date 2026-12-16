@@ -158,5 +158,9 @@
  {
   "date": "2026-12-16",
   "text": "Moved the US Caribbean surge glow from open sea south of Puerto Rico onto eastern Puerto Rico, between San Juan and Roosevelt Roads, where the US forces are based."
+ },
+ {
+  "date": "2026-12-16",
+  "text": "Swapped glow colours: standing forces are now green and temporary surges are now orange."
  }
 ]
